@@ -8,6 +8,8 @@
 //  - Lead (Meta) + generate_lead (GA4) when a form redirects back with
 //    ?submitted=1, labelled general / damp / water
 //  - Contact (Meta) + contact (GA4) on phone, WhatsApp and email link clicks
+//  - cta_click (GA4 only) on quote and survey-booking buttons: intent, not a lead
+//  - generate_lead carries form_type and landing_page (no personal data)
 (function () {
   "use strict";
 
@@ -102,12 +104,33 @@
     });
   }
 
+  // Landing page of this visit, from attribution.js (sessionStorage, no PII),
+  // so leads can be reported by the page that brought the visitor in.
+  function landingPage() {
+    try {
+      var a = JSON.parse(sessionStorage.getItem("eyr-attribution"));
+      return (a && a.landingPage) || "";
+    } catch (e) {
+      return "";
+    }
+  }
+
   function sendPendingLead() {
     if (!pendingLead || !loaded) return;
     window.fbq("track", "Lead", { content_name: pendingLead });
-    window.gtag("event", "generate_lead", { form_type: pendingLead });
+    window.gtag("event", "generate_lead", { form_type: pendingLead, landing_page: landingPage() });
     pendingLead = null;
   }
+
+  // Clicks on quote / survey-booking buttons. These are intent, not leads:
+  // reported as cta_click and never as generate_lead, which only fires after
+  // a form has actually been submitted (?submitted=1 above).
+  document.addEventListener("click", function (e) {
+    var cta = e.target.closest && e.target.closest('a[href*="#quote-form"], a[href^="/damp-proofing/book-a-survey/"], a[href^="/contact.html"]');
+    if (!cta || !loaded) return;
+    var target = cta.getAttribute("href").indexOf("book-a-survey") !== -1 ? "damp_survey_booking" : "quote_form";
+    window.gtag("event", "cta_click", { cta_target: target, cta_page: location.pathname });
+  });
 
   document.addEventListener("click", function (e) {
     var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me/"], a[href^="mailto:"]');

@@ -88,3 +88,19 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 | Sources | New guides cite GOV.UK and ERYC, checked word for word |
 | Crawler access | `robots.txt` allows all. Search crawlers and AI-training crawlers are treated the same until the owner decides (item P3) |
 | Not done, deliberately | No `llms.txt` or other "AI files", because there is no evidence they affect citations and the brief says not to add them. No guarantee of AI citations is implied anywhere |
+
+## 28 Nov 2026: Phase 6, conversions and local growth (branch `seo-phase6-conversions-2026-11-28`)
+
+**Existing tracking:** reviewed, and it was already sound. GA4 and the Meta Pixel load only after consent. `generate_lead` fires only after a real form submission (`?submitted=1`), and the flag is then removed from the URL so a refresh can't count the lead twice. Phone, WhatsApp and email clicks are sent as `contact`. `attribution.js` adds UTM, landing page and referrer to the enquiry email without cookies. No personal data goes to analytics.
+
+| Change | Files | Verified |
+|---|---|---|
+| New `cta_click` event (`cta_target`: quote_form or damp_survey_booking; `cta_page`) for quote and booking buttons. It is kept **separate** from `generate_lead`, so intent and confirmed enquiries are never mixed | `assets/js/consent.js` | Headless test with Google and Meta requests **blocked**: no events and no tracker requests before consent; after accepting, a `cta_click` and a `contact` event; one `generate_lead` with `landing_page`; **0** after a refresh |
+| `generate_lead` now carries `landing_page` (from `attribution.js` sessionStorage) for "enquiries by landing page" reporting | `assets/js/consent.js` | same test |
+| `autocomplete` on the name, phone, email and postcode fields (contact and water forms; the survey form already had it). Postcode is upper-cased on mobile keyboards | `contact.html`, `water-treatment.html` | – |
+| New docs: competitor analysis, backlink strategy, Google Business Profile plan, 90-day plan with reporting framework | `docs/seo/` | – |
+| Keyword-map and location-matrix generators moved into the repo for monthly re-runs | `scripts/seo-keyword-map.py`, `scripts/seo-location-matrix.py` | Both regenerate the CSVs identically |
+
+**Forms (reviewed, unchanged):** each form has a honeypot field, server-side length limits and control-character stripping, required fields, a success redirect with a confirmation message, and the reply-time promise ("within 3 hours during opening hours") beside it.
+
+**Not built:** the AI concept-visual photo-upload journey (owner item O1, needs confirmation that the offer is real).
