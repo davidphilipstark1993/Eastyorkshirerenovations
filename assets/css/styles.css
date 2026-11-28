@@ -77,6 +77,12 @@ img {
   display: block;
 }
 
+/* WebP wrapper added by scripts/responsive-images.mjs: takes no box of its
+   own, so the <img> inside lays out exactly as it did before. */
+picture.pic {
+  display: contents;
+}
+
 a {
   color: inherit;
   text-decoration: none;

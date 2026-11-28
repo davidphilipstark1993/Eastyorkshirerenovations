@@ -43,7 +43,7 @@ Branch `seo-phase1-technical-2026-11-28`. This builds on the Nov 2026 passes (PR
 | Near-duplicate pages | PASS | No pair of pages shares more than 50% of its text. The most similar pair is `/projects/kitchens/` and `/projects/full-house-renovations/` at 38%, because both are short category pages |
 | Soft 404s | PASS | Missing URLs return a real 404 status with the custom 404 page |
 | Internal files exposed | PASS | `/docs`, `/scripts`, `README.md`, `package.json` and `vercel.json` all return 404 on production |
-| Analytics | **BLOCKED (Phase 6)** | No analytics or conversion tracking anywhere on the site. Needs a GA4 property and a consent decision (owner item A1) |
+| Analytics | PASS (reviewed in Phase 6) | GA4 (`G-W48LSE6YBN`) and the Meta Pixel load from `assets/js/consent.js` **only after the visitor accepts cookies**. It sends `generate_lead` and `contact` events. (This row first said "no analytics" because the check only searched the HTML; corrected 28 Nov.) |
 
 ## Domains
 
@@ -58,7 +58,7 @@ Branch `seo-phase1-technical-2026-11-28`. This builds on the Nov 2026 passes (PR
 - **Phase 2:** Lighthouse on 11 page types (baseline in `SEO-BASELINE.md`); 320/375/390/430 px viewport checks; cache headers on `/assets/fonts` and images (currently `max-age=0`).
 - **Phase 3:** thin location pages Anlaby and North Ferriby (expand them or fold them into the regional page); `work.html` versus `/projects/` overlap.
 - **Phase 4:** the project case studies (100–171 words each) need real job details from the owner.
-- **Phase 6:** analytics and conversion events.
+- **Phase 6:** review the existing consent-gated GA4 and Pixel events.
 
 ## Re-running
 
