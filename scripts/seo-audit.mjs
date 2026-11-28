@@ -107,7 +107,15 @@ for (const p of pages.values()) {
   for (const raw of p.ld) {
     try {
       const j = JSON.parse(raw);
-      const walkLd = (o) => { if (Array.isArray(o)) o.forEach(walkLd); else if (o && typeof o === "object") { if (o["@type"] && o["@id"]?.endsWith("#business")) types.push(o["@id"]); (o["@graph"] || []).forEach(walkLd); } };
+      const walkLd = (o) => {
+        if (Array.isArray(o)) o.forEach(walkLd);
+        else if (o && typeof o === "object") {
+          if (o["@type"] && o["@id"]?.endsWith("#business") && Object.keys(o).length > 6) types.push(o["@id"]);
+          // Every reference to the business must use its @id, or it reads as a second business.
+          for (const k of ["provider", "publisher", "worksFor"]) if (o[k] && typeof o[k] === "object" && !Array.isArray(o[k]) && !o[k]["@id"]) add("WARN", "json-ld", p.url, `${k} without @id`);
+          (o["@graph"] || []).forEach(walkLd);
+        }
+      };
       walkLd(j);
     } catch (e) { add("CRITICAL", "json-ld", p.url, `invalid JSON-LD: ${e.message}`); }
   }
