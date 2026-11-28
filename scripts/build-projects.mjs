@@ -7,6 +7,17 @@ import { CATEGORIES, projects } from "./data/projects.mjs";
 const PRIORITY_CATEGORIES = ["orangeries", "conservatory-transformations", "garden-rooms", "garage-conversions", "outdoor-kitchens"];
 const OTHER_CATEGORIES = Object.keys(CATEGORIES).filter((c) => !PRIORITY_CATEGORIES.includes(c));
 
+// Intro for /projects/: names only the categories that actually have a
+// published project, so it can never claim work we haven't shown.
+function projectsIntro() {
+  const lower = (slug) => CATEGORIES[slug].label.replace(/ Installs$/, "s").toLowerCase();
+  const list = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}` : xs[0]);
+  const withWork = Object.keys(CATEGORIES).filter((c) => projects.some((p) => p.category === c));
+  const without = Object.keys(CATEGORIES).filter((c) => !withWork.includes(c));
+  return `Real jobs we&rsquo;ve completed, with our own photos. So far that&rsquo;s ${list(withWork.map(lower))}.` +
+    (without.length ? ` ${list(without.map(lower)).replace(/^./, (m) => m.toUpperCase())} are added here as real projects are finished; concept images are never shown as completed work.` : "");
+}
+
 // Distinct, genuine copy per priority category for while its project library
 // is still empty — explains what will be published and why, rather than a
 // generic "coming soon" notice repeated five times with the name swapped.
@@ -192,7 +203,7 @@ function writeHub() {
   const body = `${heroTextOnly({
     kicker: "Projects",
     h1: "Project case studies from Hull &amp; East Yorkshire.",
-    intro: "Real completed projects, with real photos &mdash; orangeries, conservatory transformations, garden rooms, garage conversions and outdoor kitchens, plus kitchen, bathroom and full renovation work.",
+    intro: projectsIntro(),
     secondaryCta: { label: "View Our Recent Work", href: "/work.html" },
   })}
     <section class="section">
@@ -236,7 +247,7 @@ ${recentCards}
     "projects/index.html",
     page({
       title: "Renovation Projects & Case Studies in East Yorkshire | EYR",
-      description: "Completed renovation projects in Hull and East Yorkshire: orangeries, conservatory transformations, garden rooms, garage conversions, kitchens and bathrooms.",
+      description: "Completed renovation projects in Hull and East Yorkshire with our own photos: bathrooms in Hull, Hessle and Howden, a Cottingham kitchen and a loft room, with what we did on each.",
       canonical: `${SITE}/projects/`,
       ogImage: "/assets/img/og/work.jpg",
       body,

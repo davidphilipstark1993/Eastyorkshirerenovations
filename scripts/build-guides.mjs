@@ -190,14 +190,18 @@ function usable(section) {
 }
 
 function author() {
-  if (OWNER.name) return { schema: { "@type": "Person", name: OWNER.name, worksFor: { "@id": BUSINESS_ID } }, label: OWNER.name };
+  // Same Person @id as the About page, so every guide points at one author entity.
+  if (OWNER.name) return { schema: { "@type": "Person", "@id": `${SITE}/about.html#owner`, name: OWNER.name, url: `${SITE}/about.html#owner`, jobTitle: "Owner", worksFor: { "@id": BUSINESS_ID } }, label: `<a href="/about.html#owner" rel="author">${OWNER.name}</a>, owner` };
   return { schema: { "@type": "Organization", "@id": BUSINESS_ID, name: BUSINESS_NAME }, label: BUSINESS_NAME };
 }
 
 // ---------------------------------------------------------------------------
 // Page template
 // ---------------------------------------------------------------------------
-function guidePage({ slug, category, title, description, h1, answer, bodyHtml, toc, faqs, related, published, og }) {
+function guidePage({ slug, category, title, description, h1, answer, bodyHtml, toc, faqs, related, published, updated, og }) {
+  // Last content update: a guide's own "updated", else the site-wide UPDATED,
+  // and never earlier than the guide's publication date.
+  const modified = [updated || UPDATED, published].sort().pop();
   const cat = CATEGORIES[category];
   const local = LOCAL_CONTEXT[slug];
   if (!local) throw new Error(`guides/${slug}: no LOCAL_CONTEXT entry`);
@@ -214,7 +218,7 @@ function guidePage({ slug, category, title, description, h1, answer, bodyHtml, t
         <div class="guide-answer">
           <p><strong>In short:</strong> ${answer}</p>
         </div>
-        <p class="byline">By ${by.label}${OWNER.name ? "" : `<!-- TODO(owner): once OWNER.name is set in scripts/data/business.mjs, guides are credited to the owner by name -->`} &middot; Published <time datetime="${published}">${longDate(published)}</time>${published === UPDATED ? "" : ` &middot; Updated <time datetime="${UPDATED}">${longDate(UPDATED)}</time>`}</p>
+        <p class="byline">By ${by.label}${OWNER.name ? "" : `<!-- TODO(owner): once OWNER.name is set in scripts/data/business.mjs, guides are credited to the owner by name -->`} &middot; Published <time datetime="${published}">${longDate(published)}</time>${published === modified ? "" : ` &middot; Updated <time datetime="${modified}">${longDate(modified)}</time>`}</p>
       </div>
     </section>
 
@@ -261,9 +265,9 @@ ${related.map((r) => `            <li><a href="${r.href}">${r.label}</a></li>`).
     headline: plain(h1).slice(0, 110),
     description,
     datePublished: published,
-    dateModified: UPDATED,
+    dateModified: modified,
     author: by.schema,
-    publisher: { "@type": "Organization", "@id": BUSINESS_ID, name: BUSINESS_NAME, logo: { "@type": "ImageObject", url: `${SITE}${LOGO_PATH}` } },
+    publisher: { "@id": BUSINESS_ID },
     mainEntityOfPage: canonical,
     ...(ogImage ? { image: `${SITE}${ogImage}` } : {}),
   };

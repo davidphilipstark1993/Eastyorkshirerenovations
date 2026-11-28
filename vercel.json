@@ -1092,6 +1092,16 @@
       "permanent": true
     },
     {
+      "source": "/guides/damp-chimney-breast",
+      "destination": "/guides/damp-chimney-breast/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/damp-chimney-breast/index.html",
+      "destination": "/guides/damp-chimney-breast/",
+      "permanent": true
+    },
+    {
       "source": "/guides/damp-or-condensation",
       "destination": "/guides/damp-or-condensation/",
       "permanent": true
@@ -1232,6 +1242,16 @@
       "permanent": true
     },
     {
+      "source": "/guides/mould-behind-wardrobes",
+      "destination": "/guides/mould-behind-wardrobes/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/mould-behind-wardrobes/index.html",
+      "destination": "/guides/mould-behind-wardrobes/",
+      "permanent": true
+    },
+    {
       "source": "/guides/orangery-cost-build-time-and-planning",
       "destination": "/guides/orangery-cost-build-time-and-planning/",
       "permanent": true
@@ -1289,6 +1309,26 @@
     {
       "source": "/guides/what-goes-into-a-garage-conversion/index.html",
       "destination": "/guides/what-goes-into-a-garage-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/white-salts-on-walls",
+      "destination": "/guides/white-salts-on-walls/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/white-salts-on-walls/index.html",
+      "destination": "/guides/white-salts-on-walls/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/why-damp-comes-back-after-replastering",
+      "destination": "/guides/why-damp-comes-back-after-replastering/",
+      "permanent": true
+    },
+    {
+      "source": "/guides/why-damp-comes-back-after-replastering/index.html",
+      "destination": "/guides/why-damp-comes-back-after-replastering/",
       "permanent": true
     },
     {

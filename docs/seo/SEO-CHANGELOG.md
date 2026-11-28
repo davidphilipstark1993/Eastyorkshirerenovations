@@ -48,3 +48,15 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 - **Town pages for Walkington, Market Weighton, Goole (general), Driffield, Bridlington, Hornsea and the N/NE Lincs towns:** there is no real local job and no distinct GSC demand yet. The 24 Nov rule is no town page without a real local job. The matrix lists each as a candidate.
 - **A Hessle damp page:** `/hessle.html` already has a damp section, and a separate page would duplicate it.
 - **A separate PIV page:** PIV is covered on `/damp-proofing/condensation-control/`, and no PIV queries appear in GSC.
+
+## 28 Nov 2026: Phase 4, content and authority (branch `seo-phase4-content-2026-11-28`)
+
+| Change | Files | Verified |
+|---|---|---|
+| **4 new damp guides:** why damp comes back after replastering; white salts on walls; damp on a chimney breast; mould behind wardrobes. Each answers the question in the first paragraph, has 3 FAQs (with schema), a local Hull/East Riding section and related links, and is linked from the matching damp service pages (`SERVICE_GUIDES`). External sources are cited only where checked word for word: GOV.UK damp and mould guidance (updated 1 Apr 2026) and East Riding Council's advice for tenants | `scripts/data/damp-guides.mjs`, `scripts/data/guide-local.mjs`, `scripts/build-damp-proofing.mjs` | 755–912 words, depth 2, audit clean |
+| Guide dates: `dateModified` is now per-guide (optional `updated`) and never earlier than `datePublished`. Before, a new guide would have shown "Updated 15 Nov" under "Published 28 Nov" | `scripts/build-guides.mjs` | The new guides show only the published date; existing guides are unchanged |
+| **Author entity:** the byline is "By David, owner", linked to `/about.html#owner` with `rel="author"`. There is one `Person` `@id` (`/about.html#owner`) shared by every guide's Article schema and a Person block on the About page. Article `publisher` is now just a reference to the business `@id`, so there is no longer a second "Organization" type for the same entity | `scripts/build-guides.mjs`, `scripts/build-about.mjs` | – |
+| **Honesty fix on `/projects/`:** the intro claimed "real completed projects, with real photos" of orangeries, conservatories, garden rooms, garage conversions and outdoor kitchens, none of which exist. The intro is now generated from the categories that actually have projects. The meta description was corrected to match, and `work.html` no longer mentions "extensions" | `scripts/build-projects.mjs`, `work.html` | – |
+| New `SEO-CONTENT-STRATEGY.md`: verdicts on all 27 guides, a 111-topic backlog (22 already covered, 89 new), the P1 batch, and the case study intake | `docs/seo/` | – |
+
+**Not done, on purpose:** case studies have not been expanded, because only the owner knows the job details (item E1). Cost articles are blocked on prices (items P2 and C2).
