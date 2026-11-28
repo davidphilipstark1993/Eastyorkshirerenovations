@@ -32,3 +32,7 @@ for (const s of steps) {
   console.log(out[out.length - 1]);
 }
 execFileSync("node", ["scripts/sync-layout.mjs", "--check"], { stdio: "inherit" });
+// SEO audit: fails the build on any CRITICAL issue (broken link, missing
+// canonical/title/H1, sitemap mismatch, orphan page, invalid JSON-LD, ...).
+execFileSync("node", ["scripts/seo-audit.mjs", "--strict"], { stdio: ["ignore", "ignore", "inherit"] });
+console.log("seo-audit: no critical issues");
