@@ -116,7 +116,7 @@ export function header(ctx) {
     : { href: "/contact.html#quote-form", label: "Get a Quote" };
   return `  <header>
     <div class="container navbar">
-      <a class="brand" href="/"><img src="${LOGO_DISPLAY_PATH}" width="148" height="102" alt="East Yorkshire Renovation logo"><span>East Yorkshire Renovation</span></a>
+      <a class="brand" href="/"><picture class="pic"><source type="image/webp" srcset="${LOGO_DISPLAY_PATH.replace(/\.jpg$/, ".webp")}"><img src="${LOGO_DISPLAY_PATH}" width="148" height="102" alt="East Yorkshire Renovation logo"></picture><span>East Yorkshire Renovation</span></a>
       <nav id="primary-navigation" class="nav-links" aria-label="Primary">
 ${NAV.map(navItem).join("\n")}
       </nav>
@@ -189,7 +189,7 @@ export function footer(ctx) {
   <footer>
     <div class="container footer-grid">
       <div>
-        <img class="footer-logo" src="${LOGO_DISPLAY_PATH}" width="148" height="102" alt="East Yorkshire Renovation logo">
+        <picture class="pic"><source type="image/webp" srcset="${LOGO_DISPLAY_PATH.replace(/\.jpg$/, ".webp")}"><img class="footer-logo" src="${LOGO_DISPLAY_PATH}" width="148" height="102" alt="East Yorkshire Renovation logo"></picture>
         <h3>${BUSINESS_NAME}</h3>
         <p>${ADDRESS_LINE}</p>
         <p>Phone: ${phoneLink()}</p>

@@ -14,7 +14,7 @@ Every figure here is measured. Nothing is estimated.
 | Median main-content words (indexable) | 634 |
 | Pages under 300 words | 14 (9 of them under `/projects/`) |
 | Redirects in vercel.json | 144 before this phase, 334 after |
-| Analytics / conversion tracking | None |
+| Analytics / conversion tracking | GA4 and Meta Pixel, consent-gated (`assets/js/consent.js`): `generate_lead` and `contact` events |
 | JSON-LD types in use | HomeAndConstructionBusiness (one `@id`), BreadcrumbList (107 pages), FAQPage (79), Service (51), Article and Person (23 guides), WebSite and WebPage (homepage and hubs), ItemList (2) |
 
 ## Live server (production, 28 Nov 2026)

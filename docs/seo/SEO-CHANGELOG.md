@@ -15,3 +15,18 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 | Sitemap lastmod refreshed by the build | `sitemap.xml` | 103 URLs |
 
 **Total redirects:** 334. Vercel's limit is 2,048.
+
+## 28 Nov 2026: Phase 2, performance and on-page (branch `seo-phase2-performance-2026-11-28`)
+
+| Change | Files | Verified |
+|---|---|---|
+| **Apex redirect 307 → 308**, a Vercel domain setting changed through the API. `https://eastyorkshirerenovation.com/*` now 308s to www | Vercel project settings | curl: 308 on `/` and `/hessle.html` |
+| **WebP for every content image.** I wrote 117 `.webp` files next to their JPEGs, keeping a WebP only when it was at least 15% smaller. In total they are 22.3 MB smaller than the JPEGs. They were encoded with the system Chrome's WebP encoder (q 0.8), because no image tools are installed. The encoder script is not part of the site; to add WebP for new photos, re-run it from the session notes or convert by hand | `assets/img/**/*.webp` | – |
+| `responsive-images.mjs` now wraps each local JPEG `<img>` in `<picture class="pic">` with a WebP `<source>` (same srcset and sizes), but only when every WebP file exists. Older hand-made `<picture>`s also get a phone-sized WebP source. `picture.pic { display: contents }` keeps layout identical | `scripts/responsive-images.mjs`, `assets/css/styles.css`, all pages | Headless Chrome at 320, 375, 390 and 430 px on 13 pages: every loaded image is WebP, nothing is broken, and there is no horizontal overflow. Re-running the script changes nothing |
+| Header and footer logo get a WebP source (16 KB → 5 KB on every page) | `scripts/lib/site.mjs` | `sync-layout --check` reports 0 pages out of date |
+| Cache headers: fonts 1 year `immutable`; images and video 30 days plus `stale-while-revalidate`. HTML, CSS and JS keep Vercel's default revalidation because their filenames are not versioned | `vercel.json` (`headers`; build-guides keeps this key) | after merge |
+| Removed 11 **empty, 0-byte, unreferenced** placeholder JPEGs (`case-*.jpg`, `gallery-*.jpg`, `hero-renovation.jpg`) | `assets/img/` | grep: 0 references |
+
+**Not changed, on purpose:** titles and meta descriptions. Changes from 2, 16 and 24 Nov are still being measured; the next GSC comparison is 17 Nov–14 Dec. Changing titles again now would reset that test. The CTR candidates are listed in `SEO-KEYWORD-MAP.csv` (Phase 3).
+
+**Accessibility:** Lighthouse accessibility is 100 on all 11 baseline pages. The only element under 24 px is the skip link, which is deliberately visible only on keyboard focus.
