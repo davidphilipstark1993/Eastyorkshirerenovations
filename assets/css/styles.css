@@ -491,6 +491,7 @@ main > section:nth-of-type(even) {
 
 .video-wrap video {
   width: 100%;
+  height: auto;
   display: block;
   background: var(--charcoal);
 }

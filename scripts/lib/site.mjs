@@ -325,6 +325,7 @@ export const TOWNS = [
   ["brough", "Brough"],
   ["anlaby", "Anlaby"],
   ["south-cave", "South Cave"],
+  ["howden", "Howden"],
   ["east-riding", "East Riding of Yorkshire"],
 ];
 

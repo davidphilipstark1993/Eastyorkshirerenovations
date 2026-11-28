@@ -265,7 +265,7 @@ export const DAMP_GUIDES = [
       { q: "Is VAT included?", a: "Yes. The £119 damp survey and the £99 landlord report are both total prices, including VAT." },
       { q: "How quickly can you survey?", a: "Get in touch and we will give you the next available date. Pre-purchase surveys are prioritised so the report is with you within 3 days." },
     ],
-    related: ["/damp-proofing/book-a-survey/", "/guides/what-does-a-damp-survey-include/", "/guides/damp-proofing-cost-hull/"],
+    related: ["/damp-proofing/damp-surveys/", "/damp-proofing/book-a-survey/", "/guides/what-does-a-damp-survey-include/", "/guides/damp-proofing-cost-hull/"],
   },
 
   {

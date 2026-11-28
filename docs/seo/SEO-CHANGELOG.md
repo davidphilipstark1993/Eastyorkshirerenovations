@@ -30,3 +30,21 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 **Not changed, on purpose:** titles and meta descriptions. Changes from 2, 16 and 24 Nov are still being measured; the next GSC comparison is 17 Nov–14 Dec. Changing titles again now would reset that test. The CTR candidates are listed in `SEO-KEYWORD-MAP.csv` (Phase 3).
 
 **Accessibility:** Lighthouse accessibility is 100 on all 11 baseline pages. The only element under 24 px is the skip link, which is deliberately visible only on keyboard focus.
+
+**Phase 2 result (Lighthouse mobile, production, 28 Nov after merge):** performance 99–100 on all 11 pages (before: 96–100). `/damp-proofing/` went from 96 to 100, with LCP 2.1 s → 1.7 s. Bathroom LCP 2.0 → 1.6 s, kitchen 2.0 → 1.4 s, Hessle 1.8 → 1.5 s. Full table in `SEO-BASELINE.md`.
+
+## 28 Nov 2026: Phase 3, commercial and geographical (branch `seo-phase3-local-2026-11-28`)
+
+| Change | Files | Evidence / verification |
+|---|---|---|
+| **New page `/howden.html`.** It is justified by a real completed job (the Howden bathroom case study), a verified conservation area (ERYC directory entry `howden`), and Howden being 18 miles from Hessle, inside the 30-mile area. Its content covers that job, the published £6,000 bathroom figure, planning, the £119 damp survey, nearby areas and 3 FAQs. Howden is added to `TOWNS` (so the service ↔ town links are automatic) and to `/areas.html`, and the Howden case study now links to it | `howden.html`, `scripts/lib/site.mjs`, `scripts/data/projects.mjs`, `areas.html` | 495 words, depth 1, 15 inbound links, no overflow at 375 px, all images WebP |
+| **Seven thinner town pages** (Anlaby, Willerby, Kirk Ella, Swanland, North Ferriby, South Cave, Brough) each gain: a "Planning, building control and damp surveys" section with the council's conservation-area status from the **official ERYC appraisal directory** (linked); the £119 survey and 5-day inspection aim; an "Around X" section linking neighbouring town pages; and new FAQs (conservation area and damp survey). FAQ schema is regenerated from the visible questions | the 7 `.html` files | Words: Anlaby 243 → 486, N Ferriby 293 → 427, Willerby 316 → 436, Kirk Ella 310 → 446, Swanland 305 → 435, South Cave 303 → 438, Brough 382 → 523. FAQ counts in the visible page and the schema match |
+| North Ferriby's vague "some properties sit within a conservation area" now names the two real areas (North Ferriby, North Ferriby Parkfield) | `north-ferriby.html` | ERYC directory |
+| Concept videos: `preload="none"` with WebP poster frames (taken from each video) and width/height set. The 14–32 MB MP4s now load only when someone presses play | 3 pages, `assets/img/video/*.webp`, `styles.css` (`height: auto`) | Garage hub page weight was 1,520 KB in Lighthouse before this |
+| Internal links: `/conservatory-transformations/hull/` gets 2 contextual links; the damp survey cost guide links to the damp survey service page | 2 pages, `scripts/data/damp-guides.mjs` | `SEO-INTERNAL-LINKING.md` |
+| New docs: `SEO-KEYWORD-MAP.csv` (34 clusters with GSC figures), `SEO-LOCATION-MATRIX.csv` (26 towns), `SEO-INTERNAL-LINKING.md` | `docs/seo/` | – |
+
+**Deliberately not built:**
+- **Town pages for Walkington, Market Weighton, Goole (general), Driffield, Bridlington, Hornsea and the N/NE Lincs towns:** there is no real local job and no distinct GSC demand yet. The 24 Nov rule is no town page without a real local job. The matrix lists each as a candidate.
+- **A Hessle damp page:** `/hessle.html` already has a damp section, and a separate page would duplicate it.
+- **A separate PIV page:** PIV is covered on `/damp-proofing/condensation-control/`, and no PIV queries appear in GSC.

@@ -1612,6 +1612,11 @@
       "permanent": true
     },
     {
+      "source": "/howden.html/",
+      "destination": "/howden.html",
+      "permanent": true
+    },
+    {
       "source": "/hull.html/",
       "destination": "/hull.html",
       "permanent": true
