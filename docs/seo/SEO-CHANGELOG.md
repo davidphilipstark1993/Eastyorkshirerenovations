@@ -60,3 +60,31 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 | New `SEO-CONTENT-STRATEGY.md`: verdicts on all 27 guides, a 111-topic backlog (22 already covered, 89 new), the P1 batch, and the case study intake | `docs/seo/` | – |
 
 **Not done, on purpose:** case studies have not been expanded, because only the owner knows the job details (item E1). Cost articles are blocked on prices (items P2 and C2).
+
+## 28 Nov 2026: Phase 5, structured data and AI search (branch `seo-phase5-schema-2026-11-28`)
+
+**Audit first.** Every JSON-LD block on all 114 pages was parsed and each `@id` was compared across pages. Before this phase's fixes:
+- the business entity (`/#business`), owner, website and webpage IDs were already consistent: no conflicting type, name, phone, address or URL;
+- there was no rating or review markup (correct, since `REVIEWS` is empty);
+- every breadcrumb had sequential positions and an `item` on all but the last element.
+
+| Change | Files | Why |
+|---|---|---|
+| `provider` in the `Service` schema now references the business `@id` on 32 hand-edited service pages and in the shared `serviceLd` generator. Before, those blocks described an anonymous business with no `@id`, which search engines can read as a second, separate entity | 32 pages, `scripts/lib/layout.mjs` | Entity consistency |
+| `Offer` with price and GBP on the damp survey (£119), pre-purchase survey (£119) and landlord report (£99) `Service` blocks. These are the fixed prices already printed on those pages; nothing else is priced in schema | `scripts/build-damp-proofing.mjs` | Machine-readable pricing that matches the visible text |
+| The audit now warns on any `provider`, `publisher` or `worksFor` without an `@id` | `scripts/seo-audit.mjs` | Regression guard |
+| Meta descriptions for `/projects/` and `/work.html` trimmed under 165 characters | – | – |
+
+### AI search (AEO/GEO) status
+
+| Requirement | State |
+|---|---|
+| Clear factual business description | In the business schema and on the About page and homepage (Hessle base, services, 30-mile area, N Lincs) |
+| Direct answers | Every guide opens with a one-paragraph answer. The homepage has a "Quick answers" FAQ (PR #18). Service pages have visible FAQs, with schema generated from the visible text |
+| Consistent entity | One business `@id`, one owner `Person` `@id`, `sameAs` pointing to the Google profile, Facebook and Instagram |
+| Transparent costs | £119 survey, £99 landlord report and around £6,000 typical bathroom, all visible on the pages and marked up where fixed. Other prices are deliberately not published (owner rule) |
+| Service areas | A plain-text list on About and the areas pages, plus `areaServed` in schema. There is a town page for every place with a real job or verified local content |
+| Accessible HTML | Static HTML: no content or links depend on JavaScript |
+| Sources | New guides cite GOV.UK and ERYC, checked word for word |
+| Crawler access | `robots.txt` allows all. Search crawlers and AI-training crawlers are treated the same until the owner decides (item P3) |
+| Not done, deliberately | No `llms.txt` or other "AI files", because there is no evidence they affect citations and the brief says not to add them. No guarantee of AI citations is implied anywhere |

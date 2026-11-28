@@ -353,7 +353,7 @@ ${faqList(faqs)}      </div>
 `;
 }
 
-function ldService({ name, serviceType, description, canonical, areaServed = AREA_SERVED }) {
+function ldService({ name, serviceType, description, canonical, price, areaServed = AREA_SERVED }) {
   return `
   <script type="application/ld+json">
   ${JSON.stringify(
@@ -366,6 +366,8 @@ function ldService({ name, serviceType, description, canonical, areaServed = ARE
       provider: { "@type": "HomeAndConstructionBusiness", "@id": BUSINESS_ID, name: BUSINESS_NAME, url: `${SITE}/` },
       areaServed: areaServed.map((n) => ({ "@type": "Place", name: n })),
       url: canonical,
+      // Only fixed prices that are shown on the page itself.
+      ...(price ? { offers: { "@type": "Offer", price, priceCurrency: "GBP", url: canonical } } : {}),
     },
     null,
     2
@@ -621,6 +623,7 @@ servicePage({
   service: {
     name: "Damp Surveys in Hull & East Yorkshire",
     serviceType: "Damp survey",
+    price: "119",
     description: "Damp surveys with moisture readings, cause diagnosis (rising damp, penetrating damp or condensation) and a written report, across Hull, East Yorkshire and North Lincolnshire.",
   },
 });
@@ -686,6 +689,7 @@ servicePage({
   service: {
     name: "Pre-Purchase Damp Surveys in Hull & East Yorkshire",
     serviceType: "Pre-purchase damp survey",
+    price: "119",
     description: "Specialist damp surveys for home buyers whose mortgage or home survey has flagged damp, with a written report and quote for any remedial work.",
   },
 });
@@ -755,6 +759,7 @@ servicePage({
   service: {
     name: "Landlord Damp & Mould Reports in Hull & East Yorkshire",
     serviceType: "Damp and mould inspection for landlords",
+    price: "99",
     description: "Damp and mould inspections, written reports and completion records for landlords and letting agents across Hull, East Yorkshire and North Lincolnshire.",
   },
 });

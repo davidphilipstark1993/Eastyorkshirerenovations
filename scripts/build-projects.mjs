@@ -247,7 +247,7 @@ ${recentCards}
     "projects/index.html",
     page({
       title: "Renovation Projects & Case Studies in East Yorkshire | EYR",
-      description: "Completed renovation projects in Hull and East Yorkshire with our own photos: bathrooms in Hull, Hessle and Howden, a Cottingham kitchen and a loft room, with what we did on each.",
+      description: "Completed renovation projects in Hull and East Yorkshire, with our own photos: bathrooms in Hull, Hessle and Howden, a Cottingham kitchen and a loft room.",
       canonical: `${SITE}/projects/`,
       ogImage: "/assets/img/og/work.jpg",
       body,
