@@ -1,14 +1,14 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "eastyorkshirerenovations.vercel.app"
         }
       ],
-      "destination": "https://www.eastyorkshirerenovation.com/:path*",
+      "destination": "https://www.eastyorkshirerenovation.com/$1",
       "permanent": true
     },
     {
