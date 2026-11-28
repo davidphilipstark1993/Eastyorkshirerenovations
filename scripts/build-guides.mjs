@@ -467,10 +467,12 @@ canonical.push({ source: "/index.html", destination: "/", permanent: true });
 for (const f of readdirSync(".").filter((f) => f.endsWith(".html") && f !== "index.html" && f !== "404.html").sort()) {
   canonical.push({ source: `/${f}/`, destination: `/${f}`, permanent: true });
 }
+// "/(.*)" rather than "/:path*": the latter does not match "/" or paths
+// ending in a slash (found in the Phase 7 recrawl, 28 Nov 2026).
 const hostRedirect = {
-  source: "/:path*",
+  source: "/(.*)",
   has: [{ type: "host", value: "eastyorkshirerenovations.vercel.app" }],
-  destination: "https://www.eastyorkshirerenovation.com/:path*",
+  destination: "https://www.eastyorkshirerenovation.com/$1",
   permanent: true,
 };
 const seen = new Set(redirects.map((r) => r.source));

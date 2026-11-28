@@ -87,3 +87,24 @@ Columns: performance / accessibility / best practices / SEO · FCP · LCP · CLS
 All 11 pages meet the brief's lab targets: LCP ≤ 2.5 s, CLS ≤ 0.1, accessibility, best practices and SEO all 100, and performance ≥ 95. The weakest page is `/damp-proofing/` (96, LCP 2.1 s, TBT 170 ms), so Phase 2 starts there. The guide, case study and contact page failed on the first run because of a Lighthouse runtime error and were re-run on their own.
 
 These are lab numbers from a single run per page on a simulated mid-range phone with throttled 4G. They are not field data.
+
+
+## Lighthouse, mobile lab: final (production, 28 Nov 2026, after Phase 6)
+
+| Page | Perf / LCP before | Perf | A11y | BP | SEO | FCP | LCP | CLS | TBT | Page weight KB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `/` | 100 / 1.7 s | 100 | 100 | 100 | 100 | 1.1 s | 1.7 s | 0 | 0 ms | 165 |
+| `/damp-proofing/` | 96 / 2.1 s | 100 | 100 | 100 | 100 | 0.9 s | 1.7 s | 0 | 0 ms | 172 |
+| `/damp-proofing/damp-surveys/` | 100 / 1.4 s | 100 | 100 | 100 | 100 | 0.9 s | 1.3 s | 0 | 0 ms | 171 |
+| `/damp-proofing/book-a-survey/` | 100 / 1.4 s | 100 | 100 | 100 | 100 | 0.8 s | 1.3 s | 0 | 80 ms | 92 |
+| `/bathroom-installs.html` | 99 / 2.0 s | 100 | 100 | 100 | 100 | 0.9 s | 1.7 s | 0 | 0 ms | 186 |
+| `/kitchen-installs.html` | 99 / 2.0 s | 100 | 100 | 100 | 100 | 0.9 s | 1.3 s | 0 | 0 ms | 175 |
+| `/garage-conversions/` | 99 / 2.2 s | 99 | 100 | 100 | 100 | 0.9 s | 2.2 s | 0 | 10 ms | 240 |
+| `/hessle.html` | 100 / 1.8 s | 100 | 100 | 100 | 100 | 0.8 s | 1.5 s | 0 | 40 ms | 133 |
+| `/guides/what-does-a-damp-survey-include/` | 99 / 1.4 s | 100 | 100 | 100 | 100 | 0.8 s | 1.2 s | 0 | 0 ms | 92 |
+| `/projects/bathrooms/hull-bathroom-renovation/` | 100 / 1.9 s | 100 | 100 | 100 | 100 | 0.8 s | 1.5 s | 0 | 0 ms | 187 |
+| `/contact.html` | 100 / 1.6 s | 100 | 100 | 100 | 100 | 0.8 s | 1.4 s | 0 | 0 ms | 119 |
+| `/howden.html` | new page | 100 | 100 | 100 | 100 | 0.8 s | 1.5 s | 0 | 20 ms | 157 |
+| `/guides/mould-behind-wardrobes/` | new page | 100 | 100 | 100 | 100 | 0.8 s | 1.2 s | 0 | 10 ms | 93 |
+
+Every page meets the lab targets: LCP ≤ 2.5 s, CLS 0, performance ≥ 99, and 100 for accessibility, best practices and SEO. The garage page's weight fell from 1,520 KB to 240 KB once its concept videos stopped preloading. These are lab figures from a single run each; there is still no field (CrUX) data.

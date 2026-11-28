@@ -104,3 +104,13 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 **Forms (reviewed, unchanged):** each form has a honeypot field, server-side length limits and control-character stripping, required fields, a success redirect with a confirmation message, and the reply-time promise ("within 3 hours during opening hours") beside it.
 
 **Not built:** the AI concept-visual photo-upload journey (owner item O1, needs confirmation that the offer is real).
+
+## 28 Nov 2026: Phase 7, final testing (branch `seo-phase7-final-2026-11-28`)
+
+**Results on production:**
+- **Recrawl:** all 108 sitemap URLs return 200. Each has a canonical equal to its URL, no noindex, JSON-LD that parses, exactly one H1, and the phone link.
+- **Redirect suite:** 16 of 17 behaved as expected. The failure: `eastyorkshirerenovations.vercel.app` redirected `/hessle.html` but **not** `/` or trailing-slash paths, because a `/:path*` source misses those. **Fixed** by changing the source to `/(.*)` (`scripts/build-guides.mjs`); verified after merge.
+- **Forms:** all three endpoints (`/api/contact`, `/api/damp-enquiry`, `/api/water-assessment`) return 400 when required fields are missing, and 303 to the confirmation page on the honeypot path, which sends no email. A real submission was **not** sent, because it would email the owner. Ask the owner to send one test enquiry per form.
+- **Mobile:** no overflow at 320 px on Howden, two new guides, North Ferriby or the garage page. Video posters render at 16:9, and no MP4 is requested on scroll.
+- **Lighthouse:** 13 pages at 99–100 (table in `SEO-BASELINE.md`).
+- **Docs:** `SEO-SCORECARD.md` written: 193 → 216 out of 250.
