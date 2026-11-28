@@ -139,7 +139,7 @@ export const projects = [
     category: "bathrooms",
     title: "Howden bathroom renovation",
     location: "Howden",
-    locationLink: { label: "Howden, East Yorkshire", href: "/east-riding.html" },
+    locationLink: { label: "Howden, East Yorkshire", href: "/howden.html" },
     service: { label: "Bathroom Installs", href: "/bathroom-installs.html" },
     images: {
       before: [],
