@@ -74,6 +74,26 @@ ${DAMP_AREAS}`,
     html: `<p>Because we do the replastering and making good ourselves, the same local team takes a Hull or East Riding job from treatment through to a wall that is ready to decorate, so you are not waiting on a second trade in between.</p>
 ${DAMP_AREAS}`,
   },
+  "why-damp-comes-back-after-replastering": {
+    heading: DAMP_HEADING,
+    html: `<p>In Hull&rsquo;s solid-walled Victorian and Edwardian terraces, the usual reasons new plaster goes damp again are rain still tracking through failed pointing or a leaking downpipe, and raised yards or paths bridging the damp-proof course. In Beverley&rsquo;s older houses, cement render and gypsum plaster that trap moisture in the wall are a common cause. We do the replastering and making good ourselves, after the cause has been dealt with.</p>
+${DAMP_AREAS}`,
+  },
+  "white-salts-on-walls": {
+    heading: DAMP_HEADING,
+    html: `<p>On Hull&rsquo;s low-lying, high-water-table ground, a band of salts low on a ground-floor wall is worth checking for rising or bridged damp, and in the city&rsquo;s older solid-walled terraces, salts higher up usually follow rain getting through the wall.</p>
+${DAMP_AREAS}`,
+  },
+  "damp-chimney-breast": {
+    heading: DAMP_HEADING,
+    html: `<p>Many of Hull&rsquo;s Victorian and Edwardian terraces still have chimney breasts in most rooms, often with the fireplaces long since blocked up. Where the pots have been sealed without ventilation, or the stacks need repointing, damp chimney breasts are a common result.</p>
+${DAMP_AREAS}`,
+  },
+  "mould-behind-wardrobes": {
+    heading: DAMP_HEADING,
+    html: `<p>In Hull&rsquo;s post-war housing, black mould is usually condensation from sealed windows and poor extraction, and it often starts behind furniture on outside walls. In older solid-walled terraces, the outside walls are colder still, so moving furniture away from them matters even more.</p>
+${DAMP_AREAS}`,
+  },
   "does-a-new-damp-proof-course-fix-rising-damp": {
     heading: DAMP_HEADING,
     html: `<p>In Hull, yards, paths and back gardens raised over the years often end up above the original damp-proof course and bridge it, so a new damp-proof course alone will not help until the ground level is dealt with. In Beverley&rsquo;s older solid-walled houses, cement render and gypsum plaster that trap moisture are a common cause of damp that gets mistaken for rising damp.</p>

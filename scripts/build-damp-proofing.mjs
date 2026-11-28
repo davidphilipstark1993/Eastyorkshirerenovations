@@ -289,19 +289,25 @@ const SERVICE_GUIDES = {
     "how-to-tell-if-its-rising-damp",
     "does-a-new-damp-proof-course-fix-rising-damp",
     "how-long-does-damp-proofing-take",
+    "white-salts-on-walls",
+    "why-damp-comes-back-after-replastering",
     "damp-proofing-cost-hull"
   ],
   "penetrating-damp": [
     "damp-patches-on-internal-walls",
+    "damp-chimney-breast",
+    "why-damp-comes-back-after-replastering",
     "damp-or-condensation",
     "damp-proofing-cost-hull"
   ],
   "condensation-control": [
     "is-black-mould-always-condensation",
+    "mould-behind-wardrobes",
     "damp-or-condensation"
   ],
   "mould-treatment": [
     "is-black-mould-always-condensation",
+    "mould-behind-wardrobes",
     "damp-patches-on-internal-walls",
     "awaabs-law-private-landlords"
   ],

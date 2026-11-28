@@ -473,4 +473,172 @@ export const DAMP_GUIDES = [
     ],
     related: ["/damp-proofing/rising-damp-treatment/", "/guides/how-to-tell-if-its-rising-damp/", "/damp-proofing/#guarantee"],
   },
+
+  // ---- Added 28 Nov 2026 (Phase 4). Sources: GOV.UK damp and mould guidance
+  // (updated 1 April 2026) and East Riding of Yorkshire Council's advice for
+  // council tenants, both quoted only where checked verbatim.
+  {
+    slug: "why-damp-comes-back-after-replastering",
+    published: "2026-11-28",
+    title: "Why Does Damp Come Back After Replastering?",
+    description: "Why damp patches reappear on new plaster: the cause was never fixed, salts in the wall, the wrong plaster, or plastering before the wall dried. And how to stop it.",
+    h1: "Why does damp come back after replastering?",
+    answer: "Usually for one of four reasons: the source of the water was never fixed, salts left in the wall have come through the new plaster, a standard gypsum plaster was used on a wall that needed a salt-resistant one, or the wall was plastered before it had dried. Fresh plaster hides damp for a while but does not stop it.",
+    sections: [
+      {
+        h2: "The cause of the damp was never fixed",
+        html: `<p>Plaster is a finish, not a barrier. If water is still getting into the wall from a leaking gutter or downpipe, eroded pointing, cracked render, a plumbing leak or ground levels built up above the damp-proof course, new plaster will get wet in the same place as the old plaster did, usually within months. This is the most common reason we see. The fix is outside or behind the wall, and replastering only comes after it.</p>`,
+      },
+      {
+        h2: "Salts in the wall have come through",
+        html: `<p>When water evaporates from brick and plaster it leaves dissolved salts behind. Some of these salts, typically from ground water in walls that have had <a href="/guides/how-to-tell-if-its-rising-damp/">rising damp</a>, or from years of coal fires in a <a href="/guides/damp-chimney-breast/">chimney breast</a>, draw moisture out of the air. So a wall can look damp, especially in humid weather, even after the original water source has stopped. If salt-contaminated plaster is left on, or salts are still in the brickwork, they move into the new plaster and the patch returns, often with a white or brown stain. See <a href="/guides/white-salts-on-walls/">why there are white salts on your walls</a>.</p>`,
+      },
+      {
+        h2: "The wrong plaster was used",
+        html: `<p>Standard gypsum plaster is fine on dry walls but is not suited to a wall that has been damp or is carrying salts: it takes up moisture and can soften, stain and break down. After damp treatment we hack off the contaminated plaster and replaster with a salt-resistant plaster system designed for walls recovering from damp, as described on our <a href="/damp-proofing/rising-damp-treatment/">rising damp treatment</a> page. On older solid walls, what goes on the outside matters too: cement render and non-breathable paints can trap moisture in the wall.</p>`,
+      },
+      {
+        h2: "The wall was plastered before it dried",
+        html: `<p>A solid wall that has been wet for years holds a lot of water. Once the source is fixed it dries slowly, often over several months depending on its thickness, the time of year and how well the room is heated and ventilated. Plastering and decorating too early can trap that moisture, and the finish then blisters or stains. Our guide to <a href="/guides/how-long-does-damp-proofing-take/">how long damp proofing takes</a> covers the drying stage.</p>`,
+      },
+      {
+        h2: "It was condensation all along",
+        html: `<p>New plaster does not make a wall any warmer. If the damp is actually condensation, typically mould in the corners of outside walls, around windows or behind furniture, it will come back on new plaster just as it did on the old. That needs better ventilation and steadier heating, not plastering. See <a href="/guides/damp-or-condensation/">damp or condensation?</a></p>`,
+      },
+      {
+        h2: "What to do now",
+        html: `<p>Don&rsquo;t replaster again until the cause is known. Note where the patch is, whether it changes after rain or in cold, humid weather, and whether anything outside lines up with it. Our <a href="/damp-proofing/damp-surveys/">damp survey</a> costs &pound;119, is deducted from any treatment if you go ahead with our quote, and gives you a written report on the cause. Because we also carry out the treatment, we tell you that upfront: the survey is our diagnosis, not an independent one.</p>`,
+      },
+    ],
+    faqs: [
+      { q: "Should I hack off plaster on a damp wall?", a: "Only once the cause is known. Removing plaster exposes the wall and helps it dry, but if the water is still getting in, replastering will fail again. Where salts are present, the contaminated plaster does need to come off before replastering." },
+      { q: "Will waterproof paint or a sealer stop it coming back?", a: "Usually not. It hides the symptom and can trap moisture in the wall, which pushes the damp sideways or upwards and makes the cause harder to diagnose later." },
+      { q: "How long should I wait before decorating new plaster after damp treatment?", a: "Follow the plaster manufacturer's guidance for the system used, and don't seal the wall with vinyl paper or non-breathable paint while it is still drying out. A thick solid wall can take several months to dry fully." },
+    ],
+    related: ["/damp-proofing/rising-damp-treatment/", "/guides/white-salts-on-walls/", "/guides/how-long-does-damp-proofing-take/", "/damp-proofing/damp-surveys/"],
+  },
+
+  {
+    slug: "white-salts-on-walls",
+    published: "2026-11-28",
+    title: "Why Are There White Salts on My Walls?",
+    description: "What the white powder or crystals on walls are, when it's harmless efflorescence and when it points to rising damp, penetrating damp or a chimney problem.",
+    h1: "Why are there white salts on my walls?",
+    answer: "White powdery or crystalline deposits are salts left behind as water evaporates from brick, mortar or plaster, so they show that water is moving through the wall. On new brickwork outside it is usually efflorescence that fades as the wall dries. On inside walls, especially in a band near the floor or on a chimney breast, it points to a damp problem worth diagnosing.",
+    sections: [
+      {
+        h2: "What the white deposit is",
+        html: `<p>Brick, mortar, plaster and the ground all contain soluble salts. When water passes through a wall it dissolves them, and when it evaporates at the surface the salts are left behind as a white fluffy, powdery or crystalline layer. Salts don&rsquo;t grow like mould and won&rsquo;t wipe away permanently: if the wall stays wet, they come back.</p>`,
+      },
+      {
+        h2: "On new or outside brickwork: efflorescence",
+        html: `<p>White bloom on new brickwork, a new wall or fresh pointing is called efflorescence. It is common while the masonry dries out after construction or a wet spell and usually fades over time as rain washes it off. If it keeps appearing in the same place years later, water is getting into that part of the wall, for example from a leaking gutter, a missing coping or a defective sill.</p>`,
+      },
+      {
+        h2: "In a band low on ground-floor walls",
+        html: `<p>Salts in a band up to about a metre high, often with a tide mark, blown plaster and peeling paint, are a classic sign of <a href="/guides/how-to-tell-if-its-rising-damp/">rising damp</a>, or of something bridging the damp-proof course, such as a path, patio or flower bed built up against the wall. Check the outside first: the bridging causes are simpler to fix.</p>`,
+      },
+      {
+        h2: "On a chimney breast",
+        html: `<p>Salts and brown or yellow staining on a chimney breast usually come from the flue: rain getting in at the top, or salts left in the brickwork by years of coal fires that keep drawing moisture from the air. See <a href="/guides/damp-chimney-breast/">what causes damp on a chimney breast</a>.</p>`,
+      },
+      {
+        h2: "In patches higher up the wall",
+        html: `<p>Salts in a patch at any height, especially upstairs or below a window, usually mean <a href="/damp-proofing/penetrating-damp/">penetrating damp</a>: rain getting through the wall from outside. The patch is often worse after heavy or wind-driven rain.</p>`,
+      },
+      {
+        h2: "What to do about it",
+        html: `<p>Brush salts off with a dry brush and vacuum them up. Don&rsquo;t wash them off with water, which dissolves them back into the wall, and don&rsquo;t paint over them with a sealer, which traps the moisture. Then find out where the water is coming from. Salts also matter for the repair: plaster contaminated with them has to come off and be replaced with a salt-resistant system, or <a href="/guides/why-damp-comes-back-after-replastering/">damp comes back after replastering</a>. Our <a href="/damp-proofing/damp-surveys/">&pound;119 damp survey</a> identifies the cause and gives you a written report.</p>`,
+      },
+    ],
+    faqs: [
+      { q: "Are white salts on walls harmful?", a: "The salts themselves aren't usually a health concern, but they show the wall is wet, and damp walls can lead to mould, decay in timber and damaged plaster and decoration." },
+      { q: "Is it salts or white mould?", a: "Salts are crystalline or powdery and sit on the surface of masonry or plaster; mould tends to be fuzzy, often grey, green or black, and grows on organic surfaces such as paint, wallpaper, fabric and timber. If you're not sure, a survey will tell them apart." },
+      { q: "Will efflorescence on new brickwork go away?", a: "Usually, yes, as the new masonry dries and rain washes the surface. If it keeps returning in one spot, look for a water leak into that part of the wall." },
+    ],
+    related: ["/guides/how-to-tell-if-its-rising-damp/", "/guides/damp-chimney-breast/", "/damp-proofing/rising-damp-treatment/", "/damp-proofing/damp-surveys/"],
+  },
+
+  {
+    slug: "damp-chimney-breast",
+    published: "2026-11-28",
+    title: "What Causes Damp on a Chimney Breast? | Causes and Fixes",
+    description: "Why chimney breasts get damp and stained: rain into the stack, failed flashing, unventilated capped flues and salts from old coal fires. How to tell them apart.",
+    h1: "What causes damp on a chimney breast?",
+    answer: "The usual causes are rain getting into the chimney stack or flue (failed flashing, porous brickwork or pointing, or an open pot), a disused chimney that has been capped and blocked with no ventilation, and salts left in the brickwork by years of coal fires, which draw moisture from the air. Often it is a combination, so it pays to diagnose before replastering.",
+    sections: [
+      {
+        h2: "Rain getting into the stack",
+        html: `<p>A chimney stack is exposed on every side. Water can get in through an open pot on a disused flue, through eroded mortar or porous bricks in the stack, or where the flashing that seals the stack to the roof has cracked or slipped. Damp from these routes tends to be worse after heavy or wind-driven rain, and often shows in the loft or on the upstairs chimney breast first. Because roof-level repairs need safe access, they are a job for a roofer.</p>`,
+      },
+      {
+        h2: "A capped chimney with no ventilation",
+        html: `<p>A disused flue still needs air moving through it. If the pot has been sealed and the fireplace blocked up with no vent, moisture inside the flue, whether from rain, the brickwork or the house, can&rsquo;t escape, and the chimney breast stays damp. The usual fix is a ventilated cap or cowl at the top and a vent in the chimney breast at the bottom. East Riding of Yorkshire Council&rsquo;s <a href="https://www.eastriding.gov.uk/url/advice-for-council-tenants/" rel="noopener">condensation advice</a> also tells residents not to block airbricks, vents or chimneys.</p>`,
+      },
+      {
+        h2: "Salts from years of coal fires",
+        html: `<p>Burning coal and wood leaves deposits in the flue that soak into the brickwork over decades. Some of these salts draw moisture from the air, so the chimney breast can show damp patches, brown or yellow staining and blown plaster that come and go with the weather, even when no rain is getting in. The fix is to remove the contaminated plaster and replaster with a salt-resistant system once the stack is watertight and ventilated. See <a href="/guides/white-salts-on-walls/">white salts on walls</a>.</p>`,
+      },
+      {
+        h2: "A flue still in use",
+        html: `<p>If the chimney serves a working fire or appliance and the breast is damp or stained, have the flue checked before anything else. For a gas appliance, that means a Gas Safe registered engineer.</p>`,
+      },
+      {
+        h2: "Telling the causes apart",
+        html: `<ul>
+  <li><strong>Worse after rain, or visible in the loft:</strong> water getting in at roof level.</li>
+  <li><strong>Worse in humid weather, with staining:</strong> salts in the brickwork.</li>
+  <li><strong>Pot sealed and fireplace blocked with no vent:</strong> trapped moisture.</li>
+</ul>
+<p>Our <a href="/damp-proofing/damp-surveys/">damp survey</a> checks the chimney breast, the stack from the ground and the loft where it&rsquo;s accessible, and tells you which applies. It costs &pound;119 and is deducted from any treatment if you go ahead with our quote. Related: <a href="/guides/damp-patches-on-internal-walls/">damp patches on internal walls</a>.</p>`,
+      },
+    ],
+    faqs: [
+      { q: "Can I just replaster a damp chimney breast?", a: "Not on its own. If rain is still getting in, or the flue is sealed with no ventilation, or salts are left in the brickwork, the new plaster will stain and go damp again." },
+      { q: "Should a disused chimney be capped?", a: "Capping stops rain getting in, but the flue should still be ventilated: a ventilated cap or cowl at the top and a vent at the bottom of the chimney breast keep air moving through it." },
+      { q: "Why is my chimney breast damp upstairs but not downstairs?", a: "Damp that is worse higher up, or in the loft, usually points to water getting in at roof level: the flashing, the stack brickwork or an open pot." },
+    ],
+    related: ["/damp-proofing/penetrating-damp/", "/guides/white-salts-on-walls/", "/guides/damp-patches-on-internal-walls/", "/damp-proofing/damp-surveys/"],
+  },
+
+  {
+    slug: "mould-behind-wardrobes",
+    published: "2026-11-28",
+    title: "How to Stop Mould Behind Wardrobes and Furniture",
+    description: "Why mould grows behind wardrobes and sofas on outside walls, how to stop it coming back, and when it's a sign of damp rather than condensation.",
+    h1: "How do you stop mould behind wardrobes?",
+    answer: "Mould behind a wardrobe is almost always condensation: the outside wall behind it is cold, the air trapped there can't move, and moisture settles and feeds mould. Pull the wardrobe away from the wall, move it to an internal wall if you can, don't overfill it, keep the room steadily heated and ventilated, and then clean the mould. If it keeps coming back, or it's on an internal wall, get the wall checked.",
+    sections: [
+      {
+        h2: "Why it happens",
+        html: `<p>Outside walls are the coldest surfaces in a room, and corners and solid walls in older houses are colder still. A wardrobe or sofa pushed against an outside wall stops warm air reaching it and traps still, moist air in the gap, so water condenses on the wall and mould grows where you can&rsquo;t see it. It is usually worst in winter and in bedrooms, where we breathe out moisture all night with the door shut.</p>`,
+      },
+      {
+        h2: "How to stop it",
+        html: `<ul>
+  <li><strong>Let air reach the wall.</strong> East Riding of Yorkshire Council&rsquo;s <a href="https://www.eastriding.gov.uk/url/advice-for-council-tenants/" rel="noopener">advice</a> is to &ldquo;keep furniture away from walls, especially outside walls, so air can move&rdquo; and &ldquo;don&rsquo;t overfill cupboards and wardrobes&rdquo;. Pulling a wardrobe a few centimetres off the wall makes a difference; moving it to an internal wall is better.</li>
+  <li><strong>Keep the room steadily warm.</strong> The same advice recommends low background heat through the day rather than short bursts, because warm air holds more moisture.</li>
+  <li><strong>Get moisture out.</strong> Open a window slightly during the day if it&rsquo;s safe to, keep trickle vents open, use the extractor fan when cooking and showering, and dry clothes outside or in a vented or condensing dryer rather than on radiators.</li>
+</ul>`,
+      },
+      {
+        h2: "Cleaning the mould",
+        html: `<p>Once the cause is dealt with, clean the wall with a mould remover, following the product instructions and keeping the room ventilated, and let it dry before putting furniture back. Cleaning on its own won&rsquo;t solve it: as the <a href="https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2" rel="noopener">government&rsquo;s damp and mould guidance</a> puts it, &ldquo;simply removing surface mould will not prevent the damp and mould from reappearing.&rdquo;</p>`,
+      },
+      {
+        h2: "When it isn't condensation",
+        html: `<p>Look more closely if the mould is on an internal wall, if there&rsquo;s a tide mark or white salts, if the patch is worse after rain, or if it comes back quickly even with the furniture moved. Those point to <a href="/damp-proofing/penetrating-damp/">penetrating damp</a>, a leak or <a href="/guides/how-to-tell-if-its-rising-damp/">rising damp</a> instead. See <a href="/guides/is-black-mould-always-condensation/">is black mould always condensation?</a></p>`,
+      },
+      {
+        h2: "If the whole house is affected",
+        html: `<p>Mould in several rooms, streaming windows every morning and musty smells usually mean the house isn&rsquo;t ventilated well enough for how it&rsquo;s used. Our <a href="/damp-proofing/condensation-control/">condensation control</a> work includes extractor fans and positive input ventilation (PIV) units, sized to the house. If you rent, your landlord is responsible for damp and mould caused by the building; see our guide to <a href="/guides/awaabs-law-private-landlords/">Awaab&rsquo;s Law</a>.</p>`,
+      },
+    ],
+    faqs: [
+      { q: "How far should a wardrobe be from the wall?", a: "There's no official figure. Even a few centimetres lets some air move; the further the better, and an internal wall is best for large furniture." },
+      { q: "Will a dehumidifier stop mould behind furniture?", a: "It can help by lowering the moisture in the air, but it won't warm the wall or move air behind the wardrobe, so moving the furniture and ventilating still matter." },
+      { q: "Is mould behind a wardrobe a sign of rising damp?", a: "Not usually. Mould in that position is most often condensation. Rising damp tends to show as a tide mark, salts and damaged plaster low on ground-floor walls." },
+    ],
+    related: ["/damp-proofing/condensation-control/", "/damp-proofing/mould-treatment/", "/guides/is-black-mould-always-condensation/", "/guides/damp-or-condensation/"],
+  },
 ];

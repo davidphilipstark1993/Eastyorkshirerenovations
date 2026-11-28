@@ -33,3 +33,13 @@ These are items only the owner can answer or do. Nothing here has been guessed o
 |---|---|---|
 | E1 | For each existing case study (Hull, Hessle and Howden bathrooms, Cherry Burton ensuite, Cottingham kitchen, loft room): what the job involved, how long it took, any problems found, and whether the customer is happy to be quoted. The pages are currently 100–170 words each | Phase 4 |
 | E2 | Qualifications, years trading and any trade memberships you want shown. (£2,000,000 public liability cover is already on the site; confirm it is still current.) | Phase 4 |
+
+## Added in Phases 3–4 (28 Nov 2026)
+
+| ID | Item | Blocks |
+|---|---|---|
+| C1 | **Author name:** guides are credited to "David, owner" and link to the About page. Do you want your surname and a photo shown? Both strengthen the author signal. Set `OWNER.name` and `OWNER.photo` in `scripts/data/business.mjs` | Phase 5 (E-E-A-T) |
+| C2 | **Prices for the P1 articles:** PIV supply and fit; walk-in shower; garage-to-bedroom conversion; typical bathroom and kitchen durations | Content backlog |
+| C3 | An **anonymised example damp survey report**, with names, address and photos of people removed | Content and conversion |
+| C4 | Do you do **timber decay inspections**? (Only write timber content if yes) | Content backlog |
+| C5 | **Customer reviews:** the `REVIEWS` list is empty, so no review block shows anywhere. Add genuine ones (the same text as on Google) | Trust |

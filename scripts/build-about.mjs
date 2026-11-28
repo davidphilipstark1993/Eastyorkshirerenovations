@@ -7,7 +7,7 @@
 import { writeFileSync, existsSync } from "fs";
 import { page } from "./lib/layout.mjs";
 import { wrap, reviews, credentialLines, phoneLink } from "./lib/site.mjs";
-import { SITE } from "./lib/constants.mjs";
+import { SITE, BUSINESS_ID } from "./lib/constants.mjs";
 import { OWNER, CREDENTIALS, PUBLIC_LIABILITY, COMPANY } from "./data/business.mjs";
 
 const todo = (what) => `<!-- TODO(owner): ${what} - set it in scripts/data/business.mjs and re-run node scripts/build-about.mjs -->`;
@@ -69,7 +69,7 @@ const body = `    <section class="hero">
       <div class="container split">
         <div>
           <p class="kicker">Who we are</p>
-          <h2 class="section-title">Who runs East Yorkshire Renovation.</h2>
+          <h2 class="section-title" id="owner">Who runs East Yorkshire Renovation.</h2>
           ${ownerIntro}
           <p>We&rsquo;re based on Station Road in Hessle. We work across Hull, Hessle, Cottingham, Beverley and the villages west of the city, and across the Humber into North Lincolnshire for both renovations and damp work. Our damp surveys also reach further out into the East Riding.</p>
           <p>Our work falls into three parts: damp surveys and damp proofing; kitchens, bathrooms and full renovations; and bigger home improvements such as garage conversions, garden rooms and conservatory transformations.</p>
@@ -140,6 +140,9 @@ writeFileSync(
     ogImage: "/assets/img/og/about.jpg",
     body,
     breadcrumbs: [{ name: "Home", item: `${SITE}/` }, { name: "About" }],
+    // The author entity the guides point at (same @id). Only facts already on
+    // this page: name, role, and that he carries out the damp surveys.
+    extraLd: OWNER.name ? [{ "@context": "https://schema.org", "@type": "Person", "@id": `${SITE}/about.html#owner`, name: OWNER.name, jobTitle: "Owner", url: `${SITE}/about.html#owner`, worksFor: { "@id": BUSINESS_ID }, knowsAbout: ["Damp surveys", "Damp proofing", "Condensation and ventilation", "Home renovation"] }] : [],
   })
 );
 console.log("wrote about.html");
