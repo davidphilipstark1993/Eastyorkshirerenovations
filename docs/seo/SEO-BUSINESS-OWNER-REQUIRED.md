@@ -15,7 +15,7 @@ These are items only the owner can answer or do. Nothing here has been guessed o
 | ID | Item | Blocks |
 |---|---|---|
 | P1 | Confirm these published prices are still correct: **£119 damp survey**, **£99 landlord damp report**, **around £6,000 typical bathroom**, and water treatment "provisional launch prices" of **£1,795–£4,495** | Phase 3 |
-| P2 | *(carried)* Kitchen typical price: nothing is published yet | Phase 3 |
+| P2 | ~~Kitchen typical price~~ **Done 29 Nov:** "on average around £8,500 supply and fit" is now on the kitchen page, the homepage FAQ and the cost guide | – |
 | P3 | AI crawlers: `robots.txt` currently allows everything, including GPTBot, ClaudeBot and Google-Extended (used for AI training). Keep allowing them, or allow search crawlers only and block training? | Phase 5 |
 | P4 | *(carried)* Are you Part P registered? Do you offer roof repairs? Do you do landlord refurbishment work (not only damp reports)? | Phases 3–4 |
 
@@ -38,7 +38,7 @@ These are items only the owner can answer or do. Nothing here has been guessed o
 
 | ID | Item | Blocks |
 |---|---|---|
-| C1 | **Author name:** guides are credited to "David, owner" and link to the About page. Do you want your surname and a photo shown? Both strengthen the author signal. Set `OWNER.name` and `OWNER.photo` in `scripts/data/business.mjs` | Phase 5 (E-E-A-T) |
+| C1 | ~~Author name~~ **Decided 29 Nov: first name only, no photo.** Kept as "David, owner". Previously: guides are credited to "David, owner" and link to the About page. Do you want your surname and a photo shown? Both strengthen the author signal. Set `OWNER.name` and `OWNER.photo` in `scripts/data/business.mjs` | Phase 5 (E-E-A-T) |
 | C2 | **Prices for the P1 articles:** PIV supply and fit; walk-in shower; garage-to-bedroom conversion; typical bathroom and kitchen durations | Content backlog |
 | C3 | An **anonymised example damp survey report**, with names, address and photos of people removed | Content and conversion |
 | C4 | Do you do **timber decay inspections**? (Only write timber content if yes) | Content backlog |

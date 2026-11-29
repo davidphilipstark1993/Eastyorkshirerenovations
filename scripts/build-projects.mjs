@@ -2,7 +2,11 @@ import { mkdirSync, writeFileSync, existsSync } from "fs";
 import { page, heroTextOnly, quoteCallout, itemListData } from "./lib/layout.mjs";
 import { SITE } from "./lib/constants.mjs";
 import { writeProjectPage } from "./lib/project-template.mjs";
-import { CATEGORIES, projects } from "./data/projects.mjs";
+import { CATEGORIES, projects as allProjects } from "./data/projects.mjs";
+
+// Entries with draft: true are templates waiting for real job details; they
+// are never built, linked, listed or put in the sitemap.
+const projects = allProjects.filter((p) => !p.draft);
 
 const PRIORITY_CATEGORIES = ["orangeries", "conservatory-transformations", "garden-rooms", "garage-conversions", "outdoor-kitchens"];
 const OTHER_CATEGORIES = Object.keys(CATEGORIES).filter((c) => !PRIORITY_CATEGORIES.includes(c));

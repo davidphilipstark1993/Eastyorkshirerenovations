@@ -226,4 +226,130 @@ export const projects = [
     related: [{ label: "Full House Renovations", href: "/full-house-renovations.html" }, { label: "Plastering", href: "/plastering.html" }, { label: "Decorating", href: "/decorating.html" }],
     faqs: null,
   },
+
+  // TEMPLATE, not published (draft: true). Fill in from a real job in Beverley,
+  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  {
+    draft: true,
+    slug: "beverley-TODO-job-type",            // e.g. "beverley-kitchen-renovation"
+    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
+    title: "Beverley TODO renovation",
+    location: "Beverley",
+    locationLink: { label: "Beverley", href: "/beverley.html" },
+    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
+    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
+    summary: "TODO: one line on what the job was.",
+    workCompleted: "TODO: what we actually did.",
+    outcome: "TODO: the finished result.",
+    materials: null,                       // ["TODO", ...]
+    heading: "TODO: descriptive H1, e.g. 'Beverley kitchen with ...'",
+    seoTitle: "TODO under 60 characters",
+    problem: null,                         // what the customer came to us with
+    found: null,                           // what we found when we opened it up
+    priceBand: null,                       // only if you're happy to publish it
+    duration: null,                        // days on site
+    quote: null,                           // { text, name } - the customer's own words, with permission
+    related: [],
+    faqs: null,
+  },
+  // TEMPLATE, not published (draft: true). Fill in from a real job in Hull,
+  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  {
+    draft: true,
+    slug: "hull-TODO-job-type",            // e.g. "hull-kitchen-renovation"
+    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
+    title: "Hull TODO renovation",
+    location: "Hull",
+    locationLink: { label: "Hull", href: "/hull.html" },
+    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
+    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
+    summary: "TODO: one line on what the job was.",
+    workCompleted: "TODO: what we actually did.",
+    outcome: "TODO: the finished result.",
+    materials: null,                       // ["TODO", ...]
+    heading: "TODO: descriptive H1, e.g. 'Hull kitchen with ...'",
+    seoTitle: "TODO under 60 characters",
+    problem: null,                         // what the customer came to us with
+    found: null,                           // what we found when we opened it up
+    priceBand: null,                       // only if you're happy to publish it
+    duration: null,                        // days on site
+    quote: null,                           // { text, name } - the customer's own words, with permission
+    related: [],
+    faqs: null,
+  },
+  // TEMPLATE, not published (draft: true). Fill in from a real job in Hessle,
+  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  {
+    draft: true,
+    slug: "hessle-TODO-job-type",            // e.g. "hessle-kitchen-renovation"
+    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
+    title: "Hessle TODO renovation",
+    location: "Hessle",
+    locationLink: { label: "Hessle", href: "/hessle.html" },
+    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
+    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
+    summary: "TODO: one line on what the job was.",
+    workCompleted: "TODO: what we actually did.",
+    outcome: "TODO: the finished result.",
+    materials: null,                       // ["TODO", ...]
+    heading: "TODO: descriptive H1, e.g. 'Hessle kitchen with ...'",
+    seoTitle: "TODO under 60 characters",
+    problem: null,                         // what the customer came to us with
+    found: null,                           // what we found when we opened it up
+    priceBand: null,                       // only if you're happy to publish it
+    duration: null,                        // days on site
+    quote: null,                           // { text, name } - the customer's own words, with permission
+    related: [],
+    faqs: null,
+  },
+  // TEMPLATE, not published (draft: true). Fill in from a real job in Swanland,
+  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  {
+    draft: true,
+    slug: "swanland-TODO-job-type",            // e.g. "swanland-kitchen-renovation"
+    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
+    title: "Swanland TODO renovation",
+    location: "Swanland",
+    locationLink: { label: "Swanland", href: "/swanland.html" },
+    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
+    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
+    summary: "TODO: one line on what the job was.",
+    workCompleted: "TODO: what we actually did.",
+    outcome: "TODO: the finished result.",
+    materials: null,                       // ["TODO", ...]
+    heading: "TODO: descriptive H1, e.g. 'Swanland kitchen with ...'",
+    seoTitle: "TODO under 60 characters",
+    problem: null,                         // what the customer came to us with
+    found: null,                           // what we found when we opened it up
+    priceBand: null,                       // only if you're happy to publish it
+    duration: null,                        // days on site
+    quote: null,                           // { text, name } - the customer's own words, with permission
+    related: [],
+    faqs: null,
+  },
+  // TEMPLATE, not published (draft: true). Fill in from a real job in North Ferriby,
+  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  {
+    draft: true,
+    slug: "north-ferriby-TODO-job-type",            // e.g. "north-ferriby-kitchen-renovation"
+    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
+    title: "North Ferriby TODO renovation",
+    location: "North Ferriby",
+    locationLink: { label: "North Ferriby", href: "/north-ferriby.html" },
+    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
+    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
+    summary: "TODO: one line on what the job was.",
+    workCompleted: "TODO: what we actually did.",
+    outcome: "TODO: the finished result.",
+    materials: null,                       // ["TODO", ...]
+    heading: "TODO: descriptive H1, e.g. 'North Ferriby kitchen with ...'",
+    seoTitle: "TODO under 60 characters",
+    problem: null,                         // what the customer came to us with
+    found: null,                           // what we found when we opened it up
+    priceBand: null,                       // only if you're happy to publish it
+    duration: null,                        // days on site
+    quote: null,                           // { text, name } - the customer's own words, with permission
+    related: [],
+    faqs: null,
+  },
 ];
