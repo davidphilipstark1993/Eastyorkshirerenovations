@@ -227,129 +227,131 @@ export const projects = [
     faqs: null,
   },
 
-  // TEMPLATE, not published (draft: true). Fill in from a real job in Beverley,
-  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
+  // during and after photos are added; then delete the draft line.
   {
     draft: true,
-    slug: "beverley-TODO-job-type",            // e.g. "beverley-kitchen-renovation"
-    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
-    title: "Beverley TODO renovation",
+    slug: "beverley-garage-conversion",
+    category: "garage-conversions",
+    title: "Beverley garage conversion",
     location: "Beverley",
     locationLink: { label: "Beverley", href: "/beverley.html" },
-    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
-    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
-    summary: "TODO: one line on what the job was.",
-    workCompleted: "TODO: what we actually did.",
-    outcome: "TODO: the finished result.",
-    materials: null,                       // ["TODO", ...]
-    heading: "TODO: descriptive H1, e.g. 'Beverley kitchen with ...'",
-    seoTitle: "TODO under 60 characters",
-    problem: null,                         // what the customer came to us with
-    found: null,                           // what we found when we opened it up
-    priceBand: null,                       // only if you're happy to publish it
-    duration: null,                        // days on site
-    quote: null,                           // { text, name } - the customer's own words, with permission
-    related: [],
+    service: { label: "Garage Conversions", href: "/garage-conversions/" },
+    images: { before: [], during: [], after: [] }, // TODO(owner): photos
+    summary: "An unused garage in Beverley turned into an insulated room that can be used all year, without building an extension.",
+    metaDescription: "Garage conversion in Beverley: new front wall and window, full insulation, moisture protection, electrics, plastering and flooring in 10 working days.",
+    workCompleted: "We removed the garage door and built a new external wall with a window, then insulated the floor, walls and ceiling, added moisture protection and prepared the floor. Inside we built studwork, altered the electrics, plasterboarded and plastered, then fitted the flooring and skirting boards and decorated.",
+    outcome: "A cold garage that had become a storage space is now a bright, warm room used as part of the house, with no change to the footprint of the property.",
+    materials: null,
+    heading: "Beverley garage turned into a warm, usable room",
+    seoTitle: "Garage Conversion in Beverley | Case Study | EYR",
+    problem: "The garage had become a storage area. The homeowners wanted a comfortable, fully insulated room they could use all year, without the cost and disruption of a traditional extension.",
+    found: "Once the internal finishes came off, the floor was uneven, the existing insulation was not enough, and the room needed extra moisture protection to stay warm and dry. We talked the homeowners through this and agreed the extra work before carrying on.",
+    priceBand: "£8,000–£12,000",
+    duration: "10 working days",
+    quote: null, // TODO(owner): customer's own words, with permission
+    related: [{ label: "Garage Conversions", href: "/garage-conversions/" }, { label: "Garage conversion costs and regulations", href: "/guides/garage-conversion-cost-planning-and-regulations/" }, { label: "Plastering", href: "/plastering.html" }],
     faqs: null,
   },
-  // TEMPLATE, not published (draft: true). Fill in from a real job in Hull,
-  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  // Supplied by the owner 29 Nov 2026. Stays a draft until the photos are
+  // added AND the specifics below are filled in (the cause found and the
+  // treatment used). Needs a "damp-proofing" entry in CATEGORIES when published.
   {
     draft: true,
-    slug: "hull-TODO-job-type",            // e.g. "hull-kitchen-renovation"
-    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
-    title: "Hull TODO renovation",
+    slug: "hull-damp-investigation-and-replastering",
+    category: "damp-proofing",
+    title: "Hull damp investigation and repair",
     location: "Hull",
-    locationLink: { label: "Hull", href: "/hull.html" },
-    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
-    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
-    summary: "TODO: one line on what the job was.",
-    workCompleted: "TODO: what we actually did.",
-    outcome: "TODO: the finished result.",
-    materials: null,                       // ["TODO", ...]
-    heading: "TODO: descriptive H1, e.g. 'Hull kitchen with ...'",
-    seoTitle: "TODO under 60 characters",
-    problem: null,                         // what the customer came to us with
-    found: null,                           // what we found when we opened it up
-    priceBand: null,                       // only if you're happy to publish it
-    duration: null,                        // days on site
-    quote: null,                           // { text, name } - the customer's own words, with permission
-    related: [],
+    locationLink: { label: "Hull", href: "/damp-proofing/hull/" },
+    service: { label: "Damp Proofing", href: "/damp-proofing/" },
+    images: { before: [], during: [], after: [] }, // TODO(owner): photos
+    summary: "Damp patches in a Hull house kept coming back after redecorating. We found the cause, fixed it and replastered.",
+    workCompleted: "We inspected the walls and took moisture readings, then removed the damaged plaster and checked where water could be getting in. We put right the cause (TODO(owner): what it was), applied a damp treatment (TODO(owner): which system), replastered the affected walls ready for decoration, and gave the owner advice on ventilation, drying and maintenance.",
+    outcome: "The walls were restored and ready to decorate once the drying period was over. Because the cause was dealt with rather than covered up, the damp should not keep returning as it did after the earlier redecorating.",
+    materials: null,
+    heading: "Damp that kept coming back in a Hull house",
+    seoTitle: "Damp Investigation and Repair in Hull | Case Study | EYR",
+    problem: "Damp patches, crumbling plaster and staining kept appearing on internal walls. Redecorating had only hidden them for a while. The owner wanted the cause found and fixed, not covered up.",
+    found: "Moisture readings and removing sections of plaster showed deteriorated plaster and moisture coming into the wall (TODO(owner): from where, e.g. a leaking downpipe, failed pointing or a bridged damp-proof course). Decorating could never have fixed it.",
+    priceBand: "£1,500–£3,000",
+    duration: "5 working days",
+    quote: null, // TODO(owner): customer's own words, with permission
+    related: [{ label: "Damp Surveys", href: "/damp-proofing/damp-surveys/" }, { label: "Why damp comes back after replastering", href: "/guides/why-damp-comes-back-after-replastering/" }, { label: "Damp proofing in Hull", href: "/damp-proofing/hull/" }],
     faqs: null,
   },
-  // TEMPLATE, not published (draft: true). Fill in from a real job in Hessle,
-  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
+  // during and after photos are added; then delete the draft line.
   {
     draft: true,
-    slug: "hessle-TODO-job-type",            // e.g. "hessle-kitchen-renovation"
-    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
-    title: "Hessle TODO renovation",
+    slug: "hessle-family-bathroom-refurbishment", // not "hessle-bathroom-renovation": that slug is the existing case study
+    category: "bathrooms",
+    title: "Hessle family bathroom refurbishment",
     location: "Hessle",
     locationLink: { label: "Hessle", href: "/hessle.html" },
-    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
-    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
-    summary: "TODO: one line on what the job was.",
-    workCompleted: "TODO: what we actually did.",
-    outcome: "TODO: the finished result.",
-    materials: null,                       // ["TODO", ...]
-    heading: "TODO: descriptive H1, e.g. 'Hessle kitchen with ...'",
-    seoTitle: "TODO under 60 characters",
-    problem: null,                         // what the customer came to us with
-    found: null,                           // what we found when we opened it up
-    priceBand: null,                       // only if you're happy to publish it
-    duration: null,                        // days on site
-    quote: null,                           // { text, name } - the customer's own words, with permission
-    related: [],
+    service: { label: "Bathroom Installs", href: "/bathroom-installs.html" },
+    images: { before: [], during: [], after: [] }, // TODO(owner): photos
+    summary: "An outdated family bathroom in Hessle refitted with modern fittings, better storage and easy-clean surfaces.",
+    workCompleted: "We stripped out the old suite and the wall and floor coverings, repaired the damaged floor, altered the plumbing, and prepared and waterproofed the wet areas. Then we fitted the new suite and bathroom furniture, tiled the walls and floor, and finished, sealed and tested everything.",
+    outcome: "A modern, practical family bathroom with more storage and surfaces that are easy to keep clean.",
+    materials: null,
+    heading: "Hessle family bathroom, refitted from the floor up",
+    seoTitle: "Family Bathroom Refurbishment in Hessle | EYR",
+    problem: "The bathroom was dated and no longer suited the household. The homeowners wanted a contemporary, practical room with better storage, modern fittings and surfaces that are easier to clean.",
+    found: "Once the old suite and tiles were off, parts of the floor had deteriorated, some plumbing connections were ageing, and the surfaces behind the old tiles had been poorly prepared. We put all of this right before fitting the new bathroom.",
+    priceBand: "£5,000–£8,000",
+    duration: "8 working days",
+    quote: null, // TODO(owner)
+    related: [{ label: "Bathroom renovations", href: "/bathroom-installs.html" }, { label: "Kitchen and bathroom renovation costs", href: "/guides/kitchen-and-bathroom-renovation-costs/" }, { label: "Renovations in Hessle", href: "/hessle.html" }],
     faqs: null,
   },
-  // TEMPLATE, not published (draft: true). Fill in from a real job in Swanland,
-  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
+  // during and after photos are added; then delete the draft line.
   {
     draft: true,
-    slug: "swanland-TODO-job-type",            // e.g. "swanland-kitchen-renovation"
-    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
-    title: "Swanland TODO renovation",
+    slug: "swanland-conservatory-conversion",
+    category: "conservatory-transformations",
+    title: "Swanland conservatory conversion",
     location: "Swanland",
     locationLink: { label: "Swanland", href: "/swanland.html" },
-    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
-    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
-    summary: "TODO: one line on what the job was.",
-    workCompleted: "TODO: what we actually did.",
-    outcome: "TODO: the finished result.",
-    materials: null,                       // ["TODO", ...]
-    heading: "TODO: descriptive H1, e.g. 'Swanland kitchen with ...'",
-    seoTitle: "TODO under 60 characters",
-    problem: null,                         // what the customer came to us with
-    found: null,                           // what we found when we opened it up
-    priceBand: null,                       // only if you're happy to publish it
-    duration: null,                        // days on site
-    quote: null,                           // { text, name } - the customer's own words, with permission
-    related: [],
+    service: { label: "Conservatory Transformations", href: "/conservatory-transformations/" },
+    images: { before: [], during: [], after: [] }, // TODO(owner): photos
+    summary: "A Swanland conservatory that was too hot in summer and too cold in winter, insulated and finished inside as a year-round room.",
+    workCompleted: "We removed the internal finishes and assessed the structure, then insulated it and improved the junctions with the house. We built an internal framework, plasterboarded and plastered, altered the electrics and lighting, fitted new flooring and skirting boards, and decorated.",
+    outcome: "A room that is far more comfortable through the seasons and looks like part of the house, instead of a space that depended on the weather.",
+    materials: null,
+    heading: "Swanland conservatory made usable all year",
+    seoTitle: "Conservatory Conversion in Swanland | Case Study | EYR",
+    problem: "The conservatory was uncomfortably warm in summer and often too cold in winter. The homeowners wanted to keep the space but make it comfortable, better insulated and better looking, so it felt like part of the house.",
+    found: "When the existing finishes came off, the insulation was limited, and several junctions between the conservatory and the house needed extra attention. We agreed the improvements with the homeowners before going further.",
+    priceBand: "£7,000–£12,000",
+    duration: "10 working days",
+    quote: null, // TODO(owner)
+    related: [{ label: "Conservatory transformations", href: "/conservatory-transformations/" }, { label: "Making a conservatory usable all year", href: "/guides/make-a-conservatory-usable-all-year/" }, { label: "Renovations in Swanland", href: "/swanland.html" }],
     faqs: null,
   },
-  // TEMPLATE, not published (draft: true). Fill in from a real job in North Ferriby,
-  // add the photos, then delete the draft line and run node scripts/build-all.mjs.
+  // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
+  // during and after photos are added; then delete the draft line.
   {
     draft: true,
-    slug: "north-ferriby-TODO-job-type",            // e.g. "north-ferriby-kitchen-renovation"
-    category: "TODO",                      // bathrooms | kitchens | full-house-renovations | garage-conversions | ...
-    title: "North Ferriby TODO renovation",
+    slug: "north-ferriby-internal-refurbishment",
+    category: "full-house-renovations",
+    title: "North Ferriby internal refurbishment",
     location: "North Ferriby",
     locationLink: { label: "North Ferriby", href: "/north-ferriby.html" },
-    service: { label: "TODO", href: "TODO" },  // e.g. { label: "Kitchen Installs", href: "/kitchen-installs.html" }
-    images: { before: [], during: [], after: [] }, // { src: "/assets/img/project/<name>" (no extension), alt: "what the photo shows" }
-    summary: "TODO: one line on what the job was.",
-    workCompleted: "TODO: what we actually did.",
-    outcome: "TODO: the finished result.",
-    materials: null,                       // ["TODO", ...]
-    heading: "TODO: descriptive H1, e.g. 'North Ferriby kitchen with ...'",
-    seoTitle: "TODO under 60 characters",
-    problem: null,                         // what the customer came to us with
-    found: null,                           // what we found when we opened it up
-    priceBand: null,                       // only if you're happy to publish it
-    duration: null,                        // days on site
-    quote: null,                           // { text, name } - the customer's own words, with permission
-    related: [],
+    service: { label: "Full House Renovations", href: "/full-house-renovations.html" },
+    images: { before: [], during: [], after: [] }, // TODO(owner): photos
+    summary: "Several dated rooms in a North Ferriby home repaired and refurbished by one team, without structural work.",
+    workCompleted: "We removed the old fixtures and finishes, carried out internal repairs, repaired walls and ceilings, plastered and skimmed, and prepared and laid new flooring. We also replaced joinery and skirting boards, made electrical and plumbing alterations where needed, then decorated, snagged and handed over after a final inspection.",
+    outcome: "A fresh, modern interior with the underlying repairs done properly, organised through one firm instead of several separate contractors.",
+    materials: null,
+    heading: "North Ferriby home refurbished room by room",
+    seoTitle: "Property Refurbishment in North Ferriby | Case Study | EYR",
+    problem: "Many of the internal finishes were dated, and earlier repairs had left several areas needing more work. The homeowners wanted one coordinated renovation instead of organising several contractors themselves.",
+    found: "Under the old finishes there was damaged plasterwork, uneven surfaces, deteriorated flooring in places, and earlier repairs that needed redoing. We explained each finding and agreed any extra work before doing it.",
+    priceBand: "£10,000–£15,000",
+    duration: "15 working days",
+    quote: null, // TODO(owner)
+    related: [{ label: "Full house renovations", href: "/full-house-renovations.html" }, { label: "Planning a full house renovation", href: "/guides/planning-a-full-house-renovation/" }, { label: "Renovations in North Ferriby", href: "/north-ferriby.html" }],
     faqs: null,
   },
 ];
