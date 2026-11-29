@@ -227,7 +227,7 @@ ${priorityCards}
         <div class="cards">
 ${recentCards}
         </div>
-        <p>See all our <a href="/work.html">recent work</a>, or browse by service: <a href="/projects/kitchens/">kitchens</a>, <a href="/projects/bathrooms/">bathrooms</a>, <a href="/projects/full-house-renovations/">full house renovations</a>.</p>
+        <p>See all our <a href="/work.html">recent work</a>, or browse by service: <a href="/projects/kitchens/">kitchens</a>, <a href="/projects/bathrooms/">bathrooms</a>, <a href="/projects/full-house-renovations/">full house renovations</a>, <a href="/projects/damp-proofing/">damp proofing</a>.</p>
       </div>
     </section>
 

@@ -1472,6 +1472,16 @@
       "permanent": true
     },
     {
+      "source": "/projects/bathrooms/hessle-family-bathroom-refurbishment",
+      "destination": "/projects/bathrooms/hessle-family-bathroom-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/bathrooms/hessle-family-bathroom-refurbishment/index.html",
+      "destination": "/projects/bathrooms/hessle-family-bathroom-refurbishment/",
+      "permanent": true
+    },
+    {
       "source": "/projects/bathrooms/howden-bathroom-renovation",
       "destination": "/projects/bathrooms/howden-bathroom-renovation/",
       "permanent": true
@@ -1502,6 +1512,36 @@
       "permanent": true
     },
     {
+      "source": "/projects/conservatory-transformations/swanland-conservatory-conversion",
+      "destination": "/projects/conservatory-transformations/swanland-conservatory-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/conservatory-transformations/swanland-conservatory-conversion/index.html",
+      "destination": "/projects/conservatory-transformations/swanland-conservatory-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/damp-proofing",
+      "destination": "/projects/damp-proofing/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/damp-proofing/index.html",
+      "destination": "/projects/damp-proofing/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/damp-proofing/hull-damp-investigation-and-replastering",
+      "destination": "/projects/damp-proofing/hull-damp-investigation-and-replastering/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/damp-proofing/hull-damp-investigation-and-replastering/index.html",
+      "destination": "/projects/damp-proofing/hull-damp-investigation-and-replastering/",
+      "permanent": true
+    },
+    {
       "source": "/projects/full-house-renovations",
       "destination": "/projects/full-house-renovations/",
       "permanent": true
@@ -1522,6 +1562,16 @@
       "permanent": true
     },
     {
+      "source": "/projects/full-house-renovations/north-ferriby-internal-refurbishment",
+      "destination": "/projects/full-house-renovations/north-ferriby-internal-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/north-ferriby-internal-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/north-ferriby-internal-refurbishment/",
+      "permanent": true
+    },
+    {
       "source": "/projects/garage-conversions",
       "destination": "/projects/garage-conversions/",
       "permanent": true
@@ -1529,6 +1579,16 @@
     {
       "source": "/projects/garage-conversions/index.html",
       "destination": "/projects/garage-conversions/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/garage-conversions/beverley-garage-conversion",
+      "destination": "/projects/garage-conversions/beverley-garage-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/garage-conversions/beverley-garage-conversion/index.html",
+      "destination": "/projects/garage-conversions/beverley-garage-conversion/",
       "permanent": true
     },
     {

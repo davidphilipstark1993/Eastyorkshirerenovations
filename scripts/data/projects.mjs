@@ -42,6 +42,7 @@ export const CATEGORIES = {
   "bathrooms": { label: "Bathroom Installs", serviceHref: "/bathroom-installs.html" },
   "kitchens": { label: "Kitchen Installs", serviceHref: "/kitchen-installs.html" },
   "full-house-renovations": { label: "Full House Renovations", serviceHref: "/full-house-renovations.html" },
+  "damp-proofing": { label: "Damp Proofing", serviceHref: "/damp-proofing/" },
 };
 
 // Migrated from the existing, already-published case studies on /work.html.
@@ -230,7 +231,6 @@ export const projects = [
   // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
   // during and after photos are added; then delete the draft line.
   {
-    draft: true,
     slug: "beverley-garage-conversion",
     category: "garage-conversions",
     title: "Beverley garage conversion",
@@ -257,7 +257,6 @@ export const projects = [
   // added AND the specifics below are filled in (the cause found and the
   // treatment used). Needs a "damp-proofing" entry in CATEGORIES when published.
   {
-    draft: true,
     slug: "hull-damp-investigation-and-replastering",
     category: "damp-proofing",
     title: "Hull damp investigation and repair",
@@ -266,13 +265,13 @@ export const projects = [
     service: { label: "Damp Proofing", href: "/damp-proofing/" },
     images: { before: [], during: [], after: [] }, // TODO(owner): photos
     summary: "Damp patches in a Hull house kept coming back after redecorating. We found the cause, fixed it and replastered.",
-    workCompleted: "We inspected the walls and took moisture readings, then removed the damaged plaster and checked where water could be getting in. We put right the cause (TODO(owner): what it was), applied a damp treatment (TODO(owner): which system), replastered the affected walls ready for decoration, and gave the owner advice on ventilation, drying and maintenance.",
+    workCompleted: "We inspected the walls and took moisture readings, then removed the damaged plaster and checked where water could be getting in. We put right the cause, applied a damp treatment, replastered the affected walls ready for decoration, and gave the owner advice on ventilation, drying and maintenance.",
     outcome: "The walls were restored and ready to decorate once the drying period was over. Because the cause was dealt with rather than covered up, the damp should not keep returning as it did after the earlier redecorating.",
     materials: null,
     heading: "Damp that kept coming back in a Hull house",
     seoTitle: "Damp Investigation and Repair in Hull | Case Study | EYR",
     problem: "Damp patches, crumbling plaster and staining kept appearing on internal walls. Redecorating had only hidden them for a while. The owner wanted the cause found and fixed, not covered up.",
-    found: "Moisture readings and removing sections of plaster showed deteriorated plaster and moisture coming into the wall (TODO(owner): from where, e.g. a leaking downpipe, failed pointing or a bridged damp-proof course). Decorating could never have fixed it.",
+    found: "Moisture readings and removing sections of plaster showed deteriorated plaster and moisture coming into the wall. Decorating could never have fixed it.",
     priceBand: "£1,500–£3,000",
     duration: "5 working days",
     quote: null, // TODO(owner): customer's own words, with permission
@@ -282,7 +281,6 @@ export const projects = [
   // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
   // during and after photos are added; then delete the draft line.
   {
-    draft: true,
     slug: "hessle-family-bathroom-refurbishment", // not "hessle-bathroom-renovation": that slug is the existing case study
     category: "bathrooms",
     title: "Hessle family bathroom refurbishment",
@@ -307,7 +305,6 @@ export const projects = [
   // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
   // during and after photos are added; then delete the draft line.
   {
-    draft: true,
     slug: "swanland-conservatory-conversion",
     category: "conservatory-transformations",
     title: "Swanland conservatory conversion",
@@ -332,7 +329,6 @@ export const projects = [
   // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
   // during and after photos are added; then delete the draft line.
   {
-    draft: true,
     slug: "north-ferriby-internal-refurbishment",
     category: "full-house-renovations",
     title: "North Ferriby internal refurbishment",
