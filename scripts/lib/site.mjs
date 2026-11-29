@@ -65,6 +65,7 @@ const NAV = [
     ["Bathrooms", "/bathroom-installs.html"],
     ["Full house renovations", "/full-house-renovations.html"],
     ["Garage conversions", "/garage-conversions/"],
+    ["Loft conversions", "/loft-conversions/"],
     ["Conservatory transformations", "/conservatory-transformations/"],
     ["Garden rooms", "/garden-rooms/"],
     ["Orangeries", "/orangeries/"],

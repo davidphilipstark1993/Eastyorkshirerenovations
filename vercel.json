@@ -732,26 +732,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/lincolnshire",
-      "destination": "/areas/lincolnshire/",
-      "permanent": true
-    },
-    {
-      "source": "/areas/lincolnshire/index.html",
-      "destination": "/areas/lincolnshire/",
-      "permanent": true
-    },
-    {
-      "source": "/areas/north-lincolnshire",
-      "destination": "/areas/north-lincolnshire/",
-      "permanent": true
-    },
-    {
-      "source": "/areas/north-lincolnshire/index.html",
-      "destination": "/areas/north-lincolnshire/",
-      "permanent": true
-    },
-    {
       "source": "/conservatory-transformations",
       "destination": "/conservatory-transformations/",
       "permanent": true
@@ -1332,6 +1312,16 @@
       "permanent": true
     },
     {
+      "source": "/loft-conversions",
+      "destination": "/loft-conversions/",
+      "permanent": true
+    },
+    {
+      "source": "/loft-conversions/index.html",
+      "destination": "/loft-conversions/",
+      "permanent": true
+    },
+    {
       "source": "/orangeries",
       "destination": "/orangeries/",
       "permanent": true
@@ -1644,6 +1634,16 @@
     {
       "source": "/index.html",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/areas/(.+)/index.html",
+      "destination": "/areas/$1/",
+      "permanent": true
+    },
+    {
+      "source": "/areas/([^.]*[^/.])",
+      "destination": "/areas/$1/",
       "permanent": true
     },
     {

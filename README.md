@@ -23,3 +23,14 @@ Other pages are plain HTML and can be edited directly; leave the
 `<!-- site:NAME -->` blocks alone, as they are overwritten on the next build.
 
 Search the source for `TODO(owner)` to find information still needed.
+
+## Local area pages
+
+Everything under `/areas/` (hubs for each town and village, service pages
+such as `/areas/swanland/bathroom-fitting/`, and regional hubs) is generated
+by `scripts/build-local-pages.mjs` from the location registry
+(`scripts/data/locations.json`) and the service registry
+(`scripts/data/local-services.mjs`). Each page passes a quality gate before
+it is written. See `docs/seo/hyperlocal/MAINTENANCE.md` for how to add
+places, services and case studies, and `docs/seo/hyperlocal/STATS.md` for
+the current numbers.

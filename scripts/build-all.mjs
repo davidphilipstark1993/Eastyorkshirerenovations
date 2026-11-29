@@ -19,6 +19,8 @@ const steps = [
   "build-privacy.mjs",
   "build-regional-pages.mjs", // Hull, East Yorkshire, North Lincolnshire, Lincolnshire
   "build-404.mjs",
+  "build-loft-conversions.mjs", // main loft conversions page
+  "build-local-pages.mjs", // area hubs, service-location pages, regional hubs (quality gated)
   "sync-layout.mjs", // shared head/header/footer/JSON-LD on every page
   "fix-image-sizes.mjs", // true width/height on every <img>
   "responsive-images.mjs", // resized JPEGs + srcset for phones

@@ -1,0 +1,162 @@
+{
+  "seed_to_os": {
+    "Hull": "Kingston upon Hull",
+    "Holme-on-Spalding-Moor": "Holme upon Spalding Moor",
+    "Goxhill (East Riding)": "Goxhill",
+    "Goxhill (North Lincolnshire)": "Goxhill",
+    "West Hull": null,
+    "East Hull": null,
+    "North Hull": null,
+    "The Avenues": null,
+    "Bricknell Avenue": null,
+    "Chanterlands Avenue": null,
+    "Derringham": null,
+    "Spring Bank": null,
+    "Boothferry": null,
+    "Sutton Park": null,
+    "Garden Village": null,
+    "Victoria Dock": null,
+    "Ings": null,
+    "Longhill": null,
+    "Wold Road": null
+  },
+  "seed_county": {
+    "Goxhill (East Riding)": "East Riding of Yorkshire",
+    "Goxhill (North Lincolnshire)": "North Lincolnshire",
+    "Risby": "East Riding of Yorkshire"
+  },
+  "cluster_of_seed_group": {
+    "West Hull and Hessle": "west-hull-villages",
+    "Beverley and surrounding villages": "beverley-villages",
+    "Brough and the Humber villages": "humber-villages",
+    "Market Weighton and Yorkshire Wolds": "market-weighton-pocklington",
+    "Driffield area": "yorkshire-wolds",
+    "North Hull and Holderness": "holderness",
+    "East Hull and Hedon": "holderness",
+    "Howden and Goole": "howden-goole",
+    "Hull suburbs": "hull",
+    "North Lincolnshire and surrounding areas": "north-lincolnshire"
+  },
+  "cluster_by_place": {
+    "Huggate": "yorkshire-wolds",
+    "Warter": "yorkshire-wolds",
+    "Millington": "yorkshire-wolds",
+    "Nunburnholme": "yorkshire-wolds",
+    "Fridaythorpe": "yorkshire-wolds",
+    "Anlaby Park": "west-hull-villages",
+    "Anlaby Common": "west-hull-villages"
+  },
+  "display_name": {
+    "Kingston upon Hull": "Hull",
+    "Sutton on Hull": "Sutton-on-Hull",
+    "Holme upon Spalding Moor": "Holme-on-Spalding-Moor"
+  },
+  "slug": {
+    "Kingston upon Hull": "hull",
+    "Goxhill": {
+      "North Lincolnshire": "goxhill-north-lincolnshire",
+      "East Riding of Yorkshire": "goxhill-east-riding"
+    },
+    "Holme upon Spalding Moor": "holme-on-spalding-moor",
+    "Sutton on Hull": "sutton-on-hull"
+  },
+  "exclude": {
+    "Lisle Court": "Named housing court within Hull, not a separate settlement",
+    "Trinity Court": "Named housing court within Hull, not a separate settlement"
+  },
+  "unmatched_reason": {
+    "Low Hunsley": "Not an OS Open Names populated place (farm/locality name); covered from the nearest hub",
+    "Wauldby": "Not an OS Open Names populated place (farm/locality name); covered from the nearest hub",
+    "Risby": "Only North Lincolnshire's High Risby is an OS populated place; the East Riding Risby is not, so it is covered from the nearest hub",
+    "High Gardham": "Not an OS Open Names populated place; Gardham is, and covers it",
+    "Bracken": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Metham": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Cotness": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Sunderlandwick": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Emswell": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Benningholme": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Rowton": "Not an OS Open Names populated place; covered from the nearest hub",
+    "Wassand": "Not an OS Open Names populated place; covered from the nearest hub",
+    "East Newton": "Not an OS Open Names populated place in the East Riding; covered from the nearest hub",
+    "Dowthorpe": "Not an OS Open Names populated place; covered from the nearest hub",
+    "West Hull": "Informal district of Hull, not a settlement: an alias of the Hull hub",
+    "East Hull": "Informal district of Hull, not a settlement: an alias of the Hull hub",
+    "North Hull": "Informal district of Hull, not a settlement: an alias of the Hull hub",
+    "The Avenues": "Neighbourhood of Hull (Avenues and Pearson Park conservation area); alias of the Hull hub",
+    "Bricknell Avenue": "A road in west Hull, not a settlement: alias of the Hull hub",
+    "Chanterlands Avenue": "A road in west Hull, not a settlement: alias of the Hull hub",
+    "Derringham": "Hull ward/estate name, not an OS populated place: alias of the Hull hub",
+    "Spring Bank": "A road and neighbourhood in Hull, not an OS populated place: alias of the Hull hub",
+    "Boothferry": "Hull ward/estate name, not an OS populated place: alias of the Hull hub",
+    "Sutton Park": "Estate within Sutton-on-Hull: alias of the Sutton-on-Hull hub",
+    "Garden Village": "Neighbourhood of east Hull (a Hull conservation area): alias of the Hull hub",
+    "Victoria Dock": "Neighbourhood of Hull, not an OS populated place: alias of the Hull hub",
+    "Ings": "Hull ward/estate name, not an OS populated place: alias of the Hull hub",
+    "Longhill": "Hull ward/estate name, not an OS populated place: alias of the Hull hub",
+    "Wold Road": "A road in west Hull, not a settlement: alias of the Hull hub"
+  },
+  "aliases": {
+    "West Hull": "hull",
+    "East Hull": "hull",
+    "North Hull": "hull",
+    "The Avenues": "hull",
+    "Bricknell Avenue": "hull",
+    "Chanterlands Avenue": "hull",
+    "Derringham": "hull",
+    "Spring Bank": "hull",
+    "Boothferry": "hull",
+    "Sutton Park": "sutton-on-hull",
+    "Garden Village": "hull",
+    "Victoria Dock": "hull",
+    "Ings": "hull",
+    "Longhill": "hull",
+    "Wold Road": "hull",
+    "Kingston upon Hull": "hull",
+    "Holme upon Spalding Moor": "holme-on-spalding-moor",
+    "HOSM": "holme-on-spalding-moor"
+  },
+  "sources": [
+    {
+      "name": "OS Open Names (October 2026 release)",
+      "url": "https://www.ordnancesurvey.co.uk/products/os-open-names",
+      "licence": "Open Government Licence v3.0",
+      "used_for": "names, settlement type, coordinates, postcode district, county/unitary authority"
+    },
+    {
+      "name": "OSRM Table service, public demo server",
+      "url": "https://project-osrm.org/docs/",
+      "licence": "OpenStreetMap data, ODbL",
+      "used_for": "free-flow road journey time and distance from HU13 0BG"
+    },
+    {
+      "name": "postcodes.io (ONS Postcode Directory)",
+      "url": "https://postcodes.io/",
+      "licence": "Open Government Licence v3.0",
+      "used_for": "base coordinates, parish, ward, built-up area, rural-urban class, LSOA"
+    },
+    {
+      "name": "VOA Council Tax stock of properties 2025 (CTSOP3.1, CTSOP4.1)",
+      "url": "https://www.gov.uk/government/statistics/council-tax-stock-of-properties-2025",
+      "licence": "Open Government Licence v3.0",
+      "used_for": "property build period and property type mix for the LSOA covering each place"
+    },
+    {
+      "name": "Historic England, National Heritage List for England (listed building points)",
+      "url": "https://historicengland.org.uk/listing/the-list/data-downloads/",
+      "licence": "Open Government Licence v3.0",
+      "used_for": "count of listed buildings within each settlement's OS extent"
+    },
+    {
+      "name": "Historic England, Conservation Areas dataset (from local planning authorities)",
+      "url": "https://historicengland.org.uk/listing/the-list/data-downloads/",
+      "licence": "Historic England open data",
+      "used_for": "conservation areas within or touching each settlement"
+    },
+    {
+      "name": "Environment Agency Flood Map for Planning: Flood Zones 2 and 3 (rivers and sea)",
+      "url": "https://www.gov.uk/guidance/flood-risk-assessment-in-flood-zones-2-and-3",
+      "licence": "Open Government Licence v3.0",
+      "used_for": "nine-point flood zone sample across each place (not a property-level assessment)"
+    }
+  ]
+}
