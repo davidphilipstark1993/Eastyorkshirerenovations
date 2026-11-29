@@ -41,8 +41,12 @@ refresh it:
    and unzip both into one folder.
 7. `python3 scripts/geo/build-registry.py <that folder>`: writes
    `scripts/data/locations.json`. It calls postcodes.io once per new point
-   and caches the answers in `scripts/data/geo/postcodes-cache.json`.
-8. `node scripts/build-all.mjs`.
+   and caches the answers in `scripts/data/geo/postcodes-cache.json` and
+   `oa-cache.json` (the census Output Areas covering each village).
+8. `python3 scripts/geo/fetch-census.py`: ONS Census 2021 (Nomis) tenure,
+   heating, age, bedroom occupancy and accommodation type for every LSOA and
+   Output Area in the registry. Then run step 7 again so places pick it up.
+9. `node scripts/build-all.mjs`.
 
 ## Adding a location
 
@@ -88,9 +92,12 @@ Every candidate page is rendered, then compared with every page already
 accepted and every existing page on the site, using 5-word shingles (Jaccard).
 A page is withheld if:
 
-- it shares more than 50% of its main-content phrases with another page, or
+- it shares more than 48% of its main-content phrases with another page, or
   more than 45% of its substantive content (without the contact block,
   breadcrumbs and data notes);
+- its wording, with every number, table and the facts panel removed, shares
+  more than 50% with another page. Two pages that differ only in their
+  figures count as duplicates;
 - it has fewer than 600 substantive words (service pages) or 400 (hubs);
 - it repeats its own "service in place" phrase more than 6 times;
 - it matches an unsupported-claim pattern (office or showroom claims, "best",
@@ -99,8 +106,17 @@ A page is withheld if:
 
 Candidates are checked in the brief's priority order (West Hull villages
 first, then Beverley, the Humber villages, the rest of the East Riding, then
-North Lincolnshire), so where two pages are too similar the higher-priority
-place keeps its page. Withheld pages are not written, are not in the
+North Lincolnshire), and within each group towns before villages and larger
+places (by households) before smaller ones, so where two pages are too
+similar the higher-priority, bigger place keeps its page.
+
+What makes a page individual: the housing paragraphs (VOA build period and
+type), the household notes (`scripts/data/local-households.mjs`, driven by
+Census heating, tenure, age and occupancy), the "what's included" items and
+cost drivers chosen from `EXTRAS` in `build-local-pages.mjs` by the place's
+data, named heritage, the flood sample, and nearby places and case studies.
+To get more pages through honestly, add a new place-level data source or a
+new data-triggered note; never reword shared text to dodge the check. Withheld pages are not written, are not in the
 sitemap, and their keywords are mapped in the keyword matrix to the page that
 does target them (the place's hub, or the nearest place's page).
 
