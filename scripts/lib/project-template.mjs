@@ -19,6 +19,7 @@ export function projectPage(project) {
   if (!category) throw new Error(`Unknown project category: ${project.category}`);
 
   const canonical = `${SITE}/projects/${project.category}/${project.slug}/`;
+  const hasPhotos = ["before", "during", "after"].some((k) => project.images[k].length);
   const heroImage = project.images.after[0] || project.images.during[0] || project.images.before[0] || null;
   const todo = (what) => `<!-- TODO(owner): ${what} for this project, if known - add it in scripts/data/projects.mjs -->`;
   const block = (kicker, h2, html) => `    <section class="section">
@@ -68,6 +69,7 @@ ${project.problem ? block("The problem", "What the customer needed.", `<p>${proj
       </div>
     </section>
 
+${hasPhotos ? `
     <section class="section">
       <div class="container">
         <p class="kicker">Photos</p>
@@ -82,7 +84,8 @@ ${[["Before", project.images.before], ["During", project.images.during], ["After
         </div>
       </div>
     </section>
-${project.quote ? `
+` : `    <!-- TODO(owner): add before/during/after photos in scripts/data/projects.mjs -->
+`}${project.quote ? `
     <section class="section">
       <div class="container">
         <figure class="review card project-quote">
