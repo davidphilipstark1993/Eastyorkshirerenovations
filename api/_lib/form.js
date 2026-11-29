@@ -46,5 +46,7 @@ export function attributionLines(body) {
     `Campaign: ${line(body.utmCampaign, 150) || "-"}`,
     `Landing page: ${line(body.landingPage, 200) || "-"}`,
     `Referrer: ${line(body.referrer, 100) || "-"}`,
+    `Page service: ${line(body.pageService, 80) || "-"}`,
+    `Page area: ${line(body.pageArea, 80) || "-"}`,
   ];
 }

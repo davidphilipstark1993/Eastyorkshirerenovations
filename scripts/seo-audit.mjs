@@ -148,8 +148,18 @@ dupe((p) => p.desc, "duplicate-description", "WARN");
 dupe((p) => p.h.find((x) => x.lvl === 1)?.text, "duplicate-h1", "WARN");
 
 // Sitemap
-const sm = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
-const smUrls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(ORIGIN, ""));
+// sitemap.xml may be a sitemap index: follow each child sitemap (local files).
+const readSitemap = (file) => {
+  const xml = fs.readFileSync(path.join(ROOT, file), "utf8");
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  if (!/<sitemapindex/.test(xml)) return locs.map((u) => u.replace(ORIGIN, ""));
+  return locs.flatMap((u) => {
+    const child = u.replace(ORIGIN + "/", "");
+    if (!fs.existsSync(path.join(ROOT, child))) { add("CRITICAL", "sitemap", "/" + child, "listed in sitemap index but missing"); return []; }
+    return readSitemap(child);
+  });
+};
+const smUrls = readSitemap("sitemap.xml");
 const smSet = new Set(smUrls);
 if (smUrls.length !== smSet.size) add("WARN", "sitemap", "/sitemap.xml", "duplicate URLs in sitemap");
 for (const u of smUrls) {
@@ -188,20 +198,29 @@ for (const p of pages.values()) {
 }
 
 // Near-duplicates (5-word shingles, Jaccard on main text), indexable pages only
+// Shingles are interned to integers and kept as sorted arrays, so each pair
+// is a linear merge (fast enough for a few thousand pages).
 const shingles = new Map();
+const ids = new Map();
 for (const p of pages.values()) {
   if (!indexable(p)) continue;
   const w = p.text.toLowerCase().split(" ");
   const s = new Set();
-  for (let i = 0; i + 5 <= w.length; i++) s.add(w.slice(i, i + 5).join(" "));
-  shingles.set(p.url, s);
+  for (let i = 0; i + 5 <= w.length; i++) {
+    const k = w.slice(i, i + 5).join(" ");
+    let id = ids.get(k);
+    if (id === undefined) ids.set(k, (id = ids.size));
+    s.add(id);
+  }
+  shingles.set(p.url, Int32Array.from(s).sort());
 }
 const keys = [...shingles.keys()];
 for (let i = 0; i < keys.length; i++) for (let j = i + 1; j < keys.length; j++) {
   const a = shingles.get(keys[i]), b = shingles.get(keys[j]);
-  if (a.size < 50 || b.size < 50) continue;
-  let inter = 0; for (const x of a) if (b.has(x)) inter++;
-  const jac = inter / (a.size + b.size - inter);
+  if (a.length < 50 || b.length < 50) continue;
+  let inter = 0;
+  for (let x = 0, y = 0; x < a.length && y < b.length; ) { if (a[x] === b[y]) { inter++; x++; y++; } else if (a[x] < b[y]) x++; else y++; }
+  const jac = inter / (a.length + b.length - inter);
   if (jac > 0.5) add("WARN", "near-duplicate", `${keys[i]} ~ ${keys[j]}`, `${Math.round(jac * 100)}% shared text`);
   else if (jac > 0.35) add("INFO", "similar-pages", `${keys[i]} ~ ${keys[j]}`, `${Math.round(jac * 100)}% shared text`);
 }

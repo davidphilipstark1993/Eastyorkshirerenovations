@@ -455,6 +455,10 @@ const walkDirs = (dir) => {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     if (!e.isDirectory() || e.name.startsWith(".") || (dir === "." && SKIP_TOP.has(e.name))) continue;
     const d = dir === "." ? e.name : `${dir}/${e.name}`;
+    // Everything under /areas/ is covered by the two pattern rules below:
+    // there are too many generated area pages for one rule per folder
+    // (Vercel allows 2,048 routes in total).
+    if (d === "areas" || d.startsWith("areas/")) continue;
     if (existsSync(`${d}/index.html`)) {
       canonical.push({ source: `/${d}`, destination: `/${d}/`, permanent: true });
       canonical.push({ source: `/${d}/index.html`, destination: `/${d}/`, permanent: true });
@@ -464,6 +468,9 @@ const walkDirs = (dir) => {
 };
 walkDirs(".");
 canonical.push({ source: "/index.html", destination: "/", permanent: true });
+// /areas/x/index.html -> /areas/x/  and  /areas/x (no slash, no dot) -> /areas/x/
+canonical.push({ source: "/areas/(.+)/index.html", destination: "/areas/$1/", permanent: true });
+canonical.push({ source: "/areas/([^.]*[^/.])", destination: "/areas/$1/", permanent: true });
 for (const f of readdirSync(".").filter((f) => f.endsWith(".html") && f !== "index.html" && f !== "404.html").sort()) {
   canonical.push({ source: `/${f}/`, destination: `/${f}`, permanent: true });
 }
