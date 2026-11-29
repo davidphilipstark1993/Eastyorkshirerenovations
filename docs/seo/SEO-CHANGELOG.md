@@ -114,3 +114,11 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 - **Mobile:** no overflow at 320 px on Howden, two new guides, North Ferriby or the garage page. Video posters render at 16:9, and no MP4 is requested on scroll.
 - **Lighthouse:** 13 pages at 99–100 (table in `SEO-BASELINE.md`).
 - **Docs:** `SEO-SCORECARD.md` written: 193 → 216 out of 250.
+
+## 29 Nov 2026: kitchen price and case study templates (branch `kitchen-price-2026-11-29`)
+
+| Change | Files |
+|---|---|
+| The owner supplied an average kitchen figure: **"on average, a kitchen we supply and fit comes to around £8,500"**. It now appears in the kitchen page's price guide, its cost intro and FAQ (schema synced), the meta, OG and Twitter descriptions, a new homepage FAQ "What does a new kitchen cost?", the cost guide's kitchen section and its local block | `kitchen-installs.html`, `index.html`, `scripts/data/legacy-guides.json`, `scripts/data/guide-local.mjs` |
+| `draft: true` support for projects: draft entries are never built, listed, linked or added to the sitemap | `scripts/build-projects.mjs` |
+| 5 draft case study templates (Beverley, Hull, Hessle, Swanland, North Ferriby), ready to fill in from real jobs | `scripts/data/projects.mjs` |
