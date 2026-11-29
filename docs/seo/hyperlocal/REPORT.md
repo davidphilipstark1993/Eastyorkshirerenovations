@@ -102,3 +102,33 @@ records what was done, how it was checked and what remains open.
 ## Maintenance
 
 See [MAINTENANCE.md](MAINTENANCE.md) for adding places, services and case studies and refreshing the source data.
+
+## Update: more individual pages (29 November 2026, second release)
+
+Goal: publish more of the withheld pages by making each page genuinely
+individual, not by loosening the gate.
+
+- **New data: ONS Census 2021.** Pulled from Nomis: central heating fuel, tenure, age and bedroom occupancy for every statistical area, plus accommodation type.
+  - Villages now use the census **Output Areas** that actually cover them (about 125 households each), not the larger statistical area they share with their neighbours.
+  - This was the main cause of duplication: places such as North and South Newbald, or Beswick and Lund, had identical figures.
+- **Household notes** (`scripts/data/local-households.mjs`): each place is compared with its council average, and service-specific advice is written only where the figures change it. Examples:
+  - off-gas homes: induction circuits, oil-boiler flues, shower supply;
+  - private lets: landlord reports, electrical checks, energy rating;
+  - older residents: level access, Disabled Facilities Grants;
+  - spare or short bedrooms: what loft and garage conversions are for.
+- **Tailored lists:** "What's included" and the cost drivers are now partly chosen from the place's data. That covers older fabric, conservation and listing, off-gas, flood zone, rural access, older residents, landlords, flats, newer estates and shared walls, each limited to the services where it applies.
+- **Hubs** list named listed buildings, linked to their Historic England entries, and show census household tables.
+- **Stricter gate:** a new wording-only check compares pages with numbers, tables and the facts panel removed, at a 50% limit. This stops pages passing on different figures alone. The earlier release had no such check; most of its pages shared 50–60% of their wording.
+- **Fairer tie-breaks:** within each priority group, towns and larger villages are checked first, so bigger places keep their page when two neighbours are too alike.
+
+Result, with all four similarity checks in force:
+
+| | First release | Now |
+|---|---|---|
+| New location hubs | 164 | 199 |
+| Service-location pages | 533 | 657 |
+| New indexable pages in total | 705 | 863 |
+| Indexable URLs in sitemaps | 821 | 980 |
+| Site-wide "similar pages" audit notices | about 10,800 | about 6,500 |
+
+Most remaining withheld pages are neighbouring villages whose data really is near-identical: they share Output Areas, have no conservation area, and have no listed buildings or case studies. Those places stay covered by the nearest hub. A real job or owner knowledge in one of those villages is the way to get its page published.

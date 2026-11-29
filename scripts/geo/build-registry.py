@@ -107,6 +107,45 @@ def reverse(points):
         time.sleep(0.5)
     json.dump(cache, open(cache_path, "w"), indent=0, sort_keys=True)
 
+# ---------------------------------------------------------------- Output Areas
+# Census Output Areas (about 125 households each) covering a place: every
+# postcode within 250 m of nine points across its OS extent. Small villages
+# that share one LSOA get their own figures this way.
+oa_cache_path = f"{G}/oa-cache.json"
+oa_cache = json.load(open(oa_cache_path)) if os.path.exists(oa_cache_path) else {}
+
+def oa_points(c):
+    if c["mbr"]:
+        x0, y0, x1, y1 = c["mbr"]; cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        hw, hh = (x1 - x0) * 0.3, (y1 - y0) * 0.3
+        pts = [(cx + i * hw, cy + j * hh) for i in (-1, 0, 1) for j in (-1, 0, 1)]
+    else:
+        e, n = c["easting"], c["northing"]
+        pts = [(e, n), (e + 250, n), (e - 250, n), (e, n + 250), (e, n - 250)]
+    from pyproj import Transformer
+    tr = Transformer.from_crs("EPSG:27700", "EPSG:4326", always_xy=True)
+    return [tuple(round(v, 5) for v in tr.transform(x, y)) for x, y in pts]
+
+def collect_oas(places):
+    todo = sorted({p for c in places for p in oa_points(c) if f"{p[0]:.5f},{p[1]:.5f}" not in oa_cache})
+    for i in range(0, len(todo), 100):
+        chunk = todo[i:i + 100]
+        body = json.dumps({"geolocations": [{"longitude": x, "latitude": y, "radius": 250, "limit": 20} for x, y in chunk]}).encode()
+        for a in range(4):
+            try:
+                req = urllib.request.Request("https://api.postcodes.io/postcodes", data=body, headers={"Content-Type": "application/json", "User-Agent": "eyr-location-registry/1.0"})
+                res = json.load(urllib.request.urlopen(req, timeout=60))["result"]; break
+            except Exception as e:
+                print("retry", e); time.sleep(3)
+        for (x, y), r in zip(chunk, res):
+            oa_cache[f"{x:.5f},{y:.5f}"] = [[h["postcode"], h.get("oa21") or h.get("codes", {}).get("oa21"), h.get("admin_district")] for h in (r.get("result") or [])]
+        time.sleep(0.4)
+    json.dump(oa_cache, open(oa_cache_path, "w"), indent=0, sort_keys=True)
+
+def place_oas(c, district):
+    hits = [h for p in oa_points(c) for h in (oa_cache.get(f"{p[0]:.5f},{p[1]:.5f}") or [])]
+    return sorted({h[1] for h in hits if h[1] and (not district or h[2] == district)})
+
 # ---------------------------------------------------------------- VOA
 def load_voa(voa_dir):
     bp, ty = {}, {}
@@ -162,6 +201,49 @@ def voa_profile(codes, bp, ty):
         },
     }
 
+# ---------------------------------------------------------------- census 2021
+_census = None
+def census_has(codes):
+    global _census
+    if _census is None:
+        path = f"{G}/census-lsoa.json"
+        _census = json.load(open(path)) if os.path.exists(path) else {}
+    return all(c in _census and "accommodation" in _census[c] for c in codes)
+
+def census_profile(codes, level="LSOA"):
+    """ONS Census 2021 (Nomis) household tenure, central heating, age 65+
+    and bedroom occupancy, summed over the place's LSOAs."""
+    global _census
+    if _census is None:
+        path = f"{G}/census-lsoa.json"
+        _census = json.load(open(path)) if os.path.exists(path) else {}
+    tot = defaultdict(lambda: defaultdict(int))
+    for code in codes:
+        for table, cats in (_census.get(code) or {}).items():
+            for k, v in cats.items():
+                tot[table][k] += v
+    if not tot:
+        return None
+    pc = lambda n, d: round(100 * n / d) if d else None
+    t, h, a, o = tot["tenure"], tot["heating"], tot["age"], tot["occupancy"]
+    th = t.get("Total: All households", 0)
+    hh = h.get("Total: All households", 0)
+    oh = o.get("Total: All households", 0)
+    people = a.get("Total", 0)
+    over65 = sum(v for k, v in a.items() if re.match(r"Aged (6[5-9]|[7-9]\d) ", k) or k.startswith("Aged 85"))
+    acc = tot["accommodation"]
+    ah = acc.get("Total", 0) or acc.get("Total: All households", 0)
+    return {
+        "level": level,
+        "areas": len(codes),
+        "households": th,
+        "accommodation_pct": {"detached": pc(acc.get("Detached", 0), ah), "semi": pc(acc.get("Semi-detached", 0), ah), "terraced": pc(acc.get("Terraced", 0), ah), "flat": pc(sum(v for k, v in acc.items() if k.startswith("In a purpose-built") or k.startswith("Part of a") or k.startswith("Part of another") or k.startswith("In a commercial")), ah)} if ah else None,
+        "tenure_pct": {"owned": pc(t.get("Owned", 0) + t.get("Shared ownership", 0), th), "social_rented": pc(t.get("Social rented", 0), th), "private_rented": pc(t.get("Private rented", 0) + t.get("Lives rent free", 0), th)},
+        "heating_pct": {"mains_gas": pc(h.get("Mains gas only", 0), hh), "oil": pc(h.get("Oil only", 0), hh), "bottled_gas": pc(h.get("Tank or bottled gas only", 0), hh), "electric": pc(h.get("Electric only", 0), hh), "none": pc(h.get("No central heating", 0), hh), "renewable": pc(h.get("Renewable energy only", 0) + h.get("Two or more types of central heating (including renewable energy)", 0), hh), "multiple": pc(h.get("Two or more types of central heating (not including renewable energy)", 0), hh)},
+        "aged_65_plus_pct": pc(over65, people),
+        "occupancy_pct": {"spare_2_plus": pc(o.get("Occupancy rating of bedrooms: +2 or more", 0), oh), "short_of_bedrooms": pc(o.get("Occupancy rating of bedrooms: -1", 0) + o.get("Occupancy rating of bedrooms: -2 or less", 0), oh)},
+    }
+
 # ---------------------------------------------------------------- heritage
 def pip(x, y, ring):
     inside = False; n = len(ring)
@@ -207,7 +289,7 @@ def heritage(c):
             hit = any(bx0 <= x <= bx1 and by0 <= y <= by1 for r in ca["rings"] for x, y in r)
         if hit:
             found.append({"name": ca["name"], "lpa": ca["lpa"], "designated": ca.get("designated"), "contains_centre": any(pip(c["easting"], c["northing"], r) for r in ca["rings"])})
-    return {"listed_total": sum(grades.values()), "listed_by_grade": dict(grades), "listed_notable": notable[:8], "conservation_areas": found}
+    return {"listed_total": sum(grades.values()), "listed_by_grade": dict(grades), "listed_notable": notable[:12], "conservation_areas": found}
 
 # ---------------------------------------------------------------- clusters
 CLUSTER_OF_SEED_GROUP = ov["cluster_of_seed_group"]
@@ -224,6 +306,7 @@ def main(voa_dir):
     # report can list near-miss places "outside the boundary").
     reg = [c for c in pool if c["drive_min"] <= MAX_MIN + 5 or c["os_id"] in seed_ids]
     reverse([p for c in reg for p in sample_points(c)])
+    collect_oas([c for c in reg if c["drive_min"] <= MAX_MIN and c["local_type"] in ("City", "Town", "Village", "Suburban Area")])
 
     # seed-group cluster for seed places, then nearest seed for the rest
     seeded = []
@@ -264,6 +347,8 @@ def main(voa_dir):
             # keep only grid points inside the same authority as the centre
             codes = {h["lsoa_code"] for h in (cache.get(f"{x:.5f},{y:.5f}") for x, y in sample_points(c)) if h and h.get("lsoa_code") and h.get("admin_district") == pc.get("admin_district")}
         prof = voa_profile(sorted(codes), bp, ty)
+        oas = place_oas(c, pc.get("admin_district")) if c["local_type"] in ("Village", "Suburban Area") else []
+        cen = census_profile(oas, "output areas") if oas and census_has(oas) else census_profile(sorted(codes), "LSOA")
         within = c["drive_min"] <= MAX_MIN
         status = "within-boundary" if within else "outside-boundary"
         excl = ov["exclude"].get(c["name"])
@@ -291,6 +376,8 @@ def main(voa_dir):
             "boundary_status": status,
             "exclusion": excl,
             "housing": prof,
+            "output_areas": oas,
+            "census": cen,
             "heritage": heritage(c),
             "flood": flood.get(c["os_id"]),
         }

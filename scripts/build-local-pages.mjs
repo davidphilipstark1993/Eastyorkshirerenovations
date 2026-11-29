@@ -24,6 +24,7 @@ import { page } from "./lib/layout.mjs";
 import { TOWNS } from "./lib/site.mjs";
 import { SERVICES, SERVICE_BY_KEY, HUB_ONLY_SERVICES, projectLink } from "./data/local-services.mjs";
 import { projects as allProjects } from "./data/projects.mjs";
+import { householdNotes, householdSummary, householdFlags, householdTables } from "./data/local-households.mjs";
 
 const REG = JSON.parse(readFileSync("scripts/data/locations.json", "utf8"));
 const GENERATED_MARK = "<!-- generated: build-local-pages -->";
@@ -122,6 +123,27 @@ const COUNCIL = {
   "Lincolnshire": { name: "West Lindsey District Council", url: "https://www.west-lindsey.gov.uk/", region: "Lincolnshire" },
 };
 
+// Council averages from Census 2021, over each council's distinct LSOAs in
+// the registry, so a place can be compared with its surroundings.
+const CENSUS = existsSync("scripts/data/geo/census-lsoa.json") ? JSON.parse(readFileSync("scripts/data/geo/census-lsoa.json", "utf8")) : {};
+const COUNCIL_SHORT = { "East Riding of Yorkshire": "East Riding", "City of Kingston upon Hull": "Hull", "North Lincolnshire": "North Lincolnshire", "North East Lincolnshire": "North East Lincolnshire", Lincolnshire: "West Lindsey" };
+const censusAvg = {};
+{
+  const codes = {};
+  for (const l of REG.locations) if (l.housing) for (const c of l.housing.lsoas) (codes[l.council] ||= new Set()).add(c);
+  for (const [council, set] of Object.entries(codes)) {
+    let hh = 0, gas = 0, th = 0, priv = 0, ppl = 0, old = 0;
+    for (const c of set) {
+      const d = CENSUS[c]; if (!d) continue;
+      hh += d.heating?.["Total: All households"] || 0; gas += d.heating?.["Mains gas only"] || 0;
+      th += d.tenure?.["Total: All households"] || 0; priv += (d.tenure?.["Private rented"] || 0) + (d.tenure?.["Lives rent free"] || 0);
+      ppl += d.age?.Total || 0;
+      for (const [k, v] of Object.entries(d.age || {})) if (/^Aged (6[5-9]|[7-9]\d) /.test(k) || k.startsWith("Aged 85")) old += v;
+    }
+    censusAvg[council] = { mains_gas: hh ? Math.round((100 * gas) / hh) : null, private_rented: th ? Math.round((100 * priv) / th) : null, aged_65_plus: ppl ? Math.round((100 * old) / ppl) : null };
+  }
+}
+
 const inScope = REG.locations.filter((l) => l.boundary_status === "within-boundary" && !l.exclusion);
 const isHubCandidate = (l) =>
   ["City", "Town", "Village"].includes(l.settlement_type) ? l.slug !== "hull" || true : HULL_SUBURB_HUBS.has(l.slug);
@@ -199,6 +221,7 @@ function context(l) {
   const fl = l.flood;
   const floodText = !fl ? "" : fl.fz3 ? `The Environment Agency's Flood Map for Planning places ${fl.fz3} of the ${fl.points} points we sampled across ${l.name} in Flood Zone 3 (high probability of flooding from rivers or the sea)${fl.fz2 ? `, and ${fl.fz2} more in Flood Zone 2` : ""}.` : fl.fz2 ? `The Environment Agency's Flood Map for Planning places ${fl.fz2} of the ${fl.points} points we sampled across ${l.name} in Flood Zone 2 (medium probability of flooding), and none in Flood Zone 3.` : `None of the ${fl.points} points we sampled across ${l.name} fall in the Environment Agency's Flood Zones 2 or 3.`;
   flags.flood = !!(fl && (fl.fz3 || fl.fz2));
+  Object.assign(flags, householdFlags(l.census));
   const driveText = l.drive_min <= 3 ? "a few minutes from our Hessle base" : `about ${l.drive_min} minutes from our Hessle base`;
   return {
     l, name: l.name, slug: l.slug, region: regionLabel(l), council, housing: h, pct, typ, flags, lsoaPhrase,
@@ -212,6 +235,7 @@ function context(l) {
     loftProject: loftProject ? { p: loftProject, km: 0 } : null,
     covered: (coverList.get(l.slug) || []).sort((a, b) => a.name.localeCompare(b.name)),
     caDetail, notable, notableText, floodText,
+    censusAvg: censusAvg[l.council] || {}, councilShort: COUNCIL_SHORT[l.council] || "council",
     waterSupplierLine: flags.hard ? "Across Hull and the East Riding the water supplier is Yorkshire Water." : "Your water bill shows who supplies your water; most of northern Lincolnshire is supplied by Anglian Water.",
   };
 }
@@ -250,11 +274,13 @@ function factsBox(ctx) {
     ["Conservation areas", ctx.caNames.length ? esc(listText(ctx.caNames.slice(0, 4)) + (ctx.caNames.length > 4 ? ` and ${ctx.caNames.length - 4} more` : "")) : "None within the mapped settlement area"],
     ["Listed buildings", l.heritage.listed_total ? `${l.heritage.listed_total} within the mapped settlement area` : "None recorded in the mapped settlement area"],
     l.flood ? ["Flood zone sample", l.flood.fz3 ? `${l.flood.fz3} of ${l.flood.points} points in Flood Zone 3` : l.flood.fz2 ? `${l.flood.fz2} of ${l.flood.points} points in Flood Zone 2` : `0 of ${l.flood.points} points in Flood Zones 2 or 3`] : null,
+    l.census ? ["Heated by mains gas only", `${l.census.heating_pct.mains_gas}% of households (Census 2021)`] : null,
+    l.census ? ["Aged 65 or over", `${l.census.aged_65_plus_pct}% of residents (Census 2021)`] : null,
     ctx.housing ? ["Homes built before 1919", `${ctx.pct.pre_1919}% (VOA, ${ctx.housing.lsoas.length === 1 ? "local statistical area" : ctx.housing.lsoas.length + " statistical areas"})`] : null,
     ctx.housing ? ["Most common home type", topType(ctx)] : null,
   ].filter(Boolean);
   return `        <dl class="facts">\n${rows.map(([k, v]) => `          <div><dt>${k}</dt><dd>${v}</dd></div>`).join("\n")}\n        </dl>
-        <p class="facts-note">Sources: road time from OpenStreetMap routing (free-flow estimate); settlement data from OS Open Names; heritage from Historic England; flood zones from the Environment Agency (nine-point sample, not a property check); property age and type from the Valuation Office Agency (March 2025). <a href="/areas.html#about-our-local-data">About this data</a>.</p>`;
+        <p class="facts-note">Sources: road time from OpenStreetMap routing (free-flow estimate); settlement data from OS Open Names; heritage from Historic England; flood zones from the Environment Agency (nine-point sample, not a property check); property age and type from the Valuation Office Agency (March 2025); households from the ONS Census 2021. <a href="/areas.html#about-our-local-data">About this data</a>.</p>`;
 }
 function housingTable(ctx) {
   if (!ctx.housing) return "";
@@ -367,6 +393,26 @@ function ctaSection(ctx, svc) {
 // ---------------------------------------------------------------------------
 // Service-location page
 // ---------------------------------------------------------------------------
+// Place-driven extras: each adds an item to "What's included" and a cost
+// driver, only where that place's data makes it relevant. Ranked by how
+// strongly the data applies.
+const EXTRAS = [
+  { when: (c) => c.flags.oldStock, score: (c) => c.pct.pre_1919, item: (c, s) => `Repairs found during the work in older fabric: soft plaster, uneven floors and old joinery (${c.pct.pre_1919}% of homes nearby are pre-1919)`, cost: (c) => `how much older fabric needs making good (${c.pct.pre_1919}% of homes in the area are pre-1919)` },
+  { when: (c) => c.flags.conservation || c.flags.listedMany, score: (c) => 40 + c.heritage.listed_total / 5, item: (c, s) => `A check of conservation-area and listing status for your address${c.caNames.length ? ` (${esc(listText(c.caNames.slice(0, 2)))})` : ""}, and materials to match where it matters`, cost: (c) => `matching materials or consents if your house is in ${c.caNames.length ? `the ${esc(c.caNames[0])} conservation area` : "a conservation area"} or listed` },
+  { when: (c) => c.flags.offGas, score: (c) => 100 - c.l.census.heating_pct.mains_gas, only: ["kitchen-fitting", "bathroom-fitting", "house-renovations", "loft-conversions", "orangeries", "conservatory-transformations", "garage-conversions", "water-softeners"], item: (c, s) => `${{ "kitchen-fitting": "Electrical capacity checks for an induction hob or electric cooker", "bathroom-fitting": "Checks of hot-water supply and electrical capacity for the shower", "water-softeners": "Positioning the softener to protect the oil or electric hot-water system" }[s.key] || "Planning how the new space is heated without mains gas"}, as only ${c.l.census.heating_pct.mains_gas}% of homes here are on mains gas`, cost: (c) => `heating and hot water off the gas grid (${c.l.census.heating_pct.oil}% of homes use oil)` },
+  { when: (c) => c.flags.flood, only: ["kitchen-fitting", "bathroom-fitting", "house-renovations", "damp-proofing", "orangeries", "garage-conversions", "garden-rooms", "conservatory-transformations", "plastering"], score: (c) => 20 + 10 * (c.l.flood.fz3 + c.l.flood.fz2), item: (c, s) => `Flood-resilient choices on ground floors, with the Environment Agency flood zone for your address checked first`, cost: (c) => `flood-resilient materials, as ${c.l.flood.fz3 + c.l.flood.fz2} of our ${c.l.flood.points} sample points across ${esc(c.name)} are in Flood Zone 2 or 3` },
+  { when: (c) => c.flags.rural, score: () => 25, item: (c, s) => `Planning deliveries, skips and parking for ${esc(c.name)}'s village streets`, cost: (c) => `access and deliveries on village streets` },
+  { when: (c) => c.flags.older, only: ["kitchen-fitting", "bathroom-fitting", "house-renovations", "garage-conversions", "orangeries", "garden-rooms", "conservatory-transformations"], score: (c) => c.l.census.aged_65_plus_pct, item: (c, s) => `Accessibility details on request: level thresholds, grab-rail fixings and easy-reach controls (${c.l.census.aged_65_plus_pct}% of residents here are 65 or over)`, cost: (c) => `any accessibility features you want built in now rather than added later` },
+  { when: (c) => c.flags.privateLets, score: (c) => c.l.census.tenure_pct.private_rented + 10, item: (c, s) => `Certificates and photos for landlords' records, and work timed between tenancies`, cost: (c) => `fitting the work into a void period if the house is let (${c.l.census.tenure_pct.private_rented}% of households here rent privately)` },
+  { when: (c) => c.flags.flats, score: (c) => c.typ.flat, item: (c, s) => `Liaison with the freeholder or managing agent for flats`, cost: (c) => `freeholder consent and access arrangements in flats` },
+  { when: (c) => c.flags.newBuild, score: (c) => c.pct["2000_on"], item: (c, s) => `A check of the planning history for estate conditions (${c.pct["2000_on"]}% of homes nearby were built since 2000)`, cost: (c) => `any conditions on newer estates that need a planning application` },
+  { when: (c) => c.flags.terraces || c.flags.semis, only: ["house-renovations", "loft-conversions", "orangeries", "garage-conversions", "conservatory-transformations", "kitchen-fitting"], score: (c) => c.typ.terraced + c.typ.semi - 20, item: (c, s) => `Party wall notices where the work touches a shared wall`, cost: (c) => `party wall arrangements on semi-detached and terraced houses` },
+  { when: (c) => c.flags.bungalows, only: ["bathroom-fitting", "loft-conversions", "garage-conversions", "house-renovations"], score: (c) => c.typ.bungalow, item: (c, s) => `Single-storey layouts planned around everything being on one floor (${c.typ.bungalow}% of homes here are bungalows)`, cost: (c) => `bungalow-specific layouts and roof space` },
+];
+function extrasFor(ctx, svc, n = 3) {
+  return EXTRAS.filter((e) => e.when(ctx) && (!e.only || e.only.includes(svc.key))).sort((a, b) => b.score(ctx) - a.score(ctx)).slice(0, n);
+}
+
 const CONTRACTOR = [
   "Ask for a written, itemised quote, so you can see what is included and compare like with like.",
   "Check who will actually do the work, and who your single point of contact is.",
@@ -386,7 +432,7 @@ function plannedServicePage(l, svc, ctx, published) {
   if (title.length > 65) title = `${svc.name} in ${ctx.name} | EYR`;
   if (title.length > 65) title = `${svc.name} in ${ctx.name}`;
   const desc = svc.desc(ctx);
-  const tips = svc.tips.filter((t) => t.when(ctx.flags ? ctx : ctx));
+  const tips = svc.tips.filter((t) => t.when.length && t.when(ctx) && t.when.toString().includes("flags"));
   const rot = hash(l.slug + svc.key);
   const tipPick = tips.slice(0, 3);
   const contractor = [0, 1, 2, 3].map((i) => CONTRACTOR[(rot + i * 2) % CONTRACTOR.length]).filter((v, i, a) => a.indexOf(v) === i);
@@ -416,10 +462,11 @@ function plannedServicePage(l, svc, ctx, published) {
   const body = `${crumbsHtml(crumbs)}${hero({ kicker: `${esc(ctx.name)} &middot; ${esc(svc.name)}`, h1, intro: svc.intro(ctx), primary: { href: ctaHref(svc, ctx), label: svc.cta.label }, ctx, svc })}
 ${section(`${esc(ctx.name)} at a glance`, `Local facts that affect ${svc.lower} in ${esc(ctx.name)}.`, factsBox(ctx))}
 ${section("Homes in " + esc(ctx.name), `What ${esc(poss(ctx.name))} housing means for your ${svc.noun}.`, paras(svc.homes(ctx)) + "\n" + housingTable(ctx))}
+${l.census ? section("Households", `Who lives in ${esc(ctx.name)}, and what it changes.`, paras([householdSummary(ctx)].concat(householdNotes(ctx, svc.key))) + "\n" + householdTables(ctx)) : ""}
 ${section("Planning and regulations", `Planning, building regulations and heritage in ${esc(ctx.name)}.`, paras(localPlanning(ctx, kind).concat(svc.regs(ctx))) + `\n        <p>More on the rules: <a href="${svc.mainPage}">${svc.mainLabel}</a>${svc.guides[0] ? ` and <a href="${svc.guides[0][0]}">${svc.guides[0][1].toLowerCase()}</a>` : ""}.</p>`)}
-${section("What's included", `What our ${svc.lower} in ${esc(ctx.name)} covers.`, ul(svc.included(ctx).slice(0, 4), "tick-list") + `\n        <p>The job runs in ${stageList.length} stages, from ${stageList[0][0].toLowerCase()} to ${stageList[stageList.length - 1][0].toLowerCase()}. ${stageList[0][1]} The full process is on our <a href="${svc.mainPage}">${svc.mainLabel}</a> page.</p>`)}
-${section("Cost and timescale", `What affects the cost of ${svc.lower} in ${esc(ctx.name)}.`, paras(svc.cost(ctx)) + (svc.guides.length ? `\n        <p>Read more: ${svc.guides.map(([h, t]) => `<a href="${h}">${t}</a>`).join(" &middot; ")}.</p>` : ""))}
-${tipPick.length ? section("Practical advice", `Before you start: advice for ${esc(ctx.name)} homeowners.`, tipPick.map((t) => `        <h3>${t.h}</h3>\n        <p>${t.p}</p>`).join("\n") + `\n        <p><strong>Choosing a contractor:</strong> ${contractor.slice(0, 2).join(" ")}</p>`) : ""}
+${section("What's included", `What our ${svc.lower} in ${esc(ctx.name)} covers.`, ul(svc.included(ctx).slice(0, 2).concat(extrasFor(ctx, svc).map((e) => e.item(ctx, svc))), "tick-list") + `\n        <p>The job runs in ${stageList.length} stages, from ${stageList[0][0].toLowerCase()} to ${stageList[stageList.length - 1][0].toLowerCase()}. ${stageList[0][1]} The full process is on our <a href="${svc.mainPage}">${svc.mainLabel}</a> page.</p>`)}
+${section("Cost and timescale", `What affects the cost of ${svc.lower} in ${esc(ctx.name)}.`, paras([svc.cost(ctx)[0], ...svc.cost(ctx).slice(1).filter((x) => x.includes("case study")), extrasFor(ctx, svc).length ? `For a ${svc.noun} in ${esc(ctx.name)}, the local factors most likely to affect the price are: ${extrasFor(ctx, svc).map((e) => e.cost(ctx)).join("; ")}.` : ""]) + (svc.guides.length ? `\n        <p>Read more: ${svc.guides.map(([h, t]) => `<a href="${h}">${t}</a>`).join(" &middot; ")}.</p>` : ""))}
+${tipPick.length ? section("Practical advice", `Before you start: advice for ${esc(ctx.name)} homeowners.`, tipPick.map((t) => `        <h3>${t.h}</h3>\n        <p>${t.p}</p>`).join("\n")) : ""}
 ${np ? section("Our work", np.km <= 1 && np.p.location === ctx.name ? `A finished job in ${esc(ctx.name)}.` : `A finished job near ${esc(ctx.name)}.`, `        <div class="cards">\n${caseStudyCard(np, ctx)}\n        </div>`) : ""}
 ${section("Related", `Other services in ${esc(ctx.name)} and nearby.`, `        <div class="split">
           <div>
@@ -510,6 +557,8 @@ function hubPage(l, ctx, svcPages, region) {
   const body = `${crumbsHtml(crumbs)}${hero({ kicker: `${esc(ctx.name)} &middot; ${esc(region ? region.name : ctx.region)}`, h1, intro: `Kitchens, bathrooms, damp proofing, conversions and full renovations for homes in ${esc(ctx.name)}${ctx.parentText}, carried out by one team from our base in Hessle. ${ctx.drivePara}`, primary: { href: ctaHref(null, ctx), label: "Request a free quote" }, ctx, svc: null })}
 ${section(`${esc(ctx.name)} at a glance`, `Local facts for homeowners in ${esc(ctx.name)}.`, factsBox(ctx))}
 ${section("Local homes", `Homes in ${esc(ctx.name)} and what they usually need.`, paras(hubHomes(ctx)) + "\n" + housingTable(ctx) + typicalJobs(ctx, svcPages))}
+${l.census ? section("Households", `Households in ${esc(ctx.name)}.`, paras([householdSummary(ctx)].concat(householdNotes(ctx, "hub", 4))) + "\n" + householdTables(ctx)) : ""}
+${(l.heritage.listed_notable || []).length ? section("Listed buildings", `Listed buildings in ${esc(ctx.name)}.`, `        <p>Historic England's list includes these ${l.heritage.listed_total > l.heritage.listed_notable.length ? `${l.heritage.listed_notable.length} of the ${l.heritage.listed_total} entries` : "entries"} within ${esc(poss(ctx.name))} mapped extent. If you own one, listed building consent covers works that affect its character, inside or out.</p>\n${ul(l.heritage.listed_notable.map((x) => `<a href="https://historicengland.org.uk/listing/the-list/list-entry/${x.list_entry}" rel="noopener">${esc(x.name)}</a> (Grade ${x.grade})`))}`) : ""}
 ${section("Planning and heritage", `Planning and heritage in ${esc(ctx.name)}.`, paras(localPlanning(ctx, "extension").concat([
     ctx.flags.conservation ? `Inside a conservation area, side extensions, dormers, cladding and some outbuildings need planning permission.` : `With no conservation area in ${esc(poss(ctx.name))} mapped extent, normal permitted development rules usually apply.`,
   ])))}
@@ -584,6 +633,15 @@ const mainText = (html, dropBoiler) => {
   if (dropBoiler) m = m.replace(/<section[^>]*data-boilerplate[\s\S]*?<\/section>/g, " ").replace(/<nav class="breadcrumbs[\s\S]*?<\/nav>/g, " ").replace(/<p class="facts-note">[\s\S]*?<\/p>/g, " ");
   return m.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim().toLowerCase();
 };
+// Wording only: tables, the facts panel and boilerplate removed, and every
+// number replaced by "#", so two pages that differ only in their figures
+// still count as duplicates.
+const proseText = (html) => mainText(html, true).replace(/[0-9][0-9,.%]*/g, "#");
+const proseOf = (html) => {
+  let m = (html.match(/<main[\s\S]*<\/main>/) || [html])[0];
+  m = m.replace(/<table[\s\S]*?<\/table>/g, " ").replace(/<dl class="facts">[\s\S]*?<\/dl>/g, " ");
+  return proseText(m);
+};
 const shingleIds = new Map();
 function shingles(text) {
   const w = text.split(" ");
@@ -601,7 +659,7 @@ function jaccard(a, b) {
   while (i < a.length && j < b.length) { if (a[i] === b[j]) { inter++; i++; j++; } else if (a[i] < b[j]) i++; else j++; }
   return inter / (a.length + b.length - inter);
 }
-const LIMITS = { fullJaccard: 0.48, coreJaccard: 0.45, minWords: { service: 600, hub: 400, region: 300 }, maxPhraseRepeat: 6 };
+const LIMITS = { fullJaccard: 0.48, coreJaccard: 0.45, proseJaccard: 0.5, minWords: { service: 600, hub: 400, region: 300 }, maxPhraseRepeat: 6 };
 
 function checkClaims(text) {
   const bad = [/our (office|showroom|branch) in/i, /\bwe (recently )?(completed|finished) (a|an|the) [a-z ]+ in (?!hessle|hull|cottingham|howden|cherry burton|beverley|swanland|north ferriby)/i, /\bnumber one\b|\b#1\b|\bbest in\b|\bcheapest\b/i, /\breview(ed)? by\b/i, /guaranteed? (lowest|cheapest)/i];
@@ -618,7 +676,13 @@ for (const l of hubCands) for (const k of servicePlan(l)) {
   if (k === "house-renovations" && EXISTING_HUB[l.slug]) continue; // the town page targets "renovations in X"
   candidates.push({ l, svc: SERVICE_BY_KEY[k], pr: priorityOf(l) });
 }
-candidates.sort((a, b) => a.pr - b.pr || a.l.drive_min - b.l.drive_min || SERVICES.indexOf(a.svc) - SERVICES.indexOf(b.svc));
+// Within a priority group, bigger places first (towns, then by households),
+// so where two neighbours are too alike the place more people live in keeps
+// its page.
+const TYPE_RANK = { City: 0, Town: 1, Village: 2, "Suburban Area": 3 };
+const size = (l) => l.census?.households || l.housing?.properties || 0;
+const byWeight = (a, b) => (TYPE_RANK[a.settlement_type] ?? 4) - (TYPE_RANK[b.settlement_type] ?? 4) || size(b) - size(a) || a.drive_min - b.drive_min;
+candidates.sort((a, b) => a.pr - b.pr || byWeight(a.l, b.l) || SERVICES.indexOf(a.svc) - SERVICES.indexOf(b.svc));
 
 // Existing site pages are part of the comparison set, so a new page cannot
 // duplicate an older one either.
@@ -634,18 +698,22 @@ const accepted = []; // {key, full, core}
 function gate(cand, rendered, pool) {
   const full = shingles(mainText(rendered.html, false));
   const core = shingles(mainText(rendered.html, true));
+  const prose = shingles(proseOf(rendered.html));
   const words = mainText(rendered.html, true).split(" ").length;
   const reasons = [];
   if (words < LIMITS.minWords[rendered.kind]) reasons.push(`too short: ${words} substantive words (minimum ${LIMITS.minWords[rendered.kind]})`);
-  let maxFull = 0, maxCore = 0, worst = null;
+  let maxFull = 0, maxCore = 0, worst = null, maxProse = 0, worstProse = null;
   for (const o of pool) {
     const jf = jaccard(full, o.full);
     if (jf > maxFull) { maxFull = jf; worst = o.key; }
     const jc = o.core ? jaccard(core, o.core) : 0;
     if (jc > maxCore) maxCore = jc;
+    const jp = o.prose ? jaccard(prose, o.prose) : 0;
+    if (jp > maxProse) { maxProse = jp; worstProse = o.key; }
   }
   for (const e of existingTexts) { const jf = jaccard(full, e.sh); if (jf > maxFull) { maxFull = jf; worst = e.url; } }
   if (maxFull > LIMITS.fullJaccard) reasons.push(`near-duplicate of ${worst} (${Math.round(maxFull * 100)}% shared 5-word phrases)`);
+  if (maxProse > LIMITS.proseJaccard) reasons.push(`wording too similar to ${worstProse} once numbers and tables are ignored (${Math.round(maxProse * 100)}%)`);
   if (maxCore > LIMITS.coreJaccard) reasons.push(`substantive content too similar to another page (${Math.round(maxCore * 100)}%)`);
   const text = mainText(rendered.html, true);
   if (cand.l && cand.svc) {
@@ -656,7 +724,7 @@ function gate(cand, rendered, pool) {
   const claims = checkClaims(text);
   if (claims.length) reasons.push(`unsupported claim pattern: ${claims.join(", ")}`);
   if (!cand.l?.housing && rendered.kind !== "region") reasons.push("no housing data for this place");
-  return { ok: !reasons.length, reasons, full, core, words, maxFull: Math.round(maxFull * 100), maxCore: Math.round(maxCore * 100), worst };
+  return { ok: !reasons.length, reasons, full, core, prose, maxProse: Math.round(maxProse * 100), words, maxFull: Math.round(maxFull * 100), maxCore: Math.round(maxCore * 100), worst };
 }
 
 // Provisional "published" set for rendering links during pass 1.
@@ -666,7 +734,7 @@ for (const c of candidates) {
   const r = plannedServicePage(c.l, c.svc, ctxs.get(c.l.slug), published);
   const g = gate(c, r, accepted);
   passResults.set(`${c.l.slug}|${c.svc.key}`, g);
-  if (g.ok) accepted.push({ key: r.url, full: g.full, core: g.core });
+  if (g.ok) accepted.push({ key: r.url, full: g.full, core: g.core, prose: g.prose });
 }
 published.clear();
 for (const [k, g] of passResults) if (g.ok) published.add(k);
@@ -675,13 +743,13 @@ for (const [k, g] of passResults) if (g.ok) published.add(k);
 const hubAccepted = [];
 const hubPublished = new Set(Object.keys(EXISTING_HUB));
 const hubResults = new Map();
-const hubOrder = [...hubCands].sort((a, b) => priorityOf(a) - priorityOf(b) || a.drive_min - b.drive_min);
+const hubOrder = [...hubCands].sort((a, b) => priorityOf(a) - priorityOf(b) || byWeight(a, b));
 for (const l of hubOrder) {
   if (EXISTING_HUB[l.slug]) continue;
   const r = hubPage(l, ctxs.get(l.slug), published, REGIONS[l.cluster]);
   const g = gate({ l }, r, hubAccepted);
   hubResults.set(l.slug, { g, r });
-  if (g.ok) { hubAccepted.push({ key: r.url, full: g.full, core: g.core }); hubPublished.add(l.slug); }
+  if (g.ok) { hubAccepted.push({ key: r.url, full: g.full, core: g.core, prose: g.prose }); hubPublished.add(l.slug); }
 }
 // Withheld hubs: their place (and the places they covered) move to the
 // nearest published hub, and links only ever point at published hubs.

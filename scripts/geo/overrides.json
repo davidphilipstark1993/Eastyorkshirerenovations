@@ -157,6 +157,12 @@
       "url": "https://www.gov.uk/guidance/flood-risk-assessment-in-flood-zones-2-and-3",
       "licence": "Open Government Licence v3.0",
       "used_for": "nine-point flood zone sample across each place (not a property-level assessment)"
+    },
+    {
+      "name": "ONS Census 2021 via Nomis: TS054 tenure, TS046 central heating, TS007A age, TS052 bedroom occupancy",
+      "url": "https://www.nomisweb.co.uk/sources/census_2021",
+      "licence": "Open Government Licence v3.0",
+      "used_for": "household tenure, heating fuel, share aged 65+, and bedroom occupancy for each place's statistical areas"
     }
   ]
 }
