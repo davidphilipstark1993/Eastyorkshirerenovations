@@ -353,7 +353,7 @@ ${faqList(faqs)}      </div>
 `;
 }
 
-function ldService({ name, serviceType, description, canonical, price, areaServed = AREA_SERVED }) {
+function ldService({ name, serviceType, description, canonical, price, offerName, areaServed = AREA_SERVED }) {
   return `
   <script type="application/ld+json">
   ${JSON.stringify(
@@ -367,7 +367,16 @@ function ldService({ name, serviceType, description, canonical, price, areaServe
       areaServed: areaServed.map((n) => ({ "@type": "Place", name: n })),
       url: canonical,
       // Only fixed prices that are shown on the page itself.
-      ...(price ? { offers: { "@type": "Offer", price, priceCurrency: "GBP", url: canonical } } : {}),
+      // £119 survey and £99 landlord report are total prices including VAT.
+      ...(price ? { offers: {
+        "@type": "Offer",
+        name: offerName || serviceType,
+        price,
+        priceCurrency: "GBP",
+        priceSpecification: { "@type": "PriceSpecification", price, priceCurrency: "GBP", valueAddedTaxIncluded: true },
+        seller: { "@id": BUSINESS_ID },
+        url: canonical,
+      } } : {}),
     },
     null,
     2
@@ -565,6 +574,8 @@ writePage({
     name: "Damp Proofing & Damp Surveys in Hull & East Yorkshire",
     serviceType: "Damp proofing",
     description: "Damp surveys, damp proofing, condensation control, mould treatment and cellar tanking across Hull, the East Riding and North Lincolnshire, including replastering and making good.",
+    price: "119",
+    offerName: "Damp survey",
   },
 });
 
@@ -1298,6 +1309,8 @@ ${bookingCallout({ body: `Damp surveys in ${t.town} cost ${SURVEY_PRICE}, ${SURV
       serviceType: "Damp proofing",
       description: `Damp surveys, damp proofing, condensation control and mould treatment in ${t.town}, including replastering and making good.`,
       areaServed: [t.town],
+      price: "119",
+      offerName: "Damp survey",
     },
   });
 }
