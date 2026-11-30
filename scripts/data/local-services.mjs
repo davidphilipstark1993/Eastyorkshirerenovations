@@ -67,7 +67,7 @@ export const SERVICES = [
       terraces: `Terraced houses make up ${L.typ.terraced}% of the housing here, and terrace kitchens are often galley-shaped. Getting the most from them usually comes down to the corner units, tall storage and where the boiler and washing machine go.`,
       detached: `With ${L.typ.detached}% of homes detached, larger kitchen-diners and kitchens with islands are common requests here; an island with a sink or hob needs services run under the floor, which is easier to plan before the floor finish is chosen.`,
     }),
-    regs: (L) => [`A kitchen refit needs no planning permission${L.flags.listedAny ? ", although in a listed building internal changes can need listed building consent" : ""}. Building regulations cover new electrical circuits (Part P), gas work (Gas Safe registered engineers only), extraction (Approved Document F: 30 litres per second for a hood over the hob) and any load-bearing wall, which needs structural calculations and approval.`],
+    regs: (L) => [`A kitchen refit inside the house doesn't normally need planning permission${L.flags.listedAny ? ", although in a listed building internal changes can need listed building consent" : ""}. Building regulations cover new electrical circuits (Part P), gas work (Gas Safe registered engineers only), extraction (Approved Document F: 30 litres per second for a hood over the hob) and any load-bearing wall, which needs structural calculations and approval.`],
     stages: (L) => [
       ["Site visit and quote", `We visit your home in ${L.name}, measure up, look at what is behind the existing kitchen where we can, and give you a written quote that separates the units from the fitting work.`],
       ["Design and ordering", "You choose units, worktops and appliances; we check the layout works with your plumbing, waste, gas and electrics before anything is ordered."],
@@ -130,7 +130,7 @@ export const SERVICES = [
       terraces: `With ${L.typ.terraced}% of homes terraced, many bathrooms here are long and narrow. A shower bath or a walk-in screen at one end, wall-hung units and good lighting make the most of the space.`,
       detached: `Detached houses make up ${L.typ.detached}% of homes here, so en-suites, second bathrooms and downstairs toilets are frequent projects alongside main bathrooms.`,
     }),
-    regs: (L) => [`A new bathroom needs no planning permission. A bathroom is a special location for electrical work, so new circuits are notifiable under Part P and must be RCD protected, and a new extractor should meet Approved Document F (15 litres per second).${L.flags.flats ? " In a flat, check the lease before moving waste pipes." : ""}`],
+    regs: (L) => [`A new bathroom inside the house doesn't normally need planning permission. A bathroom is a special location for electrical work, so new circuits are notifiable under Part P and must be RCD protected, and a new extractor should meet Approved Document F (15 litres per second).${L.flags.flats ? " In a flat, check the lease before moving waste pipes." : ""}`],
     stages: (L) => [
       ["Site visit and quote", `We look at the room, the pipe and waste routes and the boiler, then give you a written quote for your ${L.name} bathroom with the suite and fitting priced clearly.`],
       ["Strip-out", "The old suite, tiles and boxing come out. Floors and walls are checked, and any rot, leaks or loose plaster are shown to you before they are put right."],
@@ -251,7 +251,7 @@ export const SERVICES = [
       interwar: `About ${L.pct["1919_1944"]}% of homes in ${L.lsoaPhrase} were built between 1919 and 1944. Houses of this age often have early cavity walls, slate or bitumen damp-proof courses and suspended timber floors; blocked air bricks and bridged cavities are common causes of damp low on the walls.`,
       postwar: `${L.pct["1945_1972"]}% of homes in ${L.lsoaPhrase} date from 1945 to 1972. Damp in houses of this era is more often condensation or a specific defect (a leaking gutter, a failed sill, a patio laid above the damp-proof course) than true rising damp.`,
       lateC20: `${L.pct["1973_1999"]}% of homes in ${L.lsoaPhrase} were built between 1973 and 1999. These houses have cavity walls and plastic damp-proof courses, so black mould and wet windows are usually condensation, made worse where trickle vents are closed and extractors are weak.`,
-      newBuild: `${L.pct["2000_on"]}% of homes in ${L.lsoaPhrase} were built from 2000 onwards. Well-sealed newer homes depend on their ventilation working; mould in these houses is almost always condensation, and the fix is airflow and extraction, not chemical treatment.`,
+      newBuild: `${L.pct["2000_on"]}% of homes in ${L.lsoaPhrase} were built from 2000 onwards. Well-sealed newer homes depend on their ventilation working; mould in these houses is usually condensation, and the fix is airflow and extraction, not chemical treatment.`,
       bungalows: `Bungalows are ${L.typ.bungalow}% of homes here. With every room on the ground floor, ground levels, air bricks and floor voids matter more, and condensation tends to gather on the coldest external corners and behind wardrobes.`,
       flats: `Flats are ${L.typ.flat}% of homes here. Damp in a flat can come from a neighbour's leak or a shared roof or gutter, so the survey also tells you what is the freeholder's responsibility.`,
     }),
@@ -316,7 +316,7 @@ export const SERVICES = [
       bungalows: `Bungalows are ${L.typ.bungalow}% of homes here. Converting a bungalow's garage can add a bedroom on the same level as everything else, which suits multi-generational living.`,
       oldStock: `${L.pct.pre_1919}% of homes in ${L.lsoaPhrase} are pre-1919. Garages on older plots are usually later, separate buildings, which are converted like a garden room or outbuilding rather than as part of the house.`,
     }),
-    regs: (L) => [`Converting an attached or integral garage is often permitted development when the outside change is a matching wall and window, unless the property's permitted development rights were removed${L.flags.newBuild ? " (more common on newer estates)" : ""}. Building regulations approval is always required: foundations, damp protection, insulation, ventilation, fire safety and electrics are inspected.`],
+    regs: (L) => [`Converting an attached or integral garage is often permitted development when the outside change is a matching wall and window, unless the property's permitted development rights were removed${L.flags.newBuild ? " (more common on newer estates)" : ""}. Turning a garage into a habitable room needs building regulations approval: foundations, damp protection, insulation, ventilation, fire safety and electrics are inspected.`],
     stages: (L) => [
       ["Site visit and checks", `We check the garage in ${L.name}, its floor level, walls and roof, and look up any planning conditions on your property.`],
       ["Building control", "We submit the building regulations application, and a structural note for the new wall where needed."],
@@ -337,7 +337,7 @@ export const SERVICES = [
       { when: (L) => L.flags.bungalows || L.flags.detached, h: "Use it for a ground-floor bedroom", p: "With a shower room alongside, a converted garage gives a ground-floor bedroom, useful for visiting family or later life." },
     ],
     faqs: (L) => [
-      { q: `Do I need planning permission to convert my garage in ${L.name}?`, a: "Often not, if your permitted development rights are intact and the outside change is a matching wall and window. Some estates have conditions requiring the garage to stay, so we check first. Building regulations approval is always needed." },
+      { q: `Do I need planning permission to convert my garage in ${L.name}?`, a: "Often not, if your permitted development rights are intact and the outside change is a matching wall and window. Some estates have conditions requiring the garage to stay, so we check first. Turning it into a habitable room needs building regulations approval." },
       { q: "How long does a garage conversion take?", a: L.nearestProject?.["garage-conversions"]?.p.duration ? `Our ${L.nearestProject["garage-conversions"].p.location} garage conversion took ${L.nearestProject["garage-conversions"].p.duration}. Larger or more complex conversions take longer.` : "It depends on the size and spec. We give you a programme with the quote." },
       { q: "Can a converted garage be a bedroom?", a: "Yes, provided it meets building regulations for a habitable room, including ventilation and a means of escape in case of fire." },
     ],
@@ -377,7 +377,7 @@ export const SERVICES = [
       bungalows: `Bungalows are ${L.typ.bungalow}% of homes here, and a bungalow loft can become one or two bedrooms. The stair position is the main design question, because it takes space from the floor below.`,
       terraces: `Terraced houses are ${L.typ.terraced}% of homes here. Terrace lofts usually involve the party walls on both sides, so the Party Wall etc. Act 1996 is part of the planning.`,
     }),
-    regs: (L) => [`Many lofts are permitted development within 40 cubic metres of added roof volume on a terraced house or 50 on a semi or detached house, with no dormer facing the road${L.flags.conservation ? `; inside ${L.name}'s conservation area${L.caNames.length > 1 ? "s" : ""}, dormers need planning permission` : ""}. Building regulations approval is always needed for structure, fire safety, stairs and insulation${L.flags.terraces || L.flags.semis ? `, and party wall notices apply to steels in a shared wall (${a(REF.partyWall, "guidance")})` : ""}. If bats use the roof, a survey may be needed (${a(REF.bats, "Natural England")}).`],
+    regs: (L) => [`Many lofts are permitted development within 40 cubic metres of added roof volume on a terraced house or 50 on a semi or detached house, with no extension on the roof slope that faces the road at the front${L.flags.conservation ? `; inside a conservation area (${L.caNames.length === 1 ? `the ${L.caNames[0]} conservation area touches ${L.name}` : `${L.caNames.length} touch ${L.name}`}), dormers need planning permission` : ""}. Converting a loft into a room needs building regulations approval for structure, fire safety, stairs and insulation${L.flags.terraces || L.flags.semis ? `, and party wall notices apply to steels in a shared wall (${a(REF.partyWall, "guidance")})` : ""}. If bats use the roof, a survey may be needed (${a(REF.bats, "Natural England")}).`],
     stages: (L) => [
       ["Feasibility visit", `We measure the headroom in your ${L.name} loft, check the roof structure and work out where a staircase can go without spoiling the floor below.`],
       ["Design and approvals", "Drawings, structural calculations and the building regulations application; planning or a lawful development certificate if needed; party wall notices where they apply."],
@@ -399,7 +399,7 @@ export const SERVICES = [
       { when: (L) => L.flags.lateC20 || L.flags.newBuild, h: "Trussed roofs need an engineer", p: "Never cut trussed rafters without an engineered design. Replacing them is normal in a conversion, but it must be designed." },
     ],
     faqs: (L) => [
-      { q: `Do I need planning permission for a loft conversion in ${L.name}?`, a: `Often not, if it fits within permitted development limits${L.flags.conservation ? ", but parts of " + L.name + " are in a conservation area, where dormers need planning permission" : ""}. Building regulations approval is always required.` },
+      { q: `Do I need planning permission for a loft conversion in ${L.name}?`, a: `Often not, if it fits within permitted development limits${L.flags.conservation ? ", but if your house is inside a conservation area (one or more touch " + L.name + "), dormers need planning permission" : ""}. Converting a loft into a room needs building regulations approval.` },
       { q: "Is my loft suitable for a conversion?", a: "It depends on headroom, the roof structure and where the stairs can go. We check all three on a free site visit." },
       { q: "Can you add a bathroom in the loft?", a: "Often, yes, if the waste can reach the soil stack. We check the route at the feasibility stage." },
     ],
@@ -608,7 +608,7 @@ export const SERVICES = [
       lateC20: `${L.pct["1973_1999"]}% of homes in ${L.lsoaPhrase} were built between 1973 and 1999, mostly with plasterboard and gypsum skim. Plastering work in these houses is usually reskimming, cracks at board joints, and patching after rewiring.`,
       newBuild: `${L.pct["2000_on"]}% of homes in ${L.lsoaPhrase} have been built since 2000, often dry-lined with dot-and-dab plasterboard. Repairs to dot-and-dab walls need care, because the boards are only fixed at intervals.`,
     }),
-    regs: (L) => [`Plastering needs no planning permission or building regulations approval.${L.flags.listedAny ? " In a listed building, replacing historic lime plaster or lath can need listed building consent, and like-for-like repair is usually expected." : ""}`],
+    regs: (L) => [`Plastering doesn't normally need planning permission or building regulations approval.${L.flags.listedAny ? " In a listed building, replacing historic lime plaster or lath can need listed building consent, and like-for-like repair is usually expected." : ""}`],
     stages: (L) => [
       ["Look and quote", `We check the walls and ceilings in your ${L.name} home, tap for hollow plaster, and look for the cause if there is damp.`],
       ["Protect the room", "Floors and furniture are sheeted, and work areas are masked."],
@@ -708,6 +708,7 @@ export const HUB_ONLY_SERVICES = [
 // first (largest share), at most three. If the data is missing, returns a
 // neutral paragraph instead of a guess.
 function pickHomes(L, paras) {
+  if (L.__allHomes) return paras; // build-local-pages turns these into guide modules
   if (!L.housing) return [`We don't have reliable housing-age data for ${L.name}, so we assess each property on the first visit.`];
   const score = {
     oldStock: L.pct.pre_1919, interwar: L.pct["1919_1944"], postwar: L.pct["1945_1972"], lateC20: L.pct["1973_1999"], newBuild: L.pct["2000_on"],

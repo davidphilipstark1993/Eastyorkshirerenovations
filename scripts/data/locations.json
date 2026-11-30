@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "base": {
   "postcode": "HU13 0BG",
   "lat": 53.719247,
@@ -1439,13 +1439,13 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 75,
+     "mains_gas": 86,
      "oil": 1,
      "bottled_gas": 0,
-     "electric": 16,
+     "electric": 4,
      "none": 1,
-     "renewable": 0,
-     "multiple": 5
+     "renewable": 1,
+     "multiple": 8
     },
     "aged_65_plus_pct": 25,
     "occupancy_pct": {
@@ -2817,13 +2817,13 @@
      "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 85,
+     "oil": 1,
+     "bottled_gas": 0,
+     "electric": 5,
+     "none": 2,
+     "renewable": 0,
+     "multiple": 7
     },
     "aged_65_plus_pct": 23,
     "occupancy_pct": {
@@ -3158,13 +3158,13 @@
      "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 87,
+     "oil": 1,
+     "bottled_gas": 0,
+     "electric": 3,
+     "none": 0,
+     "renewable": 1,
+     "multiple": 8
     },
     "aged_65_plus_pct": 29,
     "occupancy_pct": {
@@ -3380,13 +3380,13 @@
      "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 86,
+     "oil": 1,
+     "bottled_gas": 0,
+     "electric": 5,
+     "none": 0,
+     "renewable": 1,
+     "multiple": 7
     },
     "aged_65_plus_pct": 29,
     "occupancy_pct": {
@@ -3499,35 +3499,37 @@
      "detached": 26
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065437"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 590,
+    "households": 92,
     "accommodation_pct": {
-     "detached": 42,
-     "semi": 47,
-     "terraced": 2,
-     "flat": 4
+     "detached": 43,
+     "semi": 17,
+     "terraced": 0,
+     "flat": 11
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 6,
-     "private_rented": 8
+     "owned": 65,
+     "social_rented": 16,
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 74,
-     "oil": 8,
-     "bottled_gas": 3,
-     "electric": 4,
-     "none": 1,
-     "renewable": 2,
-     "multiple": 9
+     "mains_gas": 21,
+     "oil": 34,
+     "bottled_gas": 14,
+     "electric": 2,
+     "none": 0,
+     "renewable": 6,
+     "multiple": 19
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 55,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 47,
+     "short_of_bedrooms": 5
     }
    },
    "heritage": {
@@ -3544,7 +3546,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "west-ella",
@@ -3687,13 +3693,13 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 21,
-     "oil": 34,
-     "bottled_gas": 14,
-     "electric": 2,
-     "none": 0,
-     "renewable": 6,
-     "multiple": 19
+     "mains_gas": 84,
+     "oil": 1,
+     "bottled_gas": 1,
+     "electric": 4,
+     "none": 1,
+     "renewable": 1,
+     "multiple": 8
     },
     "aged_65_plus_pct": 30,
     "occupancy_pct": {
@@ -3904,13 +3910,13 @@
      "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 21,
-     "oil": 34,
-     "bottled_gas": 14,
-     "electric": 2,
+     "mains_gas": 80,
+     "oil": 6,
+     "bottled_gas": 2,
+     "electric": 1,
      "none": 0,
-     "renewable": 6,
-     "multiple": 19
+     "renewable": 1,
+     "multiple": 9
     },
     "aged_65_plus_pct": 25,
     "occupancy_pct": {
@@ -4044,13 +4050,13 @@
      "private_rented": 6
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 85,
+     "oil": 2,
+     "bottled_gas": 0,
+     "electric": 1,
+     "none": 0,
+     "renewable": 2,
+     "multiple": 9
     },
     "aged_65_plus_pct": 31,
     "occupancy_pct": {
@@ -5314,35 +5320,44 @@
      "detached": 1
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00064815",
+    "E00064816",
+    "E00064823",
+    "E00064824",
+    "E00170744",
+    "E00170745",
+    "E00189227",
+    "E00189317"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 1153,
+    "level": "output areas",
+    "areas": 8,
+    "households": 1414,
     "accommodation_pct": {
      "detached": 1,
-     "semi": 5,
-     "terraced": 8,
-     "flat": 83
+     "semi": 4,
+     "terraced": 9,
+     "flat": 84
     },
     "tenure_pct": {
-     "owned": 16,
-     "social_rented": 64,
-     "private_rented": 20
+     "owned": 20,
+     "social_rented": 22,
+     "private_rented": 58
     },
     "heating_pct": {
-     "mains_gas": 67,
+     "mains_gas": 43,
      "oil": 1,
-     "bottled_gas": 1,
-     "electric": 13,
-     "none": 3,
+     "bottled_gas": 0,
+     "electric": 44,
+     "none": 4,
      "renewable": 0,
-     "multiple": 9
+     "multiple": 5
     },
-    "aged_65_plus_pct": 12,
+    "aged_65_plus_pct": 14,
     "occupancy_pct": {
-     "spare_2_plus": 5,
-     "short_of_bedrooms": 5
+     "spare_2_plus": 4,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -5429,7 +5444,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 2,
+    "fz3": 7,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "hull",
@@ -5522,32 +5541,40 @@
      "detached": 0
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00064815",
+    "E00064816",
+    "E00064823",
+    "E00064824",
+    "E00170744",
+    "E00170745",
+    "E00189317"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 1077,
+    "level": "output areas",
+    "areas": 7,
+    "households": 1262,
     "accommodation_pct": {
-     "detached": 0,
-     "semi": 2,
-     "terraced": 9,
-     "flat": 89
+     "detached": 1,
+     "semi": 4,
+     "terraced": 10,
+     "flat": 83
     },
     "tenure_pct": {
-     "owned": 16,
-     "social_rented": 22,
-     "private_rented": 62
+     "owned": 22,
+     "social_rented": 17,
+     "private_rented": 61
     },
     "heating_pct": {
-     "mains_gas": 34,
-     "oil": 0,
-     "bottled_gas": 1,
-     "electric": 54,
+     "mains_gas": 42,
+     "oil": 1,
+     "bottled_gas": 0,
+     "electric": 44,
      "none": 4,
      "renewable": 0,
-     "multiple": 4
+     "multiple": 5
     },
-    "aged_65_plus_pct": 12,
+    "aged_65_plus_pct": 11,
     "occupancy_pct": {
      "spare_2_plus": 4,
      "short_of_bedrooms": 1
@@ -5637,7 +5664,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 7,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "hull",
@@ -6178,35 +6209,37 @@
      "detached": 26
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065437"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 590,
+    "households": 92,
     "accommodation_pct": {
-     "detached": 42,
-     "semi": 47,
-     "terraced": 2,
-     "flat": 4
+     "detached": 43,
+     "semi": 17,
+     "terraced": 0,
+     "flat": 11
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 6,
-     "private_rented": 8
+     "owned": 65,
+     "social_rented": 16,
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 74,
-     "oil": 8,
-     "bottled_gas": 3,
-     "electric": 4,
-     "none": 1,
-     "renewable": 2,
-     "multiple": 9
+     "mains_gas": 21,
+     "oil": 34,
+     "bottled_gas": 14,
+     "electric": 2,
+     "none": 0,
+     "renewable": 6,
+     "multiple": 19
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 55,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 47,
+     "short_of_bedrooms": 5
     }
    },
    "heritage": {
@@ -6223,7 +6256,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "skidby",
@@ -8145,16 +8182,19 @@
      "detached": 52
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065433",
+    "E00065447"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 705,
+    "level": "output areas",
+    "areas": 2,
+    "households": 278,
     "accommodation_pct": {
-     "detached": 71,
-     "semi": 20,
-     "terraced": 7,
-     "flat": 2
+     "detached": 83,
+     "semi": 14,
+     "terraced": 2,
+     "flat": 0
     },
     "tenure_pct": {
      "owned": 90,
@@ -8162,18 +8202,18 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 84,
-     "oil": 3,
-     "bottled_gas": 1,
-     "electric": 2,
-     "none": 0,
-     "renewable": 2,
-     "multiple": 8
+     "mains_gas": 40,
+     "oil": 26,
+     "bottled_gas": 12,
+     "electric": 5,
+     "none": 1,
+     "renewable": 5,
+     "multiple": 10
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 67,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 77,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -8195,7 +8235,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "brantingham",
@@ -10367,35 +10411,37 @@
      "detached": 46
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065431"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 1062,
+    "households": 140,
     "accommodation_pct": {
-     "detached": 62,
-     "semi": 29,
-     "terraced": 7,
+     "detached": 77,
+     "semi": 16,
+     "terraced": 5,
      "flat": 2
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 4,
-     "private_rented": 11
+     "owned": 81,
+     "social_rented": 0,
+     "private_rented": 19
     },
     "heating_pct": {
-     "mains_gas": 16,
-     "oil": 39,
-     "bottled_gas": 14,
-     "electric": 8,
-     "none": 1,
-     "renewable": 5,
-     "multiple": 12
+     "mains_gas": 4,
+     "oil": 58,
+     "bottled_gas": 8,
+     "electric": 5,
+     "none": 0,
+     "renewable": 3,
+     "multiple": 15
     },
-    "aged_65_plus_pct": 26,
+    "aged_65_plus_pct": 30,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 65,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -10404,7 +10450,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "skidby",
@@ -10499,34 +10549,36 @@
      "detached": 36
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067160"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 691,
+    "households": 124,
     "accommodation_pct": {
-     "detached": 53,
-     "semi": 33,
-     "terraced": 13,
+     "detached": 56,
+     "semi": 35,
+     "terraced": 8,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 73,
-     "social_rented": 14,
-     "private_rented": 13
+     "owned": 69,
+     "social_rented": 6,
+     "private_rented": 24
     },
     "heating_pct": {
-     "mains_gas": 58,
-     "oil": 17,
-     "bottled_gas": 3,
-     "electric": 4,
+     "mains_gas": 13,
+     "oil": 39,
+     "bottled_gas": 9,
+     "electric": 5,
      "none": 0,
-     "renewable": 2,
-     "multiple": 11
+     "renewable": 9,
+     "multiple": 13
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 30,
     "occupancy_pct": {
-     "spare_2_plus": 53,
+     "spare_2_plus": 59,
      "short_of_bedrooms": 1
     }
    },
@@ -10544,7 +10596,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "thornton-curtis",
@@ -10639,35 +10695,37 @@
      "detached": 52
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065447"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 705,
+    "households": 132,
     "accommodation_pct": {
-     "detached": 71,
-     "semi": 20,
-     "terraced": 7,
-     "flat": 2
+     "detached": 92,
+     "semi": 6,
+     "terraced": 2,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 90,
+     "owned": 88,
      "social_rented": 0,
-     "private_rented": 10
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 84,
-     "oil": 3,
-     "bottled_gas": 1,
-     "electric": 2,
+     "mains_gas": 76,
+     "oil": 9,
+     "bottled_gas": 3,
+     "electric": 1,
      "none": 0,
      "renewable": 2,
      "multiple": 8
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 67,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 83,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -10676,7 +10734,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "south-cave",
@@ -11763,34 +11825,36 @@
      "detached": 44
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067135"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 671,
+    "households": 80,
     "accommodation_pct": {
-     "detached": 68,
-     "semi": 28,
-     "terraced": 3,
+     "detached": 85,
+     "semi": 12,
+     "terraced": 0,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 84,
+     "owned": 85,
      "social_rented": 2,
-     "private_rented": 14
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 76,
-     "oil": 7,
-     "bottled_gas": 1,
-     "electric": 1,
-     "none": 1,
-     "renewable": 1,
-     "multiple": 9
+     "mains_gas": 45,
+     "oil": 28,
+     "bottled_gas": 5,
+     "electric": 0,
+     "none": 2,
+     "renewable": 4,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 58,
+     "spare_2_plus": 62,
      "short_of_bedrooms": 1
     }
    },
@@ -11800,7 +11864,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "barrow-upon-humber",
@@ -11895,34 +11963,36 @@
      "detached": 44
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067135"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 671,
+    "households": 80,
     "accommodation_pct": {
-     "detached": 68,
-     "semi": 28,
-     "terraced": 3,
+     "detached": 85,
+     "semi": 12,
+     "terraced": 0,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 84,
+     "owned": 85,
      "social_rented": 2,
-     "private_rented": 14
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 76,
-     "oil": 7,
-     "bottled_gas": 1,
-     "electric": 1,
-     "none": 1,
-     "renewable": 1,
-     "multiple": 9
+     "mains_gas": 45,
+     "oil": 28,
+     "bottled_gas": 5,
+     "electric": 0,
+     "none": 2,
+     "renewable": 4,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 58,
+     "spare_2_plus": 62,
      "short_of_bedrooms": 1
     }
    },
@@ -11932,7 +12002,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "barrow-upon-humber",
@@ -12025,35 +12099,37 @@
      "detached": 38
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00185508"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 490,
+    "households": 72,
     "accommodation_pct": {
-     "detached": 55,
-     "semi": 34,
-     "terraced": 10,
-     "flat": 1
+     "detached": 41,
+     "semi": 21,
+     "terraced": 38,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 82,
-     "social_rented": 6,
-     "private_rented": 13
+     "owned": 85,
+     "social_rented": 4,
+     "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": 31,
-     "oil": 29,
-     "bottled_gas": 8,
-     "electric": 8,
-     "none": 1,
-     "renewable": 6,
-     "multiple": 13
+     "mains_gas": 40,
+     "oil": 23,
+     "bottled_gas": 9,
+     "electric": 6,
+     "none": 0,
+     "renewable": 7,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 14,
+    "aged_65_plus_pct": 4,
     "occupancy_pct": {
-     "spare_2_plus": 56,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 69,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -12070,7 +12146,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "south-cave",
@@ -14420,34 +14500,36 @@
      "detached": 26
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066953"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 850,
+    "households": 150,
     "accommodation_pct": {
-     "detached": 41,
-     "semi": 41,
-     "terraced": 16,
-     "flat": 2
+     "detached": 63,
+     "semi": 33,
+     "terraced": 1,
+     "flat": 3
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 9,
-     "private_rented": 20
+     "owned": 87,
+     "social_rented": 1,
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 75,
-     "oil": 7,
+     "mains_gas": 67,
+     "oil": 12,
      "bottled_gas": 1,
-     "electric": 3,
+     "electric": 0,
      "none": 0,
-     "renewable": 2,
-     "multiple": 9
+     "renewable": 5,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 32,
     "occupancy_pct": {
-     "spare_2_plus": 47,
+     "spare_2_plus": 61,
      "short_of_bedrooms": 2
     }
    },
@@ -14457,7 +14539,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "barnetby-le-wold",
@@ -14878,34 +14964,36 @@
      "detached": 46
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065433"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 1062,
+    "households": 146,
     "accommodation_pct": {
-     "detached": 62,
-     "semi": 29,
-     "terraced": 7,
-     "flat": 2
+     "detached": 75,
+     "semi": 22,
+     "terraced": 2,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 4,
-     "private_rented": 11
+     "owned": 92,
+     "social_rented": 0,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 16,
-     "oil": 39,
-     "bottled_gas": 14,
+     "mains_gas": 7,
+     "oil": 42,
+     "bottled_gas": 20,
      "electric": 8,
-     "none": 1,
-     "renewable": 5,
+     "none": 2,
+     "renewable": 8,
      "multiple": 12
     },
-    "aged_65_plus_pct": 26,
+    "aged_65_plus_pct": 28,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 72,
      "short_of_bedrooms": 1
     }
    },
@@ -14915,7 +15003,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "little-weighton",
@@ -15163,34 +15255,36 @@
      "detached": 46
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065433"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 1062,
+    "households": 146,
     "accommodation_pct": {
-     "detached": 62,
-     "semi": 29,
-     "terraced": 7,
-     "flat": 2
+     "detached": 75,
+     "semi": 22,
+     "terraced": 2,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 4,
-     "private_rented": 11
+     "owned": 92,
+     "social_rented": 0,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 16,
-     "oil": 39,
-     "bottled_gas": 14,
+     "mains_gas": 7,
+     "oil": 42,
+     "bottled_gas": 20,
      "electric": 8,
-     "none": 1,
-     "renewable": 5,
+     "none": 2,
+     "renewable": 8,
      "multiple": 12
     },
-    "aged_65_plus_pct": 26,
+    "aged_65_plus_pct": 28,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 72,
      "short_of_bedrooms": 1
     }
    },
@@ -15219,7 +15313,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "little-weighton",
@@ -18269,13 +18367,13 @@
      "private_rented": 13
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 9,
+     "oil": 38,
+     "bottled_gas": 13,
+     "electric": 10,
+     "none": 3,
+     "renewable": 8,
+     "multiple": 14
     },
     "aged_65_plus_pct": 26,
     "occupancy_pct": {
@@ -19133,34 +19231,36 @@
      "detached": 36
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067151"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 706,
+    "households": 163,
     "accommodation_pct": {
-     "detached": 46,
-     "semi": 35,
-     "terraced": 16,
-     "flat": 3
+     "detached": 52,
+     "semi": 29,
+     "terraced": 13,
+     "flat": 5
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 8,
-     "private_rented": 20
+     "owned": 60,
+     "social_rented": 11,
+     "private_rented": 29
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 16,
-     "bottled_gas": 2,
-     "electric": 4,
+     "mains_gas": 6,
+     "oil": 53,
+     "bottled_gas": 7,
+     "electric": 11,
      "none": 1,
-     "renewable": 2,
-     "multiple": 9
+     "renewable": 5,
+     "multiple": 7
     },
-    "aged_65_plus_pct": 24,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 47,
+     "spare_2_plus": 50,
      "short_of_bedrooms": 1
     }
    },
@@ -19184,7 +19284,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "kirmington",
@@ -19279,35 +19383,37 @@
      "detached": 12
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065731"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 616,
+    "households": 58,
     "accommodation_pct": {
-     "detached": 23,
-     "semi": 57,
-     "terraced": 18,
-     "flat": 2
+     "detached": 57,
+     "semi": 40,
+     "terraced": 0,
+     "flat": 3
     },
     "tenure_pct": {
-     "owned": 86,
-     "social_rented": 3,
-     "private_rented": 11
+     "owned": 84,
+     "social_rented": 5,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 84,
-     "oil": 3,
+     "mains_gas": 71,
+     "oil": 10,
      "bottled_gas": 0,
      "electric": 2,
      "none": 0,
-     "renewable": 1,
-     "multiple": 9
+     "renewable": 2,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 36,
     "occupancy_pct": {
-     "spare_2_plus": 47,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 52,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -19316,7 +19422,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "coniston",
@@ -20858,35 +20968,37 @@
      "detached": 35
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067075"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 681,
+    "households": 151,
     "accommodation_pct": {
-     "detached": 59,
-     "semi": 33,
-     "terraced": 7,
+     "detached": 54,
+     "semi": 40,
+     "terraced": 5,
      "flat": 1
     },
     "tenure_pct": {
      "owned": 80,
-     "social_rented": 9,
-     "private_rented": 11
+     "social_rented": 12,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 46,
-     "oil": 28,
-     "bottled_gas": 3,
-     "electric": 4,
+     "mains_gas": 10,
+     "oil": 47,
+     "bottled_gas": 4,
+     "electric": 12,
      "none": 1,
-     "renewable": 2,
-     "multiple": 10
+     "renewable": 6,
+     "multiple": 11
     },
-    "aged_65_plus_pct": 27,
+    "aged_65_plus_pct": 22,
     "occupancy_pct": {
      "spare_2_plus": 50,
-     "short_of_bedrooms": 2
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -20924,7 +21036,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "west-halton",
@@ -21817,35 +21933,38 @@
      "detached": 27
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065683",
+    "E00065695"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 719,
+    "level": "output areas",
+    "areas": 2,
+    "households": 317,
     "accommodation_pct": {
-     "detached": 44,
-     "semi": 48,
-     "terraced": 6,
-     "flat": 2
+     "detached": 83,
+     "semi": 11,
+     "terraced": 5,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 77,
-     "social_rented": 9,
-     "private_rented": 14
+     "owned": 89,
+     "social_rented": 1,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 69,
-     "oil": 10,
-     "bottled_gas": 2,
-     "electric": 6,
+     "mains_gas": 59,
+     "oil": 15,
+     "bottled_gas": 4,
+     "electric": 5,
      "none": 1,
-     "renewable": 2,
-     "multiple": 8
+     "renewable": 4,
+     "multiple": 11
     },
-    "aged_65_plus_pct": 21,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 47,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 66,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -21854,7 +21973,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "gilberdyke",
@@ -21947,35 +22070,38 @@
      "detached": 46
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067145",
+    "E00067146"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 684,
+    "level": "output areas",
+    "areas": 2,
+    "households": 327,
     "accommodation_pct": {
-     "detached": 70,
-     "semi": 24,
-     "terraced": 5,
+     "detached": 75,
+     "semi": 17,
+     "terraced": 6,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 5,
-     "private_rented": 13
+     "owned": 77,
+     "social_rented": 9,
+     "private_rented": 14
     },
     "heating_pct": {
-     "mains_gas": 81,
-     "oil": 5,
-     "bottled_gas": 0,
-     "electric": 2,
+     "mains_gas": 71,
+     "oil": 10,
+     "bottled_gas": 3,
+     "electric": 1,
      "none": 0,
      "renewable": 1,
-     "multiple": 9
+     "multiple": 11
     },
-    "aged_65_plus_pct": 24,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 55,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 54,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -22009,7 +22135,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "goxhill-north-lincolnshire",
@@ -23072,35 +23202,38 @@
      "detached": 27
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065683",
+    "E00065695"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 719,
+    "level": "output areas",
+    "areas": 2,
+    "households": 317,
     "accommodation_pct": {
-     "detached": 44,
-     "semi": 48,
-     "terraced": 6,
-     "flat": 2
+     "detached": 83,
+     "semi": 11,
+     "terraced": 5,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 77,
-     "social_rented": 9,
-     "private_rented": 14
+     "owned": 89,
+     "social_rented": 1,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 69,
-     "oil": 10,
-     "bottled_gas": 2,
-     "electric": 6,
+     "mains_gas": 59,
+     "oil": 15,
+     "bottled_gas": 4,
+     "electric": 5,
      "none": 1,
-     "renewable": 2,
-     "multiple": 8
+     "renewable": 4,
+     "multiple": 11
     },
-    "aged_65_plus_pct": 21,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 47,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 66,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -23109,7 +23242,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "gilberdyke",
@@ -23700,34 +23837,36 @@
      "detached": 51
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066236"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 904,
+    "households": 54,
     "accommodation_pct": {
      "detached": 61,
-     "semi": 25,
-     "terraced": 13,
-     "flat": 1
+     "semi": 30,
+     "terraced": 9,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 79,
-     "social_rented": 6,
-     "private_rented": 15
+     "owned": 59,
+     "social_rented": 0,
+     "private_rented": 41
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 15,
-     "bottled_gas": 4,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 10
+     "mains_gas": 14,
+     "oil": 45,
+     "bottled_gas": 8,
+     "electric": 6,
+     "none": 0,
+     "renewable": 4,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 17,
+    "aged_65_plus_pct": 20,
     "occupancy_pct": {
-     "spare_2_plus": 59,
+     "spare_2_plus": 62,
      "short_of_bedrooms": 0
     }
    },
@@ -23737,7 +23876,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "hotham",
@@ -23832,35 +23975,37 @@
      "detached": 33
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065768"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 876,
+    "households": 87,
     "accommodation_pct": {
-     "detached": 48,
-     "semi": 34,
+     "detached": 72,
+     "semi": 16,
      "terraced": 10,
-     "flat": 6
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 10,
-     "private_rented": 9
+     "owned": 87,
+     "social_rented": 2,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 74,
-     "oil": 7,
-     "bottled_gas": 3,
-     "electric": 2,
-     "none": 1,
-     "renewable": 2,
-     "multiple": 10
+     "mains_gas": 56,
+     "oil": 14,
+     "bottled_gas": 5,
+     "electric": 3,
+     "none": 0,
+     "renewable": 6,
+     "multiple": 14
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 30,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 49,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -23869,7 +24014,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 6,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "woodmansey",
@@ -23993,12 +24142,12 @@
     },
     "heating_pct": {
      "mains_gas": 86,
-     "oil": 2,
+     "oil": 1,
      "bottled_gas": 1,
      "electric": 2,
      "none": 1,
      "renewable": 1,
-     "multiple": 8
+     "multiple": 7
     },
     "aged_65_plus_pct": 28,
     "occupancy_pct": {
@@ -24601,35 +24750,37 @@
      "detached": 23
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00185559"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 824,
+    "households": 117,
     "accommodation_pct": {
-     "detached": 35,
-     "semi": 40,
-     "terraced": 19,
-     "flat": 5
+     "detached": 51,
+     "semi": 14,
+     "terraced": 17,
+     "flat": 17
     },
     "tenure_pct": {
-     "owned": 73,
-     "social_rented": 12,
-     "private_rented": 16
+     "owned": 68,
+     "social_rented": 5,
+     "private_rented": 26
     },
     "heating_pct": {
      "mains_gas": 81,
-     "oil": 4,
-     "bottled_gas": 0,
-     "electric": 5,
-     "none": 0,
+     "oil": 13,
+     "bottled_gas": 1,
+     "electric": 1,
+     "none": 1,
      "renewable": 0,
-     "multiple": 9
+     "multiple": 3
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
      "spare_2_plus": 39,
-     "short_of_bedrooms": 1
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -24638,7 +24789,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "gilberdyke",
@@ -24947,35 +25102,37 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065681"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 787,
+    "households": 168,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 27,
+     "detached": 57,
+     "semi": 28,
      "terraced": 12,
      "flat": 1
     },
     "tenure_pct": {
      "owned": 83,
-     "social_rented": 3,
-     "private_rented": 13
+     "social_rented": 0,
+     "private_rented": 17
     },
     "heating_pct": {
-     "mains_gas": 44,
-     "oil": 23,
+     "mains_gas": 64,
+     "oil": 10,
      "bottled_gas": 6,
-     "electric": 6,
+     "electric": 2,
      "none": 1,
-     "renewable": 4,
+     "renewable": 1,
      "multiple": 12
     },
     "aged_65_plus_pct": 22,
     "occupancy_pct": {
-     "spare_2_plus": 60,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 64,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -24984,7 +25141,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 5,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "eastrington",
@@ -25079,34 +25240,36 @@
      "detached": 51
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066236"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 904,
+    "households": 54,
     "accommodation_pct": {
      "detached": 61,
-     "semi": 25,
-     "terraced": 13,
-     "flat": 1
+     "semi": 30,
+     "terraced": 9,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 79,
-     "social_rented": 6,
-     "private_rented": 15
+     "owned": 59,
+     "social_rented": 0,
+     "private_rented": 41
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 15,
-     "bottled_gas": 4,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 10
+     "mains_gas": 14,
+     "oil": 45,
+     "bottled_gas": 8,
+     "electric": 6,
+     "none": 0,
+     "renewable": 4,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 17,
+    "aged_65_plus_pct": 20,
     "occupancy_pct": {
-     "spare_2_plus": 59,
+     "spare_2_plus": 62,
      "short_of_bedrooms": 0
     }
    },
@@ -25124,7 +25287,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "sancton",
@@ -25382,34 +25549,36 @@
      "detached": 28
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065746"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 630,
+    "households": 158,
     "accommodation_pct": {
-     "detached": 39,
-     "semi": 56,
-     "terraced": 4,
-     "flat": 1
+     "detached": 43,
+     "semi": 41,
+     "terraced": 14,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 90,
-     "social_rented": 3,
-     "private_rented": 6
+     "owned": 82,
+     "social_rented": 6,
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 80,
-     "oil": 4,
+     "mains_gas": 69,
+     "oil": 8,
      "bottled_gas": 1,
      "electric": 1,
      "none": 0,
-     "renewable": 2,
-     "multiple": 11
+     "renewable": 3,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 30,
+    "aged_65_plus_pct": 35,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 60,
      "short_of_bedrooms": 1
     }
    },
@@ -25419,7 +25588,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "old-ellerby",
@@ -26192,35 +26365,37 @@
      "detached": 17
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065728"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 619,
+    "households": 125,
     "accommodation_pct": {
-     "detached": 46,
-     "semi": 45,
-     "terraced": 8,
+     "detached": 79,
+     "semi": 18,
+     "terraced": 2,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 89,
-     "social_rented": 2,
-     "private_rented": 9
+     "owned": 93,
+     "social_rented": 1,
+     "private_rented": 6
     },
     "heating_pct": {
-     "mains_gas": 82,
-     "oil": 4,
-     "bottled_gas": 1,
+     "mains_gas": 74,
+     "oil": 9,
+     "bottled_gas": 4,
      "electric": 1,
-     "none": 1,
-     "renewable": 1,
-     "multiple": 10
+     "none": 0,
+     "renewable": 2,
+     "multiple": 9
     },
-    "aged_65_plus_pct": 35,
+    "aged_65_plus_pct": 38,
     "occupancy_pct": {
-     "spare_2_plus": 49,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 52,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -26274,7 +26449,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "bilton",
@@ -26369,35 +26548,37 @@
      "detached": 17
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065675"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 647,
+    "households": 132,
     "accommodation_pct": {
-     "detached": 34,
-     "semi": 60,
+     "detached": 52,
+     "semi": 41,
      "terraced": 5,
-     "flat": 0
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 1,
-     "private_rented": 15
+     "owned": 59,
+     "social_rented": 6,
+     "private_rented": 35
     },
     "heating_pct": {
-     "mains_gas": 67,
-     "oil": 13,
-     "bottled_gas": 2,
-     "electric": 3,
+     "mains_gas": 5,
+     "oil": 44,
+     "bottled_gas": 8,
+     "electric": 5,
      "none": 1,
-     "renewable": 1,
-     "multiple": 10
+     "renewable": 5,
+     "multiple": 20
     },
-    "aged_65_plus_pct": 31,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 45,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 52,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -26406,7 +26587,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "gilberdyke",
@@ -26868,34 +27053,36 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066994"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 832,
+    "households": 95,
     "accommodation_pct": {
-     "detached": 44,
-     "semi": 38,
-     "terraced": 18,
+     "detached": 59,
+     "semi": 39,
+     "terraced": 1,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 4,
-     "private_rented": 26
+     "owned": 68,
+     "social_rented": 0,
+     "private_rented": 32
     },
     "heating_pct": {
-     "mains_gas": 55,
-     "oil": 19,
-     "bottled_gas": 3,
-     "electric": 4,
-     "none": 1,
+     "mains_gas": 41,
+     "oil": 22,
+     "bottled_gas": 7,
+     "electric": 5,
+     "none": 2,
      "renewable": 2,
-     "multiple": 11
+     "multiple": 15
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 35,
     "occupancy_pct": {
-     "spare_2_plus": 56,
+     "spare_2_plus": 60,
      "short_of_bedrooms": 1
     }
    },
@@ -26933,7 +27120,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "scawby-brook",
@@ -27197,35 +27388,37 @@
      "detached": 43
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065175"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 543,
+    "households": 70,
     "accommodation_pct": {
      "detached": 51,
-     "semi": 41,
-     "terraced": 7,
+     "semi": 37,
+     "terraced": 10,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 2,
-     "private_rented": 15
+     "owned": 57,
+     "social_rented": 4,
+     "private_rented": 39
     },
     "heating_pct": {
-     "mains_gas": 66,
-     "oil": 13,
-     "bottled_gas": 1,
-     "electric": 1,
-     "none": 1,
-     "renewable": 2,
-     "multiple": 13
+     "mains_gas": 28,
+     "oil": 45,
+     "bottled_gas": 4,
+     "electric": 0,
+     "none": 0,
+     "renewable": 4,
+     "multiple": 14
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 67,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 54,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -27234,7 +27427,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "etton",
@@ -27329,35 +27526,37 @@
      "detached": 36
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00185564"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 609,
+    "households": 83,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 38,
-     "terraced": 14,
+     "detached": 72,
+     "semi": 25,
+     "terraced": 2,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 5,
-     "private_rented": 40
+     "owned": 77,
+     "social_rented": 0,
+     "private_rented": 23
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 32,
-     "bottled_gas": 4,
-     "electric": 6,
+     "mains_gas": 16,
+     "oil": 41,
+     "bottled_gas": 8,
+     "electric": 11,
      "none": 1,
-     "renewable": 3,
-     "multiple": 15
+     "renewable": 0,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 13,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 57,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -27390,7 +27589,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "leconfield",
@@ -27485,35 +27688,37 @@
      "detached": 12
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065744"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 616,
+    "households": 140,
     "accommodation_pct": {
-     "detached": 23,
-     "semi": 57,
-     "terraced": 18,
-     "flat": 2
+     "detached": 56,
+     "semi": 38,
+     "terraced": 5,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 86,
-     "social_rented": 3,
-     "private_rented": 11
+     "owned": 82,
+     "social_rented": 5,
+     "private_rented": 13
     },
     "heating_pct": {
-     "mains_gas": 84,
-     "oil": 3,
-     "bottled_gas": 0,
-     "electric": 2,
-     "none": 0,
+     "mains_gas": 72,
+     "oil": 9,
+     "bottled_gas": 1,
+     "electric": 1,
+     "none": 1,
      "renewable": 1,
-     "multiple": 9
+     "multiple": 14
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 47,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 55,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -27522,7 +27727,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "coniston",
@@ -27965,35 +28174,38 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065681",
+    "E00065706"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 787,
+    "level": "output areas",
+    "areas": 2,
+    "households": 332,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 27,
-     "terraced": 12,
+     "detached": 56,
+     "semi": 29,
+     "terraced": 14,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 3,
-     "private_rented": 13
+     "owned": 81,
+     "social_rented": 1,
+     "private_rented": 17
     },
     "heating_pct": {
-     "mains_gas": 44,
-     "oil": 23,
-     "bottled_gas": 6,
+     "mains_gas": 37,
+     "oil": 25,
+     "bottled_gas": 8,
      "electric": 6,
-     "none": 1,
+     "none": 2,
      "renewable": 4,
-     "multiple": 12
+     "multiple": 13
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
      "spare_2_plus": 60,
-     "short_of_bedrooms": 0
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -28010,7 +28222,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 7,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "eastrington",
@@ -28103,35 +28319,39 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065660",
+    "E00065671",
+    "E00065963"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 701,
+    "level": "output areas",
+    "areas": 3,
+    "households": 408,
     "accommodation_pct": {
-     "detached": 51,
-     "semi": 22,
-     "terraced": 26,
-     "flat": 1
+     "detached": 79,
+     "semi": 15,
+     "terraced": 5,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 3,
-     "private_rented": 14
+     "owned": 91,
+     "social_rented": 0,
+     "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": 68,
-     "oil": 11,
-     "bottled_gas": 2,
-     "electric": 3,
-     "none": 2,
+     "mains_gas": 71,
+     "oil": 13,
+     "bottled_gas": 1,
+     "electric": 2,
+     "none": 1,
      "renewable": 2,
-     "multiple": 9
+     "multiple": 8
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 31,
     "occupancy_pct": {
-     "spare_2_plus": 54,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 64,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -28158,7 +28378,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 3,
+    "fz3": 6,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "airmyn",
@@ -28726,34 +28950,36 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067006"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 832,
+    "households": 191,
     "accommodation_pct": {
-     "detached": 44,
-     "semi": 38,
-     "terraced": 18,
+     "detached": 45,
+     "semi": 35,
+     "terraced": 19,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 4,
-     "private_rented": 26
+     "owned": 74,
+     "social_rented": 5,
+     "private_rented": 21
     },
     "heating_pct": {
-     "mains_gas": 55,
-     "oil": 19,
-     "bottled_gas": 3,
-     "electric": 4,
+     "mains_gas": 71,
+     "oil": 12,
+     "bottled_gas": 1,
+     "electric": 1,
      "none": 1,
      "renewable": 2,
-     "multiple": 11
+     "multiple": 9
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 24,
     "occupancy_pct": {
-     "spare_2_plus": 56,
+     "spare_2_plus": 59,
      "short_of_bedrooms": 1
     }
    },
@@ -28771,7 +28997,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "dragonby",
@@ -29077,35 +29307,39 @@
      "detached": 55
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065660",
+    "E00065671",
+    "E00185543"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 773,
+    "level": "output areas",
+    "areas": 3,
+    "households": 482,
     "accommodation_pct": {
-     "detached": 70,
-     "semi": 27,
+     "detached": 82,
+     "semi": 15,
      "terraced": 2,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 90,
-     "social_rented": 0,
-     "private_rented": 9
+     "owned": 91,
+     "social_rented": 1,
+     "private_rented": 8
     },
     "heating_pct": {
      "mains_gas": 76,
-     "oil": 7,
-     "bottled_gas": 1,
-     "electric": 1,
+     "oil": 8,
+     "bottled_gas": 2,
+     "electric": 3,
      "none": 0,
-     "renewable": 2,
-     "multiple": 11
+     "renewable": 1,
+     "multiple": 8
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 22,
     "occupancy_pct": {
-     "spare_2_plus": 63,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 70,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -29143,7 +29377,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "howden",
@@ -29978,13 +30216,13 @@
      "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 14,
+     "oil": 44,
+     "bottled_gas": 8,
+     "electric": 7,
+     "none": 1,
+     "renewable": 8,
+     "multiple": 14
     },
     "aged_65_plus_pct": 27,
     "occupancy_pct": {
@@ -30134,35 +30372,37 @@
      "detached": 36
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065174"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 609,
+    "households": 90,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 38,
-     "terraced": 14,
+     "detached": 41,
+     "semi": 34,
+     "terraced": 24,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 5,
-     "private_rented": 40
+     "owned": 16,
+     "social_rented": 2,
+     "private_rented": 82
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 32,
-     "bottled_gas": 4,
-     "electric": 6,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 15
+     "mains_gas": 14,
+     "oil": 41,
+     "bottled_gas": 1,
+     "electric": 2,
+     "none": 0,
+     "renewable": 1,
+     "multiple": 28
     },
-    "aged_65_plus_pct": 13,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 41,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -30184,7 +30424,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "south-dalton",
@@ -30279,35 +30523,37 @@
      "detached": 40
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065747"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 659,
+    "households": 120,
     "accommodation_pct": {
-     "detached": 58,
-     "semi": 34,
-     "terraced": 6,
+     "detached": 63,
+     "semi": 29,
+     "terraced": 2,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
+     "owned": 77,
      "social_rented": 6,
-     "private_rented": 11
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 68,
-     "oil": 13,
-     "bottled_gas": 3,
-     "electric": 1,
-     "none": 1,
-     "renewable": 1,
-     "multiple": 12
+     "mains_gas": 13,
+     "oil": 40,
+     "bottled_gas": 13,
+     "electric": 3,
+     "none": 3,
+     "renewable": 2,
+     "multiple": 23
     },
     "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 56,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 61,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -30336,7 +30582,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "elstronwick",
@@ -30429,35 +30679,37 @@
      "detached": 29
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066508"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 580,
+    "households": 62,
     "accommodation_pct": {
-     "detached": 55,
-     "semi": 25,
-     "terraced": 11,
-     "flat": 9
+     "detached": 62,
+     "semi": 35,
+     "terraced": 2,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 79,
-     "social_rented": 9,
-     "private_rented": 12
+     "owned": 84,
+     "social_rented": 2,
+     "private_rented": 15
     },
     "heating_pct": {
-     "mains_gas": 82,
-     "oil": 1,
-     "bottled_gas": 1,
-     "electric": 1,
+     "mains_gas": 63,
+     "oil": 11,
+     "bottled_gas": 0,
+     "electric": 5,
      "none": 0,
-     "renewable": 1,
-     "multiple": 9
+     "renewable": 3,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 29,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 46,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 65,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -30480,7 +30732,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "stallingborough",
@@ -31112,34 +31368,36 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065683"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 787,
+    "households": 160,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 27,
-     "terraced": 12,
-     "flat": 1
+     "detached": 76,
+     "semi": 16,
+     "terraced": 8,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 3,
-     "private_rented": 13
+     "owned": 91,
+     "social_rented": 0,
+     "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": 44,
-     "oil": 23,
-     "bottled_gas": 6,
-     "electric": 6,
+     "mains_gas": 60,
+     "oil": 12,
+     "bottled_gas": 3,
+     "electric": 9,
      "none": 1,
-     "renewable": 4,
-     "multiple": 12
+     "renewable": 3,
+     "multiple": 10
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 60,
+     "spare_2_plus": 63,
      "short_of_bedrooms": 0
     }
    },
@@ -31157,7 +31415,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "eastrington",
@@ -32138,35 +32400,37 @@
      "detached": 17
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065762"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 791,
+    "households": 64,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 51,
-     "terraced": 13,
-     "flat": 2
+     "detached": 49,
+     "semi": 46,
+     "terraced": 5,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 74,
-     "social_rented": 14,
-     "private_rented": 13
+     "owned": 66,
+     "social_rented": 0,
+     "private_rented": 34
     },
     "heating_pct": {
-     "mains_gas": 71,
-     "oil": 10,
-     "bottled_gas": 1,
+     "mains_gas": 16,
+     "oil": 44,
+     "bottled_gas": 6,
      "electric": 3,
-     "none": 1,
-     "renewable": 2,
-     "multiple": 12
+     "none": 2,
+     "renewable": 6,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 30,
+    "aged_65_plus_pct": 24,
     "occupancy_pct": {
-     "spare_2_plus": 51,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 63,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -32196,7 +32460,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 3,
+    "fz3": 3,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "coniston",
@@ -32910,35 +33178,37 @@
      "detached": 42
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067241"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 615,
+    "households": 40,
     "accommodation_pct": {
-     "detached": 74,
-     "semi": 24,
-     "terraced": 1,
-     "flat": 1
+     "detached": 81,
+     "semi": 19,
+     "terraced": 0,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 6,
-     "private_rented": 12
+     "owned": 75,
+     "social_rented": 2,
+     "private_rented": 22
     },
     "heating_pct": {
-     "mains_gas": 63,
-     "oil": 18,
-     "bottled_gas": 4,
-     "electric": 3,
+     "mains_gas": 30,
+     "oil": 52,
+     "bottled_gas": 0,
+     "electric": 5,
      "none": 0,
      "renewable": 2,
      "multiple": 7
     },
-    "aged_65_plus_pct": 27,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 64,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 56,
+     "short_of_bedrooms": 9
     }
    },
    "heritage": {
@@ -32947,7 +33217,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "greetwell",
@@ -33526,34 +33800,36 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067006"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 832,
+    "households": 191,
     "accommodation_pct": {
-     "detached": 44,
-     "semi": 38,
-     "terraced": 18,
+     "detached": 45,
+     "semi": 35,
+     "terraced": 19,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 4,
-     "private_rented": 26
+     "owned": 74,
+     "social_rented": 5,
+     "private_rented": 21
     },
     "heating_pct": {
-     "mains_gas": 55,
-     "oil": 19,
-     "bottled_gas": 3,
-     "electric": 4,
+     "mains_gas": 71,
+     "oil": 12,
+     "bottled_gas": 1,
+     "electric": 1,
      "none": 1,
      "renewable": 2,
-     "multiple": 11
+     "multiple": 9
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 24,
     "occupancy_pct": {
-     "spare_2_plus": 56,
+     "spare_2_plus": 59,
      "short_of_bedrooms": 1
     }
    },
@@ -33571,7 +33847,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "appleby",
@@ -33666,34 +33946,36 @@
      "detached": 17
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065765"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 791,
+    "households": 160,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 51,
-     "terraced": 13,
-     "flat": 2
+     "detached": 37,
+     "semi": 56,
+     "terraced": 6,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 74,
-     "social_rented": 14,
-     "private_rented": 13
+     "owned": 81,
+     "social_rented": 5,
+     "private_rented": 14
     },
     "heating_pct": {
-     "mains_gas": 71,
-     "oil": 10,
+     "mains_gas": 64,
+     "oil": 12,
      "bottled_gas": 1,
-     "electric": 3,
+     "electric": 1,
      "none": 1,
-     "renewable": 2,
-     "multiple": 12
+     "renewable": 3,
+     "multiple": 13
     },
-    "aged_65_plus_pct": 30,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 51,
+     "spare_2_plus": 55,
      "short_of_bedrooms": 1
     }
    },
@@ -33703,7 +33985,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "wawne",
@@ -33796,35 +34082,37 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065719"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 824,
+    "households": 117,
     "accommodation_pct": {
-     "detached": 59,
+     "detached": 66,
      "semi": 30,
-     "terraced": 10,
-     "flat": 1
+     "terraced": 3,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 84,
-     "social_rented": 7,
-     "private_rented": 9
+     "owned": 88,
+     "social_rented": 2,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 47,
-     "bottled_gas": 13,
-     "electric": 7,
+     "mains_gas": 8,
+     "oil": 51,
+     "bottled_gas": 12,
+     "electric": 2,
      "none": 1,
-     "renewable": 6,
-     "multiple": 11
+     "renewable": 8,
+     "multiple": 10
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 64,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 71,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -33833,7 +34121,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "asselby",
@@ -34157,35 +34449,37 @@
      "detached": 17
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065675"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 647,
+    "households": 132,
     "accommodation_pct": {
-     "detached": 34,
-     "semi": 60,
+     "detached": 52,
+     "semi": 41,
      "terraced": 5,
-     "flat": 0
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 1,
-     "private_rented": 15
+     "owned": 59,
+     "social_rented": 6,
+     "private_rented": 35
     },
     "heating_pct": {
-     "mains_gas": 67,
-     "oil": 13,
-     "bottled_gas": 2,
-     "electric": 3,
+     "mains_gas": 5,
+     "oil": 44,
+     "bottled_gas": 8,
+     "electric": 5,
      "none": 1,
-     "renewable": 1,
-     "multiple": 10
+     "renewable": 5,
+     "multiple": 20
     },
-    "aged_65_plus_pct": 31,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 45,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 52,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -34194,7 +34488,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "blacktoft",
@@ -35016,35 +35314,37 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00185489"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 851,
+    "households": 94,
     "accommodation_pct": {
-     "detached": 38,
-     "semi": 32,
-     "terraced": 14,
-     "flat": 16
+     "detached": 46,
+     "semi": 49,
+     "terraced": 4,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 67,
-     "social_rented": 18,
-     "private_rented": 15
+     "owned": 88,
+     "social_rented": 7,
+     "private_rented": 4
     },
     "heating_pct": {
-     "mains_gas": 80,
-     "oil": 2,
-     "bottled_gas": 1,
-     "electric": 4,
-     "none": 0,
+     "mains_gas": 60,
+     "oil": 17,
+     "bottled_gas": 5,
+     "electric": 5,
+     "none": 1,
      "renewable": 1,
-     "multiple": 10
+     "multiple": 11
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 46,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 48,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -35071,7 +35371,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 4,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "howden",
@@ -35336,34 +35640,36 @@
      "detached": 52
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066208"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 610,
+    "households": 63,
     "accommodation_pct": {
-     "detached": 74,
-     "semi": 19,
+     "detached": 80,
+     "semi": 14,
      "terraced": 6,
-     "flat": 1
+     "flat": 0
     },
     "tenure_pct": {
      "owned": 87,
      "social_rented": 2,
-     "private_rented": 10
+     "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": 17,
-     "oil": 45,
-     "bottled_gas": 10,
+     "mains_gas": 23,
+     "oil": 48,
+     "bottled_gas": 5,
      "electric": 2,
-     "none": 0,
-     "renewable": 7,
-     "multiple": 15
+     "none": 2,
+     "renewable": 5,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 27,
+    "aged_65_plus_pct": 34,
     "occupancy_pct": {
-     "spare_2_plus": 67,
+     "spare_2_plus": 77,
      "short_of_bedrooms": 0
     }
    },
@@ -35373,7 +35679,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "shiptonthorpe",
@@ -35466,35 +35776,37 @@
      "detached": 37
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067059"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 749,
+    "households": 126,
     "accommodation_pct": {
-     "detached": 64,
-     "semi": 27,
-     "terraced": 8,
-     "flat": 1
+     "detached": 53,
+     "semi": 43,
+     "terraced": 2,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 79,
-     "social_rented": 5,
-     "private_rented": 16
+     "owned": 83,
+     "social_rented": 6,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 60,
-     "oil": 21,
-     "bottled_gas": 1,
-     "electric": 2,
+     "mains_gas": 9,
+     "oil": 54,
+     "bottled_gas": 5,
+     "electric": 4,
      "none": 1,
-     "renewable": 1,
-     "multiple": 10
+     "renewable": 2,
+     "multiple": 17
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 29,
     "occupancy_pct": {
-     "spare_2_plus": 52,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 54,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -35529,7 +35841,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "alkborough",
@@ -36125,35 +36441,37 @@
      "detached": 36
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00185564"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 609,
+    "households": 83,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 38,
-     "terraced": 14,
+     "detached": 72,
+     "semi": 25,
+     "terraced": 2,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 5,
-     "private_rented": 40
+     "owned": 77,
+     "social_rented": 0,
+     "private_rented": 23
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 32,
-     "bottled_gas": 4,
-     "electric": 6,
+     "mains_gas": 16,
+     "oil": 41,
+     "bottled_gas": 8,
+     "electric": 11,
      "none": 1,
-     "renewable": 3,
-     "multiple": 15
+     "renewable": 0,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 13,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 57,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -36162,7 +36480,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 2,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "leconfield",
@@ -36570,35 +36892,37 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065706"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 787,
+    "households": 164,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 27,
-     "terraced": 12,
+     "detached": 54,
+     "semi": 29,
+     "terraced": 16,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 3,
-     "private_rented": 13
+     "owned": 79,
+     "social_rented": 2,
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 44,
-     "oil": 23,
-     "bottled_gas": 6,
-     "electric": 6,
-     "none": 1,
-     "renewable": 4,
-     "multiple": 12
+     "mains_gas": 10,
+     "oil": 41,
+     "bottled_gas": 9,
+     "electric": 10,
+     "none": 3,
+     "renewable": 7,
+     "multiple": 15
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 20,
     "occupancy_pct": {
-     "spare_2_plus": 60,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 57,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -36607,7 +36931,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "kilpin-pike",
@@ -36873,35 +37201,37 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065706"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 787,
+    "households": 164,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 27,
-     "terraced": 12,
+     "detached": 54,
+     "semi": 29,
+     "terraced": 16,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 3,
-     "private_rented": 13
+     "owned": 79,
+     "social_rented": 2,
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 44,
-     "oil": 23,
-     "bottled_gas": 6,
-     "electric": 6,
-     "none": 1,
-     "renewable": 4,
-     "multiple": 12
+     "mains_gas": 10,
+     "oil": 41,
+     "bottled_gas": 9,
+     "electric": 10,
+     "none": 3,
+     "renewable": 7,
+     "multiple": 15
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 20,
     "occupancy_pct": {
-     "spare_2_plus": 60,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 57,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -36910,7 +37240,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 4,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "kilpin-pike",
@@ -37404,7 +37738,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 8,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "bilton",
@@ -39305,13 +39643,13 @@
      "private_rented": 7
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 61,
+     "oil": 18,
+     "bottled_gas": 2,
+     "electric": 5,
+     "none": 0,
+     "renewable": 4,
+     "multiple": 10
     },
     "aged_65_plus_pct": 26,
     "occupancy_pct": {
@@ -40039,34 +40377,36 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065739"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 656,
+    "households": 46,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 56,
-     "terraced": 11,
-     "flat": 1
+     "detached": 74,
+     "semi": 22,
+     "terraced": 0,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 75,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 63,
+     "social_rented": 7,
+     "private_rented": 30
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 12,
-     "bottled_gas": 5,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 9
+     "mains_gas": 30,
+     "oil": 20,
+     "bottled_gas": 11,
+     "electric": 2,
+     "none": 2,
+     "renewable": 2,
+     "multiple": 22
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 48,
+     "spare_2_plus": 57,
      "short_of_bedrooms": 2
     }
    },
@@ -40084,7 +40424,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "new-ellerby",
@@ -40214,7 +40558,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 2,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "leconfield",
@@ -41553,34 +41901,36 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065739"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 656,
+    "households": 46,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 56,
-     "terraced": 11,
-     "flat": 1
+     "detached": 74,
+     "semi": 22,
+     "terraced": 0,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 75,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 63,
+     "social_rented": 7,
+     "private_rented": 30
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 12,
-     "bottled_gas": 5,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 9
+     "mains_gas": 30,
+     "oil": 20,
+     "bottled_gas": 11,
+     "electric": 2,
+     "none": 2,
+     "renewable": 2,
+     "multiple": 22
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 48,
+     "spare_2_plus": 57,
      "short_of_bedrooms": 2
     }
    },
@@ -41620,7 +41970,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "old-ellerby",
@@ -42042,35 +42396,37 @@
      "detached": 17
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065675"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 647,
+    "households": 132,
     "accommodation_pct": {
-     "detached": 34,
-     "semi": 60,
+     "detached": 52,
+     "semi": 41,
      "terraced": 5,
-     "flat": 0
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 1,
-     "private_rented": 15
+     "owned": 59,
+     "social_rented": 6,
+     "private_rented": 35
     },
     "heating_pct": {
-     "mains_gas": 67,
-     "oil": 13,
-     "bottled_gas": 2,
-     "electric": 3,
+     "mains_gas": 5,
+     "oil": 44,
+     "bottled_gas": 8,
+     "electric": 5,
      "none": 1,
-     "renewable": 1,
-     "multiple": 10
+     "renewable": 5,
+     "multiple": 20
     },
-    "aged_65_plus_pct": 31,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 45,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 52,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -42087,7 +42443,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "blacktoft",
@@ -42182,35 +42542,37 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065749"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 656,
+    "households": 85,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 56,
-     "terraced": 11,
-     "flat": 1
+     "detached": 54,
+     "semi": 33,
+     "terraced": 13,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 75,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 68,
+     "social_rented": 19,
+     "private_rented": 13
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 12,
-     "bottled_gas": 5,
-     "electric": 4,
+     "mains_gas": 9,
+     "oil": 40,
+     "bottled_gas": 14,
+     "electric": 0,
      "none": 1,
-     "renewable": 3,
-     "multiple": 9
+     "renewable": 10,
+     "multiple": 17
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 17,
     "occupancy_pct": {
-     "spare_2_plus": 48,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 66,
+     "short_of_bedrooms": 5
     }
    },
    "heritage": {
@@ -42237,7 +42599,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "humbleton",
@@ -43059,35 +43425,37 @@
      "detached": 42
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00067250"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 615,
+    "households": 40,
     "accommodation_pct": {
-     "detached": 74,
-     "semi": 24,
-     "terraced": 1,
-     "flat": 1
+     "detached": 67,
+     "semi": 21,
+     "terraced": 10,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 6,
-     "private_rented": 12
+     "owned": 75,
+     "social_rented": 5,
+     "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": 63,
-     "oil": 18,
-     "bottled_gas": 4,
-     "electric": 3,
+     "mains_gas": 35,
+     "oil": 28,
+     "bottled_gas": 9,
+     "electric": 5,
      "none": 0,
-     "renewable": 2,
-     "multiple": 7
+     "renewable": 5,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 27,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 64,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 55,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -43104,7 +43472,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "greetwell",
@@ -43561,34 +43933,39 @@
      "detached": 1
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066302",
+    "E00066327",
+    "E00066689",
+    "E00189219"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 949,
+    "level": "output areas",
+    "areas": 4,
+    "households": 609,
     "accommodation_pct": {
-     "detached": 3,
-     "semi": 7,
-     "terraced": 44,
-     "flat": 47
+     "detached": 2,
+     "semi": 6,
+     "terraced": 20,
+     "flat": 71
     },
     "tenure_pct": {
-     "owned": 26,
-     "social_rented": 31,
-     "private_rented": 42
+     "owned": 14,
+     "social_rented": 48,
+     "private_rented": 38
     },
     "heating_pct": {
-     "mains_gas": 70,
+     "mains_gas": 64,
      "oil": 0,
      "bottled_gas": 0,
-     "electric": 15,
+     "electric": 22,
      "none": 4,
      "renewable": 0,
      "multiple": 8
     },
-    "aged_65_plus_pct": 15,
+    "aged_65_plus_pct": 14,
     "occupancy_pct": {
-     "spare_2_plus": 16,
+     "spare_2_plus": 14,
      "short_of_bedrooms": 3
     }
    },
@@ -43669,7 +44046,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 2,
+    "fz3": 7,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "grimsby",
@@ -43764,35 +44145,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065750"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 739,
+    "households": 44,
     "accommodation_pct": {
-     "detached": 69,
-     "semi": 18,
-     "terraced": 13,
-     "flat": 1
+     "detached": 59,
+     "semi": 36,
+     "terraced": 5,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 4,
-     "private_rented": 15
+     "owned": 30,
+     "social_rented": 7,
+     "private_rented": 64
     },
     "heating_pct": {
-     "mains_gas": 52,
-     "oil": 20,
-     "bottled_gas": 4,
-     "electric": 2,
-     "none": 1,
-     "renewable": 4,
-     "multiple": 14
+     "mains_gas": 27,
+     "oil": 14,
+     "bottled_gas": 5,
+     "electric": 0,
+     "none": 0,
+     "renewable": 5,
+     "multiple": 27
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 17,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 34,
+     "short_of_bedrooms": 11
     }
    },
    "heritage": {
@@ -43825,7 +44208,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "great-hatfield",
@@ -43918,35 +44305,38 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066986",
+    "E00067175"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 832,
+    "level": "output areas",
+    "areas": 2,
+    "households": 275,
     "accommodation_pct": {
-     "detached": 44,
-     "semi": 38,
-     "terraced": 18,
-     "flat": 0
+     "detached": 20,
+     "semi": 68,
+     "terraced": 11,
+     "flat": 2
     },
     "tenure_pct": {
      "owned": 71,
-     "social_rented": 4,
-     "private_rented": 26
+     "social_rented": 5,
+     "private_rented": 24
     },
     "heating_pct": {
-     "mains_gas": 55,
-     "oil": 19,
-     "bottled_gas": 3,
+     "mains_gas": 64,
+     "oil": 12,
+     "bottled_gas": 2,
      "electric": 4,
-     "none": 1,
-     "renewable": 2,
+     "none": 0,
+     "renewable": 3,
      "multiple": 11
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 17,
     "occupancy_pct": {
-     "spare_2_plus": 56,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 52,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -43968,7 +44358,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "appleby",
@@ -44278,34 +44672,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065703",
+    "E00065718"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 784,
+    "level": "output areas",
+    "areas": 2,
+    "households": 193,
     "accommodation_pct": {
-     "detached": 77,
+     "detached": 84,
      "semi": 16,
-     "terraced": 5,
-     "flat": 1
+     "terraced": 0,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 90,
+     "social_rented": 1,
+     "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
+     "mains_gas": 25,
+     "oil": 35,
+     "bottled_gas": 8,
      "electric": 2,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 7,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 67,
      "short_of_bedrooms": 0
     }
    },
@@ -44315,7 +44712,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 6,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "spaldington",
@@ -44993,35 +45394,37 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065719"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 824,
+    "households": 117,
     "accommodation_pct": {
-     "detached": 59,
+     "detached": 66,
      "semi": 30,
-     "terraced": 10,
-     "flat": 1
+     "terraced": 3,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 84,
-     "social_rented": 7,
-     "private_rented": 9
+     "owned": 88,
+     "social_rented": 2,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 47,
-     "bottled_gas": 13,
-     "electric": 7,
+     "mains_gas": 8,
+     "oil": 51,
+     "bottled_gas": 12,
+     "electric": 2,
      "none": 1,
-     "renewable": 6,
-     "multiple": 11
+     "renewable": 8,
+     "multiple": 10
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 64,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 71,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -45030,7 +45433,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 9,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "howden",
@@ -46128,34 +46535,38 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066834",
+    "E00067071",
+    "E00067074"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 714,
+    "level": "output areas",
+    "areas": 3,
+    "households": 366,
     "accommodation_pct": {
-     "detached": 57,
-     "semi": 27,
-     "terraced": 7,
-     "flat": 1
+     "detached": 54,
+     "semi": 26,
+     "terraced": 1,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 74,
-     "social_rented": 3,
+     "owned": 69,
+     "social_rented": 8,
      "private_rented": 23
     },
     "heating_pct": {
-     "mains_gas": 79,
-     "oil": 2,
-     "bottled_gas": 7,
-     "electric": 1,
+     "mains_gas": 47,
+     "oil": 19,
+     "bottled_gas": 14,
+     "electric": 4,
      "none": 1,
-     "renewable": 1,
-     "multiple": 8
+     "renewable": 2,
+     "multiple": 9
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 42,
+     "spare_2_plus": 41,
      "short_of_bedrooms": 1
     }
    },
@@ -46178,7 +46589,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 8,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "amcotts",
@@ -46435,34 +46850,36 @@
      "detached": 52
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066202"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 610,
+    "households": 125,
     "accommodation_pct": {
-     "detached": 74,
-     "semi": 19,
-     "terraced": 6,
-     "flat": 1
+     "detached": 62,
+     "semi": 21,
+     "terraced": 17,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 87,
-     "social_rented": 2,
-     "private_rented": 10
+     "owned": 88,
+     "social_rented": 0,
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 17,
-     "oil": 45,
-     "bottled_gas": 10,
-     "electric": 2,
-     "none": 0,
-     "renewable": 7,
-     "multiple": 15
+     "mains_gas": 7,
+     "oil": 48,
+     "bottled_gas": 7,
+     "electric": 0,
+     "none": 2,
+     "renewable": 9,
+     "multiple": 23
     },
-    "aged_65_plus_pct": 27,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 67,
+     "spare_2_plus": 70,
      "short_of_bedrooms": 0
     }
    },
@@ -46480,7 +46897,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 3,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "holme-on-spalding-moor",
@@ -46960,13 +47381,13 @@
      "private_rented": 81
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 4,
+     "oil": 53,
+     "bottled_gas": 4,
+     "electric": 7,
+     "none": 5,
+     "renewable": 0,
+     "multiple": 19
     },
     "aged_65_plus_pct": 20,
     "occupancy_pct": {
@@ -47489,35 +47910,37 @@
      "detached": 32
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065505"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 685,
+    "households": 100,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 31,
-     "terraced": 17,
-     "flat": 3
+     "detached": 62,
+     "semi": 17,
+     "terraced": 9,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 76,
-     "social_rented": 5,
-     "private_rented": 20
+     "owned": 67,
+     "social_rented": 7,
+     "private_rented": 26
     },
     "heating_pct": {
-     "mains_gas": 73,
-     "oil": 6,
-     "bottled_gas": 2,
+     "mains_gas": 26,
+     "oil": 25,
+     "bottled_gas": 14,
      "electric": 4,
      "none": 1,
-     "renewable": 2,
-     "multiple": 10
+     "renewable": 8,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 60,
+     "short_of_bedrooms": 5
     }
    },
    "heritage": {
@@ -47526,7 +47949,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "catwick",
@@ -47786,34 +48213,36 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065739"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 656,
+    "households": 46,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 56,
-     "terraced": 11,
-     "flat": 1
+     "detached": 74,
+     "semi": 22,
+     "terraced": 0,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 75,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 63,
+     "social_rented": 7,
+     "private_rented": 30
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 12,
-     "bottled_gas": 5,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 9
+     "mains_gas": 30,
+     "oil": 20,
+     "bottled_gas": 11,
+     "electric": 2,
+     "none": 2,
+     "renewable": 2,
+     "multiple": 22
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 48,
+     "spare_2_plus": 57,
      "short_of_bedrooms": 2
     }
    },
@@ -47836,7 +48265,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "old-ellerby",
@@ -48091,35 +48524,37 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065766"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 656,
+    "households": 108,
     "accommodation_pct": {
-     "detached": 33,
-     "semi": 56,
-     "terraced": 11,
+     "detached": 31,
+     "semi": 37,
+     "terraced": 31,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 75,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 56,
+     "social_rented": 27,
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 62,
-     "oil": 12,
-     "bottled_gas": 5,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 9
+     "mains_gas": 11,
+     "oil": 31,
+     "bottled_gas": 14,
+     "electric": 21,
+     "none": 4,
+     "renewable": 8,
+     "multiple": 4
     },
-    "aged_65_plus_pct": 34,
+    "aged_65_plus_pct": 32,
     "occupancy_pct": {
-     "spare_2_plus": 48,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 34,
+     "short_of_bedrooms": 4
     }
    },
    "heritage": {
@@ -48128,7 +48563,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "new-ellerby",
@@ -48866,35 +49305,37 @@
      "detached": 40
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065747"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 659,
+    "households": 120,
     "accommodation_pct": {
-     "detached": 58,
-     "semi": 34,
-     "terraced": 6,
+     "detached": 63,
+     "semi": 29,
+     "terraced": 2,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
+     "owned": 77,
      "social_rented": 6,
-     "private_rented": 11
+     "private_rented": 18
     },
     "heating_pct": {
-     "mains_gas": 68,
-     "oil": 13,
-     "bottled_gas": 3,
-     "electric": 1,
-     "none": 1,
-     "renewable": 1,
-     "multiple": 12
+     "mains_gas": 13,
+     "oil": 40,
+     "bottled_gas": 13,
+     "electric": 3,
+     "none": 3,
+     "renewable": 2,
+     "multiple": 23
     },
     "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 56,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 61,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -48911,7 +49352,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "elstronwick",
@@ -51268,13 +51713,13 @@
      "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 23,
+     "oil": 48,
+     "bottled_gas": 5,
+     "electric": 2,
+     "none": 2,
+     "renewable": 5,
+     "multiple": 16
     },
     "aged_65_plus_pct": 34,
     "occupancy_pct": {
@@ -51813,34 +52258,36 @@
      "detached": 30
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00175353"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 772,
+    "households": 141,
     "accommodation_pct": {
-     "detached": 43,
-     "semi": 47,
-     "terraced": 10,
+     "detached": 66,
+     "semi": 33,
+     "terraced": 1,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 83,
+     "owned": 78,
      "social_rented": 1,
-     "private_rented": 16
+     "private_rented": 21
     },
     "heating_pct": {
-     "mains_gas": 88,
-     "oil": 1,
+     "mains_gas": 81,
+     "oil": 2,
      "bottled_gas": 0,
-     "electric": 1,
-     "none": 1,
-     "renewable": 1,
-     "multiple": 8
+     "electric": 2,
+     "none": 0,
+     "renewable": 2,
+     "multiple": 13
     },
-    "aged_65_plus_pct": 27,
+    "aged_65_plus_pct": 16,
     "occupancy_pct": {
-     "spare_2_plus": 46,
+     "spare_2_plus": 54,
      "short_of_bedrooms": 1
     }
    },
@@ -51850,7 +52297,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "kirkburn",
@@ -53349,13 +53800,13 @@
      "private_rented": 17
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 5,
+     "oil": 44,
+     "bottled_gas": 3,
+     "electric": 9,
+     "none": 2,
+     "renewable": 9,
+     "multiple": 16
     },
     "aged_65_plus_pct": 22,
     "occupancy_pct": {
@@ -53734,34 +54185,36 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065701"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 127,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
+     "detached": 65,
+     "semi": 19,
+     "terraced": 14,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 77,
+     "social_rented": 6,
+     "private_rented": 17
     },
     "heating_pct": {
      "mains_gas": 50,
-     "oil": 23,
+     "oil": 22,
      "bottled_gas": 4,
      "electric": 2,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 7,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 56,
      "short_of_bedrooms": 0
     }
    },
@@ -53771,7 +54224,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "moor-end",
@@ -53864,34 +54321,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065701",
+    "E00065703"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 784,
+    "level": "output areas",
+    "areas": 2,
+    "households": 251,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
-     "flat": 1
+     "detached": 75,
+     "semi": 17,
+     "terraced": 7,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 84,
+     "social_rented": 4,
+     "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
+     "mains_gas": 40,
+     "oil": 27,
+     "bottled_gas": 6,
      "electric": 2,
-     "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "none": 0,
+     "renewable": 7,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 22,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 61,
      "short_of_bedrooms": 0
     }
    },
@@ -53909,7 +54369,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "moor-end",
@@ -54505,34 +54969,36 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065703"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 124,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
-     "flat": 1
+     "detached": 85,
+     "semi": 15,
+     "terraced": 0,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 91,
+     "social_rented": 1,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
+     "mains_gas": 29,
+     "oil": 31,
+     "bottled_gas": 8,
      "electric": 2,
-     "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "none": 0,
+     "renewable": 7,
+     "multiple": 20
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 65,
      "short_of_bedrooms": 0
     }
    },
@@ -54542,7 +55008,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "holme-on-spalding-moor",
@@ -55085,13 +55555,13 @@
      "private_rented": 14
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 65,
+     "oil": 18,
+     "bottled_gas": 3,
+     "electric": 0,
+     "none": 1,
+     "renewable": 2,
+     "multiple": 8
     },
     "aged_65_plus_pct": 32,
     "occupancy_pct": {
@@ -55258,12 +55728,12 @@
     },
     "heating_pct": {
      "mains_gas": 65,
-     "oil": 11,
+     "oil": 12,
      "bottled_gas": 6,
-     "electric": 3,
+     "electric": 2,
      "none": 1,
      "renewable": 1,
-     "multiple": 12
+     "multiple": 11
     },
     "aged_65_plus_pct": 33,
     "occupancy_pct": {
@@ -57339,35 +57809,37 @@
      "detached": 36
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065191"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 609,
+    "households": 60,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 38,
-     "terraced": 14,
+     "detached": 63,
+     "semi": 33,
+     "terraced": 3,
      "flat": 0
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 5,
-     "private_rented": 40
+     "owned": 70,
+     "social_rented": 0,
+     "private_rented": 30
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 32,
-     "bottled_gas": 4,
-     "electric": 6,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 15
+     "mains_gas": 19,
+     "oil": 44,
+     "bottled_gas": 3,
+     "electric": 2,
+     "none": 3,
+     "renewable": 5,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 13,
+    "aged_65_plus_pct": 34,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 72,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -57384,7 +57856,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "beswick",
@@ -58018,34 +58494,36 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065703"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 124,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
-     "flat": 1
+     "detached": 85,
+     "semi": 15,
+     "terraced": 0,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 91,
+     "social_rented": 1,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
+     "mains_gas": 29,
+     "oil": 31,
+     "bottled_gas": 8,
      "electric": 2,
-     "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "none": 0,
+     "renewable": 7,
+     "multiple": 20
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 65,
      "short_of_bedrooms": 0
     }
    },
@@ -58063,7 +58541,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "moor-end",
@@ -58158,35 +58640,37 @@
      "detached": 32
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065505"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 685,
+    "households": 100,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 31,
-     "terraced": 17,
-     "flat": 3
+     "detached": 62,
+     "semi": 17,
+     "terraced": 9,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 76,
-     "social_rented": 5,
-     "private_rented": 20
+     "owned": 67,
+     "social_rented": 7,
+     "private_rented": 26
     },
     "heating_pct": {
-     "mains_gas": 73,
-     "oil": 6,
-     "bottled_gas": 2,
+     "mains_gas": 26,
+     "oil": 25,
+     "bottled_gas": 14,
      "electric": 4,
      "none": 1,
-     "renewable": 2,
-     "multiple": 10
+     "renewable": 8,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 60,
+     "short_of_bedrooms": 5
     }
    },
    "heritage": {
@@ -58203,7 +58687,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "brandesburton",
@@ -58317,13 +58805,13 @@
      "private_rented": 12
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 7,
+     "oil": 48,
+     "bottled_gas": 7,
+     "electric": 0,
+     "none": 2,
+     "renewable": 9,
+     "multiple": 23
     },
     "aged_65_plus_pct": 23,
     "occupancy_pct": {
@@ -59337,34 +59825,36 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065497"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 595,
+    "households": 71,
     "accommodation_pct": {
-     "detached": 51,
-     "semi": 36,
-     "terraced": 12,
+     "detached": 47,
+     "semi": 45,
+     "terraced": 7,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 60,
-     "social_rented": 10,
-     "private_rented": 30
+     "owned": 56,
+     "social_rented": 4,
+     "private_rented": 39
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 37,
-     "bottled_gas": 7,
-     "electric": 10,
-     "none": 2,
-     "renewable": 9,
-     "multiple": 21
+     "mains_gas": 15,
+     "oil": 42,
+     "bottled_gas": 4,
+     "electric": 6,
+     "none": 1,
+     "renewable": 7,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
-     "spare_2_plus": 59,
+     "spare_2_plus": 62,
      "short_of_bedrooms": 1
     }
    },
@@ -59374,7 +59864,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "kirkburn",
@@ -59615,35 +60109,37 @@
      "detached": 25
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066009"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 693,
+    "households": 76,
     "accommodation_pct": {
-     "detached": 54,
-     "semi": 28,
+     "detached": 58,
+     "semi": 24,
      "terraced": 14,
-     "flat": 1
+     "flat": 3
     },
     "tenure_pct": {
-     "owned": 83,
+     "owned": 78,
      "social_rented": 1,
-     "private_rented": 16
+     "private_rented": 21
     },
     "heating_pct": {
-     "mains_gas": 58,
-     "oil": 11,
-     "bottled_gas": 7,
-     "electric": 3,
-     "none": 3,
-     "renewable": 3,
-     "multiple": 13
+     "mains_gas": 14,
+     "oil": 34,
+     "bottled_gas": 23,
+     "electric": 4,
+     "none": 0,
+     "renewable": 9,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 35,
+    "aged_65_plus_pct": 20,
     "occupancy_pct": {
-     "spare_2_plus": 46,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 64,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -59703,7 +60199,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "patrington",
@@ -59796,35 +60296,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066815"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 733,
+    "households": 140,
     "accommodation_pct": {
      "detached": 82,
-     "semi": 13,
-     "terraced": 4,
+     "semi": 15,
+     "terraced": 3,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 90,
-     "social_rented": 2,
+     "owned": 89,
+     "social_rented": 4,
      "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 69,
-     "oil": 13,
+     "mains_gas": 58,
+     "oil": 21,
      "bottled_gas": 4,
      "electric": 1,
      "none": 0,
-     "renewable": 2,
-     "multiple": 9
+     "renewable": 3,
+     "multiple": 10
     },
-    "aged_65_plus_pct": 24,
+    "aged_65_plus_pct": 22,
     "occupancy_pct": {
-     "spare_2_plus": 64,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 65,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -59833,7 +60335,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "belton",
@@ -60813,35 +61319,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065685"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 141,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
+     "detached": 70,
+     "semi": 18,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 82,
+     "social_rented": 1,
+     "private_rented": 16
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
-     "electric": 2,
+     "mains_gas": 11,
+     "oil": 52,
+     "bottled_gas": 9,
+     "electric": 4,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 4,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 58,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -60850,7 +61358,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "foggathorpe",
@@ -60945,34 +61457,36 @@
      "detached": 39
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066017"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 631,
+    "households": 187,
     "accommodation_pct": {
-     "detached": 58,
-     "semi": 23,
-     "terraced": 14,
+     "detached": 49,
+     "semi": 18,
+     "terraced": 17,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 9,
-     "private_rented": 10
+     "owned": 78,
+     "social_rented": 6,
+     "private_rented": 16
     },
     "heating_pct": {
-     "mains_gas": 59,
-     "oil": 15,
-     "bottled_gas": 6,
-     "electric": 2,
-     "none": 1,
+     "mains_gas": 43,
+     "oil": 20,
+     "bottled_gas": 15,
+     "electric": 1,
+     "none": 3,
      "renewable": 3,
      "multiple": 12
     },
-    "aged_65_plus_pct": 31,
+    "aged_65_plus_pct": 33,
     "occupancy_pct": {
-     "spare_2_plus": 49,
+     "spare_2_plus": 44,
      "short_of_bedrooms": 1
     }
    },
@@ -61012,7 +61526,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "tunstall",
@@ -61107,35 +61625,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065748"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 739,
+    "households": 111,
     "accommodation_pct": {
-     "detached": 69,
-     "semi": 18,
-     "terraced": 13,
-     "flat": 1
+     "detached": 70,
+     "semi": 23,
+     "terraced": 5,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 4,
-     "private_rented": 15
+     "owned": 88,
+     "social_rented": 1,
+     "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": 52,
-     "oil": 20,
-     "bottled_gas": 4,
-     "electric": 2,
+     "mains_gas": 16,
+     "oil": 44,
+     "bottled_gas": 9,
+     "electric": 4,
      "none": 1,
-     "renewable": 4,
-     "multiple": 14
+     "renewable": 10,
+     "multiple": 13
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 35,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 65,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -61144,7 +61664,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "great-hatfield",
@@ -61239,34 +61763,36 @@
      "detached": 39
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066017"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 631,
+    "households": 187,
     "accommodation_pct": {
-     "detached": 58,
-     "semi": 23,
-     "terraced": 14,
+     "detached": 49,
+     "semi": 18,
+     "terraced": 17,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 9,
-     "private_rented": 10
+     "owned": 78,
+     "social_rented": 6,
+     "private_rented": 16
     },
     "heating_pct": {
-     "mains_gas": 59,
-     "oil": 15,
-     "bottled_gas": 6,
-     "electric": 2,
-     "none": 1,
+     "mains_gas": 43,
+     "oil": 20,
+     "bottled_gas": 15,
+     "electric": 1,
+     "none": 3,
      "renewable": 3,
      "multiple": 12
     },
-    "aged_65_plus_pct": 31,
+    "aged_65_plus_pct": 33,
     "occupancy_pct": {
-     "spare_2_plus": 49,
+     "spare_2_plus": 44,
      "short_of_bedrooms": 1
     }
    },
@@ -61276,7 +61802,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "burton-pidsea",
@@ -61748,35 +62278,37 @@
      "detached": 19
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065541"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 714,
+    "households": 151,
     "accommodation_pct": {
-     "detached": 42,
-     "semi": 47,
-     "terraced": 9,
+     "detached": 50,
+     "semi": 37,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 74,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 83,
+     "social_rented": 2,
+     "private_rented": 15
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 22,
-     "bottled_gas": 8,
+     "mains_gas": 7,
+     "oil": 36,
+     "bottled_gas": 13,
      "electric": 12,
      "none": 1,
-     "renewable": 7,
-     "multiple": 13
+     "renewable": 8,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 38,
+    "aged_65_plus_pct": 36,
     "occupancy_pct": {
-     "spare_2_plus": 43,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 42,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -61785,7 +62317,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "beeford",
@@ -62242,35 +62778,37 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065678"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 824,
+    "households": 113,
     "accommodation_pct": {
-     "detached": 59,
-     "semi": 30,
-     "terraced": 10,
-     "flat": 1
+     "detached": 82,
+     "semi": 12,
+     "terraced": 3,
+     "flat": 4
     },
     "tenure_pct": {
-     "owned": 84,
-     "social_rented": 7,
-     "private_rented": 9
+     "owned": 88,
+     "social_rented": 2,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 47,
-     "bottled_gas": 13,
-     "electric": 7,
-     "none": 1,
-     "renewable": 6,
-     "multiple": 11
+     "mains_gas": 11,
+     "oil": 39,
+     "bottled_gas": 14,
+     "electric": 1,
+     "none": 3,
+     "renewable": 4,
+     "multiple": 19
     },
     "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 64,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 69,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -62279,7 +62817,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "spaldington",
@@ -62516,32 +63058,36 @@
      "detached": 44
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066856",
+    "E00066876",
+    "E00067045"
+   ],
    "census": {
-    "level": "LSOA",
-    "areas": 1,
-    "households": 727,
+    "level": "output areas",
+    "areas": 3,
+    "households": 466,
     "accommodation_pct": {
-     "detached": 61,
-     "semi": 27,
-     "terraced": 10,
-     "flat": 1
+     "detached": 67,
+     "semi": 26,
+     "terraced": 4,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 5,
-     "private_rented": 14
+     "owned": 85,
+     "social_rented": 7,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 55,
-     "oil": 24,
+     "mains_gas": 47,
+     "oil": 32,
      "bottled_gas": 3,
-     "electric": 4,
-     "none": 1,
-     "renewable": 3,
+     "electric": 5,
+     "none": 0,
+     "renewable": 2,
      "multiple": 8
     },
-    "aged_65_plus_pct": 24,
+    "aged_65_plus_pct": 32,
     "occupancy_pct": {
      "spare_2_plus": 57,
      "short_of_bedrooms": 1
@@ -62566,7 +63112,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "althorpe",
@@ -63225,34 +63775,36 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065701"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 127,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
+     "detached": 65,
+     "semi": 19,
+     "terraced": 14,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 77,
+     "social_rented": 6,
+     "private_rented": 17
     },
     "heating_pct": {
      "mains_gas": 50,
-     "oil": 23,
+     "oil": 22,
      "bottled_gas": 4,
      "electric": 2,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 7,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 56,
      "short_of_bedrooms": 0
     }
    },
@@ -63262,7 +63814,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "moor-end",
@@ -63888,32 +64444,34 @@
      "detached": 48
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065707"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 787,
+    "households": 149,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 27,
-     "terraced": 12,
+     "detached": 59,
+     "semi": 26,
+     "terraced": 14,
      "flat": 1
     },
     "tenure_pct": {
      "owned": 83,
-     "social_rented": 3,
+     "social_rented": 5,
      "private_rented": 13
     },
     "heating_pct": {
-     "mains_gas": 44,
-     "oil": 23,
-     "bottled_gas": 6,
-     "electric": 6,
+     "mains_gas": 9,
+     "oil": 45,
+     "bottled_gas": 11,
+     "electric": 4,
      "none": 1,
      "renewable": 4,
-     "multiple": 12
+     "multiple": 15
     },
-    "aged_65_plus_pct": 22,
+    "aged_65_plus_pct": 28,
     "occupancy_pct": {
      "spare_2_plus": 60,
      "short_of_bedrooms": 0
@@ -63933,7 +64491,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 8,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "reedness",
@@ -64028,35 +64590,37 @@
      "detached": 32
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066020"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 672,
+    "households": 91,
     "accommodation_pct": {
-     "detached": 51,
-     "semi": 35,
-     "terraced": 13,
-     "flat": 1
+     "detached": 37,
+     "semi": 63,
+     "terraced": 0,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 75,
-     "social_rented": 6,
-     "private_rented": 19
+     "owned": 63,
+     "social_rented": 2,
+     "private_rented": 35
     },
     "heating_pct": {
-     "mains_gas": 66,
-     "oil": 12,
-     "bottled_gas": 3,
-     "electric": 3,
-     "none": 1,
+     "mains_gas": 14,
+     "oil": 40,
+     "bottled_gas": 16,
+     "electric": 1,
+     "none": 2,
      "renewable": 1,
-     "multiple": 12
+     "multiple": 18
     },
-    "aged_65_plus_pct": 26,
+    "aged_65_plus_pct": 20,
     "occupancy_pct": {
-     "spare_2_plus": 54,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 65,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -64135,7 +64699,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "patrington-haven",
@@ -64529,35 +65097,37 @@
      "detached": 33
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066664"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 662,
+    "households": 105,
     "accommodation_pct": {
-     "detached": 63,
-     "semi": 29,
+     "detached": 80,
+     "semi": 8,
      "terraced": 6,
-     "flat": 2
+     "flat": 5
     },
     "tenure_pct": {
-     "owned": 89,
-     "social_rented": 3,
-     "private_rented": 8
+     "owned": 86,
+     "social_rented": 4,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 74,
-     "oil": 9,
-     "bottled_gas": 2,
-     "electric": 3,
+     "mains_gas": 12,
+     "oil": 48,
+     "bottled_gas": 7,
+     "electric": 8,
      "none": 1,
-     "renewable": 2,
-     "multiple": 9
+     "renewable": 9,
+     "multiple": 11
     },
-    "aged_65_plus_pct": 36,
+    "aged_65_plus_pct": 31,
     "occupancy_pct": {
-     "spare_2_plus": 61,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 72,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -64566,7 +65136,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "ashby-cum-fenby",
@@ -64680,13 +65254,13 @@
      "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 10,
+     "oil": 52,
+     "bottled_gas": 9,
+     "electric": 2,
+     "none": 1,
+     "renewable": 7,
+     "multiple": 16
     },
     "aged_65_plus_pct": 31,
     "occupancy_pct": {
@@ -65343,35 +65917,37 @@
      "detached": 20
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065745"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 653,
+    "households": 79,
     "accommodation_pct": {
-     "detached": 37,
-     "semi": 43,
-     "terraced": 17,
-     "flat": 1
+     "detached": 71,
+     "semi": 18,
+     "terraced": 6,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 11,
-     "private_rented": 18
+     "owned": 78,
+     "social_rented": 1,
+     "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 32,
-     "bottled_gas": 16,
-     "electric": 15,
+     "mains_gas": 12,
+     "oil": 47,
+     "bottled_gas": 12,
+     "electric": 4,
      "none": 3,
-     "renewable": 6,
+     "renewable": 8,
      "multiple": 12
     },
-    "aged_65_plus_pct": 29,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 38,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 53,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -65405,7 +65981,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "humbleton",
@@ -65634,34 +66214,36 @@
      "detached": 37
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065976"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 652,
+    "households": 150,
     "accommodation_pct": {
-     "detached": 53,
-     "semi": 33,
-     "terraced": 12,
-     "flat": 2
+     "detached": 72,
+     "semi": 22,
+     "terraced": 5,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 72,
-     "social_rented": 14,
-     "private_rented": 14
+     "owned": 77,
+     "social_rented": 13,
+     "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": 6,
+     "mains_gas": 8,
      "oil": 43,
-     "bottled_gas": 10,
-     "electric": 11,
+     "bottled_gas": 13,
+     "electric": 9,
      "none": 1,
-     "renewable": 6,
-     "multiple": 13
+     "renewable": 8,
+     "multiple": 11
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 52,
+     "spare_2_plus": 57,
      "short_of_bedrooms": 1
     }
    },
@@ -65690,7 +66272,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "whitgift",
@@ -65968,13 +66554,13 @@
      "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 8,
+     "oil": 57,
+     "bottled_gas": 14,
+     "electric": 3,
+     "none": 1,
+     "renewable": 5,
+     "multiple": 9
     },
     "aged_65_plus_pct": 21,
     "occupancy_pct": {
@@ -66286,35 +66872,37 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066014"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 735,
+    "households": 80,
     "accommodation_pct": {
-     "detached": 30,
-     "semi": 49,
-     "terraced": 17,
-     "flat": 3
+     "detached": 78,
+     "semi": 9,
+     "terraced": 0,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 77,
-     "social_rented": 2,
-     "private_rented": 21
+     "owned": 91,
+     "social_rented": 0,
+     "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": 79,
-     "oil": 4,
-     "bottled_gas": 2,
-     "electric": 3,
-     "none": 1,
+     "mains_gas": 21,
+     "oil": 33,
+     "bottled_gas": 13,
+     "electric": 7,
+     "none": 2,
      "renewable": 1,
-     "multiple": 10
+     "multiple": 17
     },
-    "aged_65_plus_pct": 32,
+    "aged_65_plus_pct": 30,
     "occupancy_pct": {
-     "spare_2_plus": 38,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 58,
+     "short_of_bedrooms": 4
     }
    },
    "heritage": {
@@ -66336,7 +66924,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "withernsea",
@@ -66575,34 +67167,36 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065703"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 124,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
-     "flat": 1
+     "detached": 85,
+     "semi": 15,
+     "terraced": 0,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 91,
+     "social_rented": 1,
+     "private_rented": 8
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
+     "mains_gas": 29,
+     "oil": 31,
+     "bottled_gas": 8,
      "electric": 2,
-     "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "none": 0,
+     "renewable": 7,
+     "multiple": 20
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 23,
     "occupancy_pct": {
-     "spare_2_plus": 62,
+     "spare_2_plus": 65,
      "short_of_bedrooms": 0
     }
    },
@@ -66612,7 +67206,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "moor-end",
@@ -67054,13 +67652,13 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 4,
+     "oil": 39,
+     "bottled_gas": 21,
+     "electric": 4,
+     "none": 2,
+     "renewable": 8,
+     "multiple": 15
     },
     "aged_65_plus_pct": 28,
     "occupancy_pct": {
@@ -67380,35 +67978,37 @@
      "detached": 19
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065541"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 714,
+    "households": 151,
     "accommodation_pct": {
-     "detached": 42,
-     "semi": 47,
-     "terraced": 9,
+     "detached": 50,
+     "semi": 37,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 74,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 83,
+     "social_rented": 2,
+     "private_rented": 15
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 22,
-     "bottled_gas": 8,
+     "mains_gas": 7,
+     "oil": 36,
+     "bottled_gas": 13,
      "electric": 12,
      "none": 1,
-     "renewable": 7,
-     "multiple": 13
+     "renewable": 8,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 38,
+    "aged_65_plus_pct": 36,
     "occupancy_pct": {
-     "spare_2_plus": 43,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 42,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -67425,7 +68025,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "skipsea",
@@ -67518,34 +68122,36 @@
      "detached": 53
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066719"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 455,
+    "households": 78,
     "accommodation_pct": {
-     "detached": 66,
-     "semi": 30,
-     "terraced": 4,
+     "detached": 68,
+     "semi": 28,
+     "terraced": 3,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 80,
-     "social_rented": 3,
-     "private_rented": 17
+     "owned": 62,
+     "social_rented": 1,
+     "private_rented": 37
     },
     "heating_pct": {
-     "mains_gas": 39,
-     "oil": 33,
-     "bottled_gas": 3,
-     "electric": 3,
+     "mains_gas": 13,
+     "oil": 42,
+     "bottled_gas": 4,
+     "electric": 5,
      "none": 1,
-     "renewable": 4,
-     "multiple": 13
+     "renewable": 3,
+     "multiple": 25
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 38,
     "occupancy_pct": {
-     "spare_2_plus": 66,
+     "spare_2_plus": 67,
      "short_of_bedrooms": 1
     }
    },
@@ -67578,7 +68184,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "ashby-cum-fenby",
@@ -67671,35 +68281,37 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065495"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 595,
+    "households": 148,
     "accommodation_pct": {
-     "detached": 51,
-     "semi": 36,
+     "detached": 44,
+     "semi": 43,
      "terraced": 12,
-     "flat": 1
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 60,
-     "social_rented": 10,
-     "private_rented": 30
+     "owned": 66,
+     "social_rented": 14,
+     "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 37,
-     "bottled_gas": 7,
-     "electric": 10,
+     "mains_gas": 8,
+     "oil": 40,
+     "bottled_gas": 12,
+     "electric": 9,
      "none": 2,
      "renewable": 9,
-     "multiple": 21
+     "multiple": 15
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 59,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 49,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -67716,7 +68328,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "little-driffield",
@@ -67957,35 +68573,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065748"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 739,
+    "households": 111,
     "accommodation_pct": {
-     "detached": 69,
-     "semi": 18,
-     "terraced": 13,
-     "flat": 1
+     "detached": 70,
+     "semi": 23,
+     "terraced": 5,
+     "flat": 2
     },
     "tenure_pct": {
-     "owned": 81,
-     "social_rented": 4,
-     "private_rented": 15
+     "owned": 88,
+     "social_rented": 1,
+     "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": 52,
-     "oil": 20,
-     "bottled_gas": 4,
-     "electric": 2,
+     "mains_gas": 16,
+     "oil": 44,
+     "bottled_gas": 9,
+     "electric": 4,
      "none": 1,
-     "renewable": 4,
-     "multiple": 14
+     "renewable": 10,
+     "multiple": 13
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 35,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 65,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -68002,7 +68620,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "great-hatfield",
@@ -68097,35 +68719,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065685"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 141,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
+     "detached": 70,
+     "semi": 18,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 82,
+     "social_rented": 1,
+     "private_rented": 16
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
-     "electric": 2,
+     "mains_gas": 11,
+     "oil": 52,
+     "bottled_gas": 9,
+     "electric": 4,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 4,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 58,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -68134,7 +68758,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "foggathorpe",
@@ -68678,13 +69306,13 @@
      "private_rented": 24
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 4,
+     "oil": 46,
+     "bottled_gas": 13,
+     "electric": 6,
+     "none": 1,
+     "renewable": 5,
+     "multiple": 20
     },
     "aged_65_plus_pct": 24,
     "occupancy_pct": {
@@ -69043,13 +69671,13 @@
      "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 9,
+     "oil": 57,
+     "bottled_gas": 11,
+     "electric": 2,
+     "none": 1,
+     "renewable": 5,
+     "multiple": 14
     },
     "aged_65_plus_pct": 23,
     "occupancy_pct": {
@@ -69181,34 +69809,36 @@
      "detached": 44
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065824"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 993,
+    "households": 93,
     "accommodation_pct": {
-     "detached": 55,
+     "detached": 62,
      "semi": 24,
-     "terraced": 18,
-     "flat": 1
+     "terraced": 12,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 76,
-     "social_rented": 9,
-     "private_rented": 15
+     "owned": 83,
+     "social_rented": 4,
+     "private_rented": 13
     },
     "heating_pct": {
-     "mains_gas": 58,
-     "oil": 15,
-     "bottled_gas": 5,
-     "electric": 4,
-     "none": 0,
-     "renewable": 2,
-     "multiple": 11
+     "mains_gas": 7,
+     "oil": 38,
+     "bottled_gas": 15,
+     "electric": 7,
+     "none": 1,
+     "renewable": 7,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 29,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 54,
+     "spare_2_plus": 60,
      "short_of_bedrooms": 0
     }
    },
@@ -69231,7 +69861,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "bewholme",
@@ -69324,35 +69958,37 @@
      "detached": 19
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065541"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 714,
+    "households": 151,
     "accommodation_pct": {
-     "detached": 42,
-     "semi": 47,
-     "terraced": 9,
+     "detached": 50,
+     "semi": 37,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 74,
-     "social_rented": 9,
-     "private_rented": 16
+     "owned": 83,
+     "social_rented": 2,
+     "private_rented": 15
     },
     "heating_pct": {
-     "mains_gas": 33,
-     "oil": 22,
-     "bottled_gas": 8,
+     "mains_gas": 7,
+     "oil": 36,
+     "bottled_gas": 13,
      "electric": 12,
      "none": 1,
-     "renewable": 7,
-     "multiple": 13
+     "renewable": 8,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 38,
+    "aged_65_plus_pct": 36,
     "occupancy_pct": {
-     "spare_2_plus": 43,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 42,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -69375,7 +70011,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "skipsea",
@@ -70975,34 +71615,36 @@
      "detached": 44
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065824"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 993,
+    "households": 93,
     "accommodation_pct": {
-     "detached": 55,
+     "detached": 62,
      "semi": 24,
-     "terraced": 18,
-     "flat": 1
+     "terraced": 12,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 76,
-     "social_rented": 9,
-     "private_rented": 15
+     "owned": 83,
+     "social_rented": 4,
+     "private_rented": 13
     },
     "heating_pct": {
-     "mains_gas": 58,
-     "oil": 15,
-     "bottled_gas": 5,
-     "electric": 4,
-     "none": 0,
-     "renewable": 2,
-     "multiple": 11
+     "mains_gas": 7,
+     "oil": 38,
+     "bottled_gas": 15,
+     "electric": 7,
+     "none": 1,
+     "renewable": 7,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 29,
+    "aged_65_plus_pct": 19,
     "occupancy_pct": {
-     "spare_2_plus": 54,
+     "spare_2_plus": 60,
      "short_of_bedrooms": 0
     }
    },
@@ -71019,7 +71661,11 @@
      }
     ]
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "bewholme",
@@ -71269,35 +71915,37 @@
      "detached": 32
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065505"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 685,
+    "households": 100,
     "accommodation_pct": {
-     "detached": 47,
-     "semi": 31,
-     "terraced": 17,
-     "flat": 3
+     "detached": 62,
+     "semi": 17,
+     "terraced": 9,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 76,
-     "social_rented": 5,
-     "private_rented": 20
+     "owned": 67,
+     "social_rented": 7,
+     "private_rented": 26
     },
     "heating_pct": {
-     "mains_gas": 73,
-     "oil": 6,
-     "bottled_gas": 2,
+     "mains_gas": 26,
+     "oil": 25,
+     "bottled_gas": 14,
      "electric": 4,
      "none": 1,
-     "renewable": 2,
-     "multiple": 10
+     "renewable": 8,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 25,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 50,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 60,
+     "short_of_bedrooms": 5
     }
    },
    "heritage": {
@@ -71306,7 +71954,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 2,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "north-frodingham",
@@ -71399,35 +72051,37 @@
      "detached": 42
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066235"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 636,
+    "households": 97,
     "accommodation_pct": {
-     "detached": 53,
-     "semi": 34,
-     "terraced": 10,
-     "flat": 3
+     "detached": 54,
+     "semi": 28,
+     "terraced": 11,
+     "flat": 7
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 6,
-     "private_rented": 40
+     "owned": 72,
+     "social_rented": 8,
+     "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": 12,
-     "oil": 52,
-     "bottled_gas": 6,
-     "electric": 4,
+     "mains_gas": 8,
+     "oil": 57,
+     "bottled_gas": 14,
+     "electric": 3,
      "none": 1,
-     "renewable": 4,
-     "multiple": 16
+     "renewable": 5,
+     "multiple": 9
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 21,
     "occupancy_pct": {
      "spare_2_plus": 59,
-     "short_of_bedrooms": 1
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -71455,7 +72109,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "millington",
@@ -71548,35 +72206,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065685"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 141,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
+     "detached": 70,
+     "semi": 18,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 82,
+     "social_rented": 1,
+     "private_rented": 16
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
-     "electric": 2,
+     "mains_gas": 11,
+     "oil": 52,
+     "bottled_gas": 9,
+     "electric": 4,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 4,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 58,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -71608,7 +72268,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "foggathorpe",
@@ -73148,13 +73812,13 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 7,
+     "oil": 38,
+     "bottled_gas": 16,
+     "electric": 8,
+     "none": 2,
+     "renewable": 7,
+     "multiple": 14
     },
     "aged_65_plus_pct": 27,
     "occupancy_pct": {
@@ -73294,34 +73958,36 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065498"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 595,
+    "households": 161,
     "accommodation_pct": {
-     "detached": 51,
-     "semi": 36,
-     "terraced": 12,
+     "detached": 44,
+     "semi": 35,
+     "terraced": 20,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 60,
-     "social_rented": 10,
-     "private_rented": 30
+     "owned": 42,
+     "social_rented": 4,
+     "private_rented": 54
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 37,
-     "bottled_gas": 7,
-     "electric": 10,
-     "none": 2,
-     "renewable": 9,
-     "multiple": 21
+     "mains_gas": 6,
+     "oil": 38,
+     "bottled_gas": 2,
+     "electric": 6,
+     "none": 4,
+     "renewable": 5,
+     "multiple": 32
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 59,
+     "spare_2_plus": 64,
      "short_of_bedrooms": 1
     }
    },
@@ -73339,7 +74005,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "fridaythorpe",
@@ -73434,35 +74104,37 @@
      "detached": 20
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065745"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 653,
+    "households": 79,
     "accommodation_pct": {
-     "detached": 37,
-     "semi": 43,
-     "terraced": 17,
-     "flat": 1
+     "detached": 71,
+     "semi": 18,
+     "terraced": 6,
+     "flat": 0
     },
     "tenure_pct": {
-     "owned": 71,
-     "social_rented": 11,
-     "private_rented": 18
+     "owned": 78,
+     "social_rented": 1,
+     "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 32,
-     "bottled_gas": 16,
-     "electric": 15,
+     "mains_gas": 12,
+     "oil": 47,
+     "bottled_gas": 12,
+     "electric": 4,
      "none": 3,
-     "renewable": 6,
+     "renewable": 8,
      "multiple": 12
     },
-    "aged_65_plus_pct": 29,
+    "aged_65_plus_pct": 18,
     "occupancy_pct": {
-     "spare_2_plus": 38,
-     "short_of_bedrooms": 2
+     "spare_2_plus": 53,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -73471,7 +74143,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "humbleton",
@@ -73585,13 +74261,13 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 7,
+     "oil": 50,
+     "bottled_gas": 9,
+     "electric": 8,
+     "none": 1,
+     "renewable": 2,
+     "multiple": 13
     },
     "aged_65_plus_pct": 19,
     "occupancy_pct": {
@@ -73710,34 +74386,36 @@
      "detached": 53
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066719"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 455,
+    "households": 78,
     "accommodation_pct": {
-     "detached": 66,
-     "semi": 30,
-     "terraced": 4,
+     "detached": 68,
+     "semi": 28,
+     "terraced": 3,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 80,
-     "social_rented": 3,
-     "private_rented": 17
+     "owned": 62,
+     "social_rented": 1,
+     "private_rented": 37
     },
     "heating_pct": {
-     "mains_gas": 39,
-     "oil": 33,
-     "bottled_gas": 3,
-     "electric": 3,
+     "mains_gas": 13,
+     "oil": 42,
+     "bottled_gas": 4,
+     "electric": 5,
      "none": 1,
-     "renewable": 4,
-     "multiple": 13
+     "renewable": 3,
+     "multiple": 25
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 38,
     "occupancy_pct": {
-     "spare_2_plus": 66,
+     "spare_2_plus": 67,
      "short_of_bedrooms": 1
     }
    },
@@ -73761,7 +74439,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "wold-newton",
@@ -73856,35 +74538,37 @@
      "detached": 49
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065685"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 784,
+    "households": 141,
     "accommodation_pct": {
-     "detached": 77,
-     "semi": 16,
-     "terraced": 5,
+     "detached": 70,
+     "semi": 18,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 85,
-     "social_rented": 2,
-     "private_rented": 13
+     "owned": 82,
+     "social_rented": 1,
+     "private_rented": 16
     },
     "heating_pct": {
-     "mains_gas": 50,
-     "oil": 23,
-     "bottled_gas": 4,
-     "electric": 2,
+     "mains_gas": 11,
+     "oil": 52,
+     "bottled_gas": 9,
+     "electric": 4,
      "none": 1,
-     "renewable": 5,
-     "multiple": 13
+     "renewable": 4,
+     "multiple": 16
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 62,
-     "short_of_bedrooms": 0
+     "spare_2_plus": 58,
+     "short_of_bedrooms": 1
     }
    },
    "heritage": {
@@ -73893,7 +74577,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "foggathorpe",
@@ -73986,35 +74674,37 @@
      "detached": 42
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066246"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 636,
+    "households": 92,
     "accommodation_pct": {
-     "detached": 53,
-     "semi": 34,
-     "terraced": 10,
-     "flat": 3
+     "detached": 64,
+     "semi": 27,
+     "terraced": 8,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 6,
-     "private_rented": 40
+     "owned": 85,
+     "social_rented": 1,
+     "private_rented": 14
     },
     "heating_pct": {
-     "mains_gas": 12,
-     "oil": 52,
-     "bottled_gas": 6,
-     "electric": 4,
+     "mains_gas": 6,
+     "oil": 41,
+     "bottled_gas": 12,
+     "electric": 5,
      "none": 1,
-     "renewable": 4,
-     "multiple": 16
+     "renewable": 9,
+     "multiple": 17
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 59,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 64,
+     "short_of_bedrooms": 0
     }
    },
    "heritage": {
@@ -74023,7 +74713,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "yapham",
@@ -74283,34 +74977,36 @@
      "detached": 37
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065991"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 652,
+    "households": 152,
     "accommodation_pct": {
-     "detached": 53,
-     "semi": 33,
-     "terraced": 12,
-     "flat": 2
+     "detached": 76,
+     "semi": 16,
+     "terraced": 7,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 72,
-     "social_rented": 14,
+     "owned": 81,
+     "social_rented": 5,
      "private_rented": 14
     },
     "heating_pct": {
-     "mains_gas": 6,
-     "oil": 43,
-     "bottled_gas": 10,
-     "electric": 11,
-     "none": 1,
+     "mains_gas": 5,
+     "oil": 46,
+     "bottled_gas": 11,
+     "electric": 5,
+     "none": 2,
      "renewable": 6,
-     "multiple": 13
+     "multiple": 17
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 26,
     "occupancy_pct": {
-     "spare_2_plus": 52,
+     "spare_2_plus": 59,
      "short_of_bedrooms": 1
     }
    },
@@ -74328,7 +75024,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "whitgift",
@@ -74423,34 +75123,36 @@
      "detached": 38
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065517"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 789,
+    "households": 167,
     "accommodation_pct": {
-     "detached": 61,
+     "detached": 66,
      "semi": 27,
-     "terraced": 10,
+     "terraced": 6,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 84,
-     "social_rented": 4,
-     "private_rented": 12
+     "owned": 87,
+     "social_rented": 2,
+     "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": 61,
-     "oil": 15,
-     "bottled_gas": 2,
-     "electric": 5,
-     "none": 1,
-     "renewable": 3,
-     "multiple": 11
+     "mains_gas": 65,
+     "oil": 10,
+     "bottled_gas": 1,
+     "electric": 6,
+     "none": 0,
+     "renewable": 4,
+     "multiple": 13
     },
-    "aged_65_plus_pct": 29,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 58,
+     "spare_2_plus": 60,
      "short_of_bedrooms": 0
     }
    },
@@ -74460,7 +75162,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 1,
+    "fz3": 2,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "north-frodingham",
@@ -74734,34 +75440,36 @@
      "detached": 24
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065544"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 792,
+    "households": 100,
     "accommodation_pct": {
-     "detached": 41,
-     "semi": 42,
-     "terraced": 15,
-     "flat": 1
+     "detached": 55,
+     "semi": 35,
+     "terraced": 10,
+     "flat": 0
     },
     "tenure_pct": {
      "owned": 78,
-     "social_rented": 7,
-     "private_rented": 15
+     "social_rented": 5,
+     "private_rented": 17
     },
     "heating_pct": {
-     "mains_gas": 67,
-     "oil": 12,
-     "bottled_gas": 2,
-     "electric": 5,
+     "mains_gas": 7,
+     "oil": 56,
+     "bottled_gas": 5,
+     "electric": 9,
      "none": 0,
-     "renewable": 2,
-     "multiple": 11
+     "renewable": 6,
+     "multiple": 15
     },
     "aged_65_plus_pct": 31,
     "occupancy_pct": {
-     "spare_2_plus": 50,
+     "spare_2_plus": 70,
      "short_of_bedrooms": 1
     }
    },
@@ -74771,7 +75479,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 9,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "brandesburton",
@@ -75040,34 +75752,36 @@
      "detached": 34
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065498"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 595,
+    "households": 161,
     "accommodation_pct": {
-     "detached": 51,
-     "semi": 36,
-     "terraced": 12,
+     "detached": 44,
+     "semi": 35,
+     "terraced": 20,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 60,
-     "social_rented": 10,
-     "private_rented": 30
+     "owned": 42,
+     "social_rented": 4,
+     "private_rented": 54
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 37,
-     "bottled_gas": 7,
-     "electric": 10,
-     "none": 2,
-     "renewable": 9,
-     "multiple": 21
+     "mains_gas": 6,
+     "oil": 38,
+     "bottled_gas": 2,
+     "electric": 6,
+     "none": 4,
+     "renewable": 5,
+     "multiple": 32
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 27,
     "occupancy_pct": {
-     "spare_2_plus": 59,
+     "spare_2_plus": 64,
      "short_of_bedrooms": 1
     }
    },
@@ -75077,7 +75791,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "garton-on-the-wolds",
@@ -75354,34 +76072,36 @@
      "detached": 42
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066233"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 636,
+    "households": 98,
     "accommodation_pct": {
-     "detached": 53,
-     "semi": 34,
-     "terraced": 10,
-     "flat": 3
+     "detached": 67,
+     "semi": 29,
+     "terraced": 3,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 55,
-     "social_rented": 6,
-     "private_rented": 40
+     "owned": 77,
+     "social_rented": 3,
+     "private_rented": 20
     },
     "heating_pct": {
-     "mains_gas": 12,
-     "oil": 52,
-     "bottled_gas": 6,
-     "electric": 4,
+     "mains_gas": 9,
+     "oil": 58,
+     "bottled_gas": 7,
+     "electric": 1,
      "none": 1,
-     "renewable": 4,
-     "multiple": 16
+     "renewable": 5,
+     "multiple": 18
     },
-    "aged_65_plus_pct": 23,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 59,
+     "spare_2_plus": 63,
      "short_of_bedrooms": 1
     }
    },
@@ -75399,7 +76119,11 @@
     ],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "millington",
@@ -75671,13 +76395,13 @@
      "private_rented": 10
     },
     "heating_pct": {
-     "mains_gas": null,
-     "oil": null,
-     "bottled_gas": null,
-     "electric": null,
-     "none": null,
-     "renewable": null,
-     "multiple": null
+     "mains_gas": 5,
+     "oil": 50,
+     "bottled_gas": 15,
+     "electric": 5,
+     "none": 1,
+     "renewable": 7,
+     "multiple": 12
     },
     "aged_65_plus_pct": 25,
     "occupancy_pct": {
@@ -76167,35 +76891,37 @@
      "detached": 30
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00065854"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 761,
+    "households": 108,
     "accommodation_pct": {
-     "detached": 55,
-     "semi": 31,
-     "terraced": 11,
+     "detached": 75,
+     "semi": 15,
+     "terraced": 7,
      "flat": 2
     },
     "tenure_pct": {
-     "owned": 85,
+     "owned": 84,
      "social_rented": 1,
-     "private_rented": 14
+     "private_rented": 15
     },
     "heating_pct": {
-     "mains_gas": 77,
-     "oil": 7,
-     "bottled_gas": 2,
+     "mains_gas": 9,
+     "oil": 41,
+     "bottled_gas": 15,
      "electric": 1,
      "none": 1,
-     "renewable": 2,
-     "multiple": 8
+     "renewable": 6,
+     "multiple": 17
     },
-    "aged_65_plus_pct": 35,
+    "aged_65_plus_pct": 28,
     "occupancy_pct": {
-     "spare_2_plus": 48,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 50,
+     "short_of_bedrooms": 3
     }
    },
    "heritage": {
@@ -76204,7 +76930,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "mappleton",
@@ -76971,7 +77701,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "wold-newton",
@@ -77064,34 +77798,36 @@
      "detached": 47
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066198"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 754,
+    "households": 123,
     "accommodation_pct": {
-     "detached": 60,
-     "semi": 26,
-     "terraced": 11,
-     "flat": 2
+     "detached": 82,
+     "semi": 13,
+     "terraced": 4,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 83,
-     "social_rented": 5,
-     "private_rented": 12
+     "owned": 82,
+     "social_rented": 2,
+     "private_rented": 15
     },
     "heating_pct": {
-     "mains_gas": 21,
-     "oil": 37,
-     "bottled_gas": 14,
+     "mains_gas": 8,
+     "oil": 56,
+     "bottled_gas": 6,
      "electric": 6,
      "none": 1,
-     "renewable": 5,
-     "multiple": 11
+     "renewable": 8,
+     "multiple": 12
     },
-    "aged_65_plus_pct": 16,
+    "aged_65_plus_pct": 22,
     "occupancy_pct": {
-     "spare_2_plus": 63,
+     "spare_2_plus": 68,
      "short_of_bedrooms": 0
     }
    },
@@ -77101,7 +77837,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 0,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "fangfoss",
@@ -78018,13 +78758,13 @@
      "private_rented": 11
     },
     "heating_pct": {
-     "mains_gas": 9,
-     "oil": 38,
-     "bottled_gas": 13,
-     "electric": 3,
+     "mains_gas": 8,
+     "oil": 50,
+     "bottled_gas": 14,
+     "electric": 2,
      "none": 0,
-     "renewable": 12,
-     "multiple": 16
+     "renewable": 9,
+     "multiple": 13
     },
     "aged_65_plus_pct": 27,
     "occupancy_pct": {
@@ -78173,35 +78913,37 @@
      "detached": 16
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066014"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 735,
+    "households": 80,
     "accommodation_pct": {
-     "detached": 30,
-     "semi": 49,
-     "terraced": 17,
-     "flat": 3
+     "detached": 78,
+     "semi": 9,
+     "terraced": 0,
+     "flat": 1
     },
     "tenure_pct": {
-     "owned": 77,
-     "social_rented": 2,
-     "private_rented": 21
+     "owned": 91,
+     "social_rented": 0,
+     "private_rented": 9
     },
     "heating_pct": {
-     "mains_gas": 79,
-     "oil": 4,
-     "bottled_gas": 2,
-     "electric": 3,
-     "none": 1,
+     "mains_gas": 21,
+     "oil": 33,
+     "bottled_gas": 13,
+     "electric": 7,
+     "none": 2,
      "renewable": 1,
-     "multiple": 10
+     "multiple": 17
     },
-    "aged_65_plus_pct": 32,
+    "aged_65_plus_pct": 30,
     "occupancy_pct": {
-     "spare_2_plus": 38,
-     "short_of_bedrooms": 1
+     "spare_2_plus": 58,
+     "short_of_bedrooms": 4
     }
    },
    "heritage": {
@@ -78210,7 +78952,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 1,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "withernsea",
@@ -78303,35 +79049,37 @@
      "detached": 31
     }
    },
-   "output_areas": [],
+   "output_areas": [
+    "E00066021"
+   ],
    "census": {
-    "level": "LSOA",
+    "level": "output areas",
     "areas": 1,
-    "households": 560,
+    "households": 124,
     "accommodation_pct": {
-     "detached": 52,
-     "semi": 33,
-     "terraced": 12,
+     "detached": 62,
+     "semi": 26,
+     "terraced": 11,
      "flat": 1
     },
     "tenure_pct": {
-     "owned": 78,
-     "social_rented": 12,
-     "private_rented": 10
+     "owned": 76,
+     "social_rented": 10,
+     "private_rented": 15
     },
     "heating_pct": {
      "mains_gas": 53,
-     "oil": 18,
-     "bottled_gas": 6,
+     "oil": 23,
+     "bottled_gas": 4,
      "electric": 3,
-     "none": 2,
-     "renewable": 2,
-     "multiple": 14
+     "none": 1,
+     "renewable": 3,
+     "multiple": 10
     },
-    "aged_65_plus_pct": 28,
+    "aged_65_plus_pct": 25,
     "occupancy_pct": {
-     "spare_2_plus": 48,
-     "short_of_bedrooms": 3
+     "spare_2_plus": 57,
+     "short_of_bedrooms": 2
     }
    },
    "heritage": {
@@ -78340,7 +79088,11 @@
     "listed_notable": [],
     "conservation_areas": []
    },
-   "flood": null,
+   "flood": {
+    "fz2": 0,
+    "fz3": 7,
+    "points": 9
+   },
    "nearby": [
     {
      "slug": "welwick",

@@ -141,3 +141,11 @@ place, owner knowledge of local housing, or a new data source.
 `sitemap-main.xml`, `sitemap-services.xml`, `sitemap-locations.xml`,
 `sitemap-local-services.xml`, `sitemap-guides.xml` and `sitemap-projects.xml`,
 with `<lastmod>` from each file's last commit.
+
+## Phase 2 additions
+
+- Service pages are built from practical modules in `scripts/data/local-guides.mjs` (`GUIDES[service]`). Core modules (one shown) plus conditional modules with `when(L)` and `score(L)`; the highest-scoring relevant ones are shown. Add a module to add genuine practical value for a kind of place.
+- Housing-era and home-type advice comes from each service's `homes` paragraphs in `local-services.mjs`, turned into modules automatically.
+- `scripts/data/local-retired.json` lists every /areas/ URL that was published and no longer is, with its redirect target. The build writes these into `vercel.json` ahead of the /areas/ pattern rules. The list only grows.
+- `node scripts/local-audit.mjs` regenerates `AUDIT.md` with exact figures.
+- The gate's final check re-renders published service pages with their final links and re-tests them, repeating until stable.

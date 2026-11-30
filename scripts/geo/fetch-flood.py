@@ -60,7 +60,7 @@ def main():
     cands = json.load(open("scripts/data/geo/os-candidates.json"))
     done = json.load(open(OUT)) if os.path.exists(OUT) else {}
     todo = [c for c in cands if c["drive_min"] <= 45 and (c["county_unitary"] or c["district"]) in SCOPE
-            and c["local_type"] in ("City", "Town", "Village", "Suburban Area") and c["os_id"] not in done]
+            and c["local_type"] in ("City", "Town", "Village", "Suburban Area", "Hamlet", "Other Settlement") and c["os_id"] not in done]
     print(len(todo), "places to sample")
     with ThreadPoolExecutor(9) as ex:
         for i, c in enumerate(todo):

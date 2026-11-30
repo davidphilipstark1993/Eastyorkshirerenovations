@@ -306,7 +306,7 @@ def main(voa_dir):
     # report can list near-miss places "outside the boundary").
     reg = [c for c in pool if c["drive_min"] <= MAX_MIN + 5 or c["os_id"] in seed_ids]
     reverse([p for c in reg for p in sample_points(c)])
-    collect_oas([c for c in reg if c["drive_min"] <= MAX_MIN and c["local_type"] in ("City", "Town", "Village", "Suburban Area")])
+    collect_oas([c for c in reg if c["drive_min"] <= MAX_MIN])
 
     # seed-group cluster for seed places, then nearest seed for the rest
     seeded = []
@@ -347,7 +347,7 @@ def main(voa_dir):
             # keep only grid points inside the same authority as the centre
             codes = {h["lsoa_code"] for h in (cache.get(f"{x:.5f},{y:.5f}") for x, y in sample_points(c)) if h and h.get("lsoa_code") and h.get("admin_district") == pc.get("admin_district")}
         prof = voa_profile(sorted(codes), bp, ty)
-        oas = place_oas(c, pc.get("admin_district")) if c["local_type"] in ("Village", "Suburban Area") else []
+        oas = place_oas(c, pc.get("admin_district")) if c["local_type"] in ("Village", "Suburban Area", "Hamlet", "Other Settlement") else []
         cen = census_profile(oas, "output areas") if oas and census_has(oas) else census_profile(sorted(codes), "LSOA")
         within = c["drive_min"] <= MAX_MIN
         status = "within-boundary" if within else "outside-boundary"

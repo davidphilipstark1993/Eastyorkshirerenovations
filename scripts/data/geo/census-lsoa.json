@@ -14133,6 +14133,228 @@
 "Total: All households": 183
 }
 },
+"E00064816": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 28,
+"Detached": 0,
+"In a commercial building, for example, in an office building, hotel or over a shop": 4,
+"In a purpose-built block of flats or tenement": 111,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 27,
+"Semi-detached": 0,
+"Terraced": 2,
+"Total": 172
+},
+"age": {
+"Aged 10 to 14 years": 2,
+"Aged 15 to 19 years": 3,
+"Aged 20 to 24 years": 20,
+"Aged 25 to 29 years": 42,
+"Aged 30 to 34 years": 15,
+"Aged 35 to 39 years": 14,
+"Aged 4 years and under": 1,
+"Aged 40 to 44 years": 13,
+"Aged 45 to 49 years": 11,
+"Aged 5 to 9 years": 2,
+"Aged 50 to 54 years": 19,
+"Aged 55 to 59 years": 21,
+"Aged 60 to 64 years": 26,
+"Aged 65 to 69 years": 16,
+"Aged 70 to 74 years": 19,
+"Aged 75 to 79 years": 1,
+"Aged 80 to 84 years": 1,
+"Aged 85 years and over": 4,
+"Total": 230
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 26,
+"Mains gas only": 113,
+"No central heating": 11,
+"Oil only": 7,
+"Other central heating only": 5,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 175,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 1
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 55,
+"Occupancy rating of bedrooms: +2 or more": 5,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 2,
+"Occupancy rating of bedrooms: 0": 111,
+"Total: All households": 173
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 32,
+"Owned: Owns outright": 26,
+"Owned: Owns with a mortgage or loan": 6,
+"Owns with a mortgage or loan or shared ownership": 8,
+"Private rented": 76,
+"Private rented or lives rent free": 76,
+"Private rented: Other private rented": 10,
+"Private rented: Private landlord or letting agency": 66,
+"Shared ownership": 2,
+"Shared ownership: Shared ownership": 2,
+"Social rented": 63,
+"Social rented: Other social rented": 57,
+"Social rented: Rents from council or Local Authority": 6,
+"Total: All households": 173
+}
+},
+"E00064823": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 7,
+"In a commercial building, for example, in an office building, hotel or over a shop": 4,
+"In a purpose-built block of flats or tenement": 76,
+"Part of a converted or shared house, including bedsits": 6,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 39,
+"Terraced": 40,
+"Total": 172
+},
+"age": {
+"Aged 10 to 14 years": 10,
+"Aged 15 to 19 years": 9,
+"Aged 20 to 24 years": 12,
+"Aged 25 to 29 years": 31,
+"Aged 30 to 34 years": 26,
+"Aged 35 to 39 years": 15,
+"Aged 4 years and under": 1,
+"Aged 40 to 44 years": 29,
+"Aged 45 to 49 years": 28,
+"Aged 5 to 9 years": 6,
+"Aged 50 to 54 years": 13,
+"Aged 55 to 59 years": 23,
+"Aged 60 to 64 years": 18,
+"Aged 65 to 69 years": 15,
+"Aged 70 to 74 years": 16,
+"Aged 75 to 79 years": 3,
+"Aged 80 to 84 years": 10,
+"Aged 85 years and over": 3,
+"Total": 268
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 26,
+"Mains gas only": 128,
+"No central heating": 4,
+"Oil only": 0,
+"Other central heating only": 1,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 175,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 104,
+"Occupancy rating of bedrooms: +2 or more": 9,
+"Occupancy rating of bedrooms: -1": 4,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 56,
+"Total: All households": 173
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 77,
+"Owned: Owns outright": 39,
+"Owned: Owns with a mortgage or loan": 38,
+"Owns with a mortgage or loan or shared ownership": 38,
+"Private rented": 86,
+"Private rented or lives rent free": 86,
+"Private rented: Other private rented": 4,
+"Private rented: Private landlord or letting agency": 82,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 10,
+"Social rented: Other social rented": 1,
+"Social rented: Rents from council or Local Authority": 9,
+"Total: All households": 173
+}
+},
+"E00064824": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 1,
+"In a commercial building, for example, in an office building, hotel or over a shop": 10,
+"In a purpose-built block of flats or tenement": 98,
+"Part of a converted or shared house, including bedsits": 8,
+"Part of another converted building, for example, former school, church or warehouse": 42,
+"Semi-detached": 4,
+"Terraced": 34,
+"Total": 197
+},
+"age": {
+"Aged 10 to 14 years": 5,
+"Aged 15 to 19 years": 7,
+"Aged 20 to 24 years": 41,
+"Aged 25 to 29 years": 33,
+"Aged 30 to 34 years": 30,
+"Aged 35 to 39 years": 10,
+"Aged 4 years and under": 0,
+"Aged 40 to 44 years": 20,
+"Aged 45 to 49 years": 23,
+"Aged 5 to 9 years": 0,
+"Aged 50 to 54 years": 20,
+"Aged 55 to 59 years": 19,
+"Aged 60 to 64 years": 21,
+"Aged 65 to 69 years": 13,
+"Aged 70 to 74 years": 10,
+"Aged 75 to 79 years": 2,
+"Aged 80 to 84 years": 1,
+"Aged 85 years and over": 1,
+"Total": 256
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 106,
+"Mains gas only": 62,
+"No central heating": 15,
+"Oil only": 0,
+"Other central heating only": 4,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 198,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 65,
+"Occupancy rating of bedrooms: +2 or more": 4,
+"Occupancy rating of bedrooms: -1": 1,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 127,
+"Total: All households": 197
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 34,
+"Owned: Owns outright": 17,
+"Owned: Owns with a mortgage or loan": 17,
+"Owns with a mortgage or loan or shared ownership": 17,
+"Private rented": 130,
+"Private rented or lives rent free": 130,
+"Private rented: Other private rented": 8,
+"Private rented: Private landlord or letting agency": 122,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 33,
+"Social rented: Other social rented": 21,
+"Social rented: Rents from council or Local Authority": 12,
+"Total: All households": 197
+}
+},
 "E00064828": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -31227,6 +31449,80 @@
 "Total: All households": 144
 }
 },
+"E00065447": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 121,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 8,
+"Terraced": 3,
+"Total": 132
+},
+"age": {
+"Aged 10 to 14 years": 25,
+"Aged 15 to 19 years": 15,
+"Aged 20 to 24 years": 12,
+"Aged 25 to 29 years": 9,
+"Aged 30 to 34 years": 8,
+"Aged 35 to 39 years": 18,
+"Aged 4 years and under": 9,
+"Aged 40 to 44 years": 15,
+"Aged 45 to 49 years": 37,
+"Aged 5 to 9 years": 16,
+"Aged 50 to 54 years": 29,
+"Aged 55 to 59 years": 43,
+"Aged 60 to 64 years": 30,
+"Aged 65 to 69 years": 22,
+"Aged 70 to 74 years": 26,
+"Aged 75 to 79 years": 5,
+"Aged 80 to 84 years": 7,
+"Aged 85 years and over": 1,
+"Total": 327
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 100,
+"No central heating": 0,
+"Oil only": 12,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 4,
+"Total: All households": 131,
+"Two or more types of central heating (including renewable energy)": 3,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 20,
+"Occupancy rating of bedrooms: +2 or more": 108,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 2,
+"Total: All households": 130
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 115,
+"Owned: Owns outright": 65,
+"Owned: Owns with a mortgage or loan": 50,
+"Owns with a mortgage or loan or shared ownership": 51,
+"Private rented": 16,
+"Private rented or lives rent free": 16,
+"Private rented: Other private rented": 2,
+"Private rented: Private landlord or letting agency": 14,
+"Shared ownership": 1,
+"Shared ownership: Shared ownership": 1,
+"Social rented": 0,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 132
+}
+},
 "E00065452": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -31595,6 +31891,80 @@
 "Social rented: Other social rented": 1,
 "Social rented: Rents from council or Local Authority": 2,
 "Total: All households": 71
+}
+},
+"E00065498": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 71,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 1,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 57,
+"Terraced": 32,
+"Total": 161
+},
+"age": {
+"Aged 10 to 14 years": 19,
+"Aged 15 to 19 years": 10,
+"Aged 20 to 24 years": 13,
+"Aged 25 to 29 years": 14,
+"Aged 30 to 34 years": 12,
+"Aged 35 to 39 years": 19,
+"Aged 4 years and under": 16,
+"Aged 40 to 44 years": 14,
+"Aged 45 to 49 years": 21,
+"Aged 5 to 9 years": 17,
+"Aged 50 to 54 years": 27,
+"Aged 55 to 59 years": 34,
+"Aged 60 to 64 years": 39,
+"Aged 65 to 69 years": 20,
+"Aged 70 to 74 years": 29,
+"Aged 75 to 79 years": 27,
+"Aged 80 to 84 years": 12,
+"Aged 85 years and over": 7,
+"Total": 350
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 10,
+"Mains gas only": 9,
+"No central heating": 6,
+"Oil only": 61,
+"Other central heating only": 1,
+"Renewable energy only": 6,
+"Solid fuel only": 7,
+"Tank or bottled gas only": 4,
+"Total: All households": 161,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 51,
+"Wood only": 4
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 40,
+"Occupancy rating of bedrooms: +2 or more": 104,
+"Occupancy rating of bedrooms: -1": 1,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 17,
+"Total: All households": 162
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 62,
+"Owned: Owns outright": 41,
+"Owned: Owns with a mortgage or loan": 21,
+"Owns with a mortgage or loan or shared ownership": 26,
+"Private rented": 87,
+"Private rented or lives rent free": 87,
+"Private rented: Other private rented": 19,
+"Private rented: Private landlord or letting agency": 68,
+"Shared ownership": 5,
+"Shared ownership: Shared ownership": 5,
+"Social rented": 7,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 7,
+"Total: All households": 161
 }
 },
 "E00065499": {
@@ -36555,6 +36925,80 @@
 "Total: All households": 173
 }
 },
+"E00065671": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 117,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 31,
+"Terraced": 0,
+"Total": 148
+},
+"age": {
+"Aged 10 to 14 years": 19,
+"Aged 15 to 19 years": 9,
+"Aged 20 to 24 years": 15,
+"Aged 25 to 29 years": 15,
+"Aged 30 to 34 years": 15,
+"Aged 35 to 39 years": 9,
+"Aged 4 years and under": 9,
+"Aged 40 to 44 years": 19,
+"Aged 45 to 49 years": 25,
+"Aged 5 to 9 years": 18,
+"Aged 50 to 54 years": 26,
+"Aged 55 to 59 years": 22,
+"Aged 60 to 64 years": 25,
+"Aged 65 to 69 years": 27,
+"Aged 70 to 74 years": 33,
+"Aged 75 to 79 years": 30,
+"Aged 80 to 84 years": 20,
+"Aged 85 years and over": 7,
+"Total": 343
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 5,
+"Mains gas only": 115,
+"No central heating": 1,
+"Oil only": 10,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 3,
+"Tank or bottled gas only": 1,
+"Total: All households": 148,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 51,
+"Occupancy rating of bedrooms: +2 or more": 88,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 9,
+"Total: All households": 148
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 136,
+"Owned: Owns outright": 86,
+"Owned: Owns with a mortgage or loan": 50,
+"Owns with a mortgage or loan or shared ownership": 50,
+"Private rented": 12,
+"Private rented or lives rent free": 12,
+"Private rented: Other private rented": 5,
+"Private rented: Private landlord or letting agency": 7,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 0,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 148
+}
+},
 "E00065675": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -40477,6 +40921,80 @@
 "Total: All households": 95
 }
 },
+"E00065731": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 33,
+"In a commercial building, for example, in an office building, hotel or over a shop": 1,
+"In a purpose-built block of flats or tenement": 1,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 23,
+"Terraced": 0,
+"Total": 58
+},
+"age": {
+"Aged 10 to 14 years": 2,
+"Aged 15 to 19 years": 7,
+"Aged 20 to 24 years": 6,
+"Aged 25 to 29 years": 4,
+"Aged 30 to 34 years": 4,
+"Aged 35 to 39 years": 4,
+"Aged 4 years and under": 5,
+"Aged 40 to 44 years": 9,
+"Aged 45 to 49 years": 5,
+"Aged 5 to 9 years": 5,
+"Aged 50 to 54 years": 10,
+"Aged 55 to 59 years": 9,
+"Aged 60 to 64 years": 14,
+"Aged 65 to 69 years": 8,
+"Aged 70 to 74 years": 16,
+"Aged 75 to 79 years": 10,
+"Aged 80 to 84 years": 8,
+"Aged 85 years and over": 5,
+"Total": 131
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 41,
+"No central heating": 0,
+"Oil only": 6,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 58,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 24,
+"Occupancy rating of bedrooms: +2 or more": 30,
+"Occupancy rating of bedrooms: -1": 2,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 2,
+"Total: All households": 58
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 49,
+"Owned: Owns outright": 37,
+"Owned: Owns with a mortgage or loan": 12,
+"Owns with a mortgage or loan or shared ownership": 12,
+"Private rented": 6,
+"Private rented or lives rent free": 6,
+"Private rented: Other private rented": 3,
+"Private rented: Private landlord or letting agency": 3,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 3,
+"Social rented: Other social rented": 1,
+"Social rented: Rents from council or Local Authority": 2,
+"Total: All households": 58
+}
+},
 "E00065732": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -40995,6 +41513,80 @@
 "Total: All households": 118
 }
 },
+"E00065739": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 1,
+"Detached": 34,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 1,
+"Semi-detached": 10,
+"Terraced": 0,
+"Total": 46
+},
+"age": {
+"Aged 10 to 14 years": 11,
+"Aged 15 to 19 years": 8,
+"Aged 20 to 24 years": 5,
+"Aged 25 to 29 years": 3,
+"Aged 30 to 34 years": 3,
+"Aged 35 to 39 years": 11,
+"Aged 4 years and under": 4,
+"Aged 40 to 44 years": 8,
+"Aged 45 to 49 years": 10,
+"Aged 5 to 9 years": 6,
+"Aged 50 to 54 years": 8,
+"Aged 55 to 59 years": 12,
+"Aged 60 to 64 years": 8,
+"Aged 65 to 69 years": 6,
+"Aged 70 to 74 years": 8,
+"Aged 75 to 79 years": 3,
+"Aged 80 to 84 years": 3,
+"Aged 85 years and over": 1,
+"Total": 118
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 14,
+"No central heating": 1,
+"Oil only": 9,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 5,
+"Total: All households": 46,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 4
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 14,
+"Occupancy rating of bedrooms: +2 or more": 26,
+"Occupancy rating of bedrooms: -1": 1,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 5,
+"Total: All households": 46
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 29,
+"Owned: Owns outright": 13,
+"Owned: Owns with a mortgage or loan": 16,
+"Owns with a mortgage or loan or shared ownership": 16,
+"Private rented": 14,
+"Private rented or lives rent free": 14,
+"Private rented: Other private rented": 2,
+"Private rented: Private landlord or letting agency": 12,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 3,
+"Social rented: Other social rented": 2,
+"Social rented: Rents from council or Local Authority": 1,
+"Total: All households": 46
+}
+},
 "E00065740": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -41365,6 +41957,80 @@
 "Total: All households": 140
 }
 },
+"E00065745": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 3,
+"Detached": 55,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 14,
+"Terraced": 5,
+"Total": 77
+},
+"age": {
+"Aged 10 to 14 years": 12,
+"Aged 15 to 19 years": 11,
+"Aged 20 to 24 years": 10,
+"Aged 25 to 29 years": 5,
+"Aged 30 to 34 years": 11,
+"Aged 35 to 39 years": 11,
+"Aged 4 years and under": 7,
+"Aged 40 to 44 years": 6,
+"Aged 45 to 49 years": 14,
+"Aged 5 to 9 years": 6,
+"Aged 50 to 54 years": 19,
+"Aged 55 to 59 years": 29,
+"Aged 60 to 64 years": 16,
+"Aged 65 to 69 years": 11,
+"Aged 70 to 74 years": 9,
+"Aged 75 to 79 years": 8,
+"Aged 80 to 84 years": 2,
+"Aged 85 years and over": 4,
+"Total": 191
+},
+"heating": {
+"District or communal heat networks only": 1,
+"Electric only": 3,
+"Mains gas only": 9,
+"No central heating": 2,
+"Oil only": 37,
+"Other central heating only": 1,
+"Renewable energy only": 3,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 9,
+"Total: All households": 78,
+"Two or more types of central heating (including renewable energy)": 3,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 22,
+"Occupancy rating of bedrooms: +2 or more": 42,
+"Occupancy rating of bedrooms: -1": 1,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 14,
+"Total: All households": 79
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 62,
+"Owned: Owns outright": 40,
+"Owned: Owns with a mortgage or loan": 22,
+"Owns with a mortgage or loan or shared ownership": 22,
+"Private rented": 16,
+"Private rented or lives rent free": 16,
+"Private rented: Other private rented": 4,
+"Private rented: Private landlord or letting agency": 12,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 1,
+"Social rented: Other social rented": 1,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 79
+}
+},
 "E00065746": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -41659,6 +42325,80 @@
 "Social rented: Other social rented": 5,
 "Social rented: Rents from council or Local Authority": 11,
 "Total: All households": 85
+}
+},
+"E00065750": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 26,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 16,
+"Terraced": 2,
+"Total": 44
+},
+"age": {
+"Aged 10 to 14 years": 9,
+"Aged 15 to 19 years": 12,
+"Aged 20 to 24 years": 7,
+"Aged 25 to 29 years": 4,
+"Aged 30 to 34 years": 5,
+"Aged 35 to 39 years": 3,
+"Aged 4 years and under": 3,
+"Aged 40 to 44 years": 6,
+"Aged 45 to 49 years": 12,
+"Aged 5 to 9 years": 4,
+"Aged 50 to 54 years": 13,
+"Aged 55 to 59 years": 10,
+"Aged 60 to 64 years": 4,
+"Aged 65 to 69 years": 8,
+"Aged 70 to 74 years": 7,
+"Aged 75 to 79 years": 2,
+"Aged 80 to 84 years": 1,
+"Aged 85 years and over": 1,
+"Total": 111
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 12,
+"No central heating": 0,
+"Oil only": 6,
+"Other central heating only": 2,
+"Renewable energy only": 2,
+"Solid fuel only": 3,
+"Tank or bottled gas only": 2,
+"Total: All households": 44,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 5
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 19,
+"Occupancy rating of bedrooms: +2 or more": 15,
+"Occupancy rating of bedrooms: -1": 5,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 5,
+"Total: All households": 44
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 13,
+"Owned: Owns outright": 11,
+"Owned: Owns with a mortgage or loan": 2,
+"Owns with a mortgage or loan or shared ownership": 2,
+"Private rented": 28,
+"Private rented or lives rent free": 28,
+"Private rented: Other private rented": 2,
+"Private rented: Private landlord or letting agency": 26,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 3,
+"Social rented: Other social rented": 2,
+"Social rented: Rents from council or Local Authority": 1,
+"Total: All households": 44
 }
 },
 "E00065751": {
@@ -42475,6 +43215,80 @@
 "Total: All households": 140
 }
 },
+"E00065762": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 32,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 30,
+"Terraced": 3,
+"Total": 65
+},
+"age": {
+"Aged 10 to 14 years": 6,
+"Aged 15 to 19 years": 1,
+"Aged 20 to 24 years": 0,
+"Aged 25 to 29 years": 3,
+"Aged 30 to 34 years": 4,
+"Aged 35 to 39 years": 6,
+"Aged 4 years and under": 5,
+"Aged 40 to 44 years": 12,
+"Aged 45 to 49 years": 14,
+"Aged 5 to 9 years": 8,
+"Aged 50 to 54 years": 9,
+"Aged 55 to 59 years": 20,
+"Aged 60 to 64 years": 18,
+"Aged 65 to 69 years": 8,
+"Aged 70 to 74 years": 4,
+"Aged 75 to 79 years": 13,
+"Aged 80 to 84 years": 6,
+"Aged 85 years and over": 3,
+"Total": 140
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 10,
+"No central heating": 1,
+"Oil only": 28,
+"Other central heating only": 1,
+"Renewable energy only": 4,
+"Solid fuel only": 3,
+"Tank or bottled gas only": 4,
+"Total: All households": 63,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 20,
+"Occupancy rating of bedrooms: +2 or more": 40,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 3,
+"Total: All households": 63
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 42,
+"Owned: Owns outright": 25,
+"Owned: Owns with a mortgage or loan": 17,
+"Owns with a mortgage or loan or shared ownership": 17,
+"Private rented": 22,
+"Private rented or lives rent free": 22,
+"Private rented: Other private rented": 8,
+"Private rented: Private landlord or letting agency": 14,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 0,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 64
+}
+},
 "E00065763": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -42843,6 +43657,80 @@
 "Social rented: Other social rented": 0,
 "Social rented: Rents from council or Local Authority": 0,
 "Total: All households": 100
+}
+},
+"E00065768": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 63,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 1,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 14,
+"Terraced": 9,
+"Total": 87
+},
+"age": {
+"Aged 10 to 14 years": 3,
+"Aged 15 to 19 years": 3,
+"Aged 20 to 24 years": 6,
+"Aged 25 to 29 years": 12,
+"Aged 30 to 34 years": 12,
+"Aged 35 to 39 years": 7,
+"Aged 4 years and under": 6,
+"Aged 40 to 44 years": 2,
+"Aged 45 to 49 years": 17,
+"Aged 5 to 9 years": 3,
+"Aged 50 to 54 years": 20,
+"Aged 55 to 59 years": 20,
+"Aged 60 to 64 years": 20,
+"Aged 65 to 69 years": 17,
+"Aged 70 to 74 years": 20,
+"Aged 75 to 79 years": 8,
+"Aged 80 to 84 years": 4,
+"Aged 85 years and over": 7,
+"Total": 187
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 48,
+"No central heating": 0,
+"Oil only": 12,
+"Other central heating only": 1,
+"Renewable energy only": 2,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 4,
+"Total: All households": 86,
+"Two or more types of central heating (including renewable energy)": 3,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 30,
+"Occupancy rating of bedrooms: +2 or more": 43,
+"Occupancy rating of bedrooms: -1": 3,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 11,
+"Total: All households": 87
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 76,
+"Owned: Owns outright": 55,
+"Owned: Owns with a mortgage or loan": 21,
+"Owns with a mortgage or loan or shared ownership": 21,
+"Private rented": 9,
+"Private rented or lives rent free": 9,
+"Private rented: Other private rented": 3,
+"Private rented: Private landlord or letting agency": 6,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 2,
+"Social rented: Other social rented": 1,
+"Social rented: Rents from council or Local Authority": 1,
+"Total: All households": 87
 }
 },
 "E00065775": {
@@ -49727,6 +50615,80 @@
 "Total: All households": 127
 }
 },
+"E00066014": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 9,
+"Detached": 62,
+"In a commercial building, for example, in an office building, hotel or over a shop": 1,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 7,
+"Terraced": 0,
+"Total": 79
+},
+"age": {
+"Aged 10 to 14 years": 6,
+"Aged 15 to 19 years": 6,
+"Aged 20 to 24 years": 10,
+"Aged 25 to 29 years": 2,
+"Aged 30 to 34 years": 10,
+"Aged 35 to 39 years": 10,
+"Aged 4 years and under": 4,
+"Aged 40 to 44 years": 6,
+"Aged 45 to 49 years": 10,
+"Aged 5 to 9 years": 8,
+"Aged 50 to 54 years": 8,
+"Aged 55 to 59 years": 24,
+"Aged 60 to 64 years": 28,
+"Aged 65 to 69 years": 17,
+"Aged 70 to 74 years": 12,
+"Aged 75 to 79 years": 12,
+"Aged 80 to 84 years": 9,
+"Aged 85 years and over": 6,
+"Total": 188
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 6,
+"Mains gas only": 18,
+"No central heating": 2,
+"Oil only": 28,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 2,
+"Tank or bottled gas only": 11,
+"Total: All households": 84,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 14,
+"Wood only": 2
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 22,
+"Occupancy rating of bedrooms: +2 or more": 48,
+"Occupancy rating of bedrooms: -1": 3,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 10,
+"Total: All households": 83
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 73,
+"Owned: Owns outright": 58,
+"Owned: Owns with a mortgage or loan": 15,
+"Owns with a mortgage or loan or shared ownership": 15,
+"Private rented": 7,
+"Private rented or lives rent free": 7,
+"Private rented: Other private rented": 4,
+"Private rented: Private landlord or letting agency": 3,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 0,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 80
+}
+},
 "E00066015": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -50021,6 +50983,80 @@
 "Social rented: Other social rented": 1,
 "Social rented: Rents from council or Local Authority": 3,
 "Total: All households": 124
+}
+},
+"E00066020": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 33,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 57,
+"Terraced": 0,
+"Total": 90
+},
+"age": {
+"Aged 10 to 14 years": 11,
+"Aged 15 to 19 years": 17,
+"Aged 20 to 24 years": 6,
+"Aged 25 to 29 years": 4,
+"Aged 30 to 34 years": 15,
+"Aged 35 to 39 years": 15,
+"Aged 4 years and under": 10,
+"Aged 40 to 44 years": 17,
+"Aged 45 to 49 years": 15,
+"Aged 5 to 9 years": 7,
+"Aged 50 to 54 years": 21,
+"Aged 55 to 59 years": 12,
+"Aged 60 to 64 years": 26,
+"Aged 65 to 69 years": 14,
+"Aged 70 to 74 years": 17,
+"Aged 75 to 79 years": 8,
+"Aged 80 to 84 years": 3,
+"Aged 85 years and over": 1,
+"Total": 219
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 13,
+"No central heating": 2,
+"Oil only": 36,
+"Other central heating only": 2,
+"Renewable energy only": 0,
+"Solid fuel only": 3,
+"Tank or bottled gas only": 14,
+"Total: All households": 90,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 16,
+"Wood only": 2
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 24,
+"Occupancy rating of bedrooms: +2 or more": 59,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 8,
+"Total: All households": 91
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 57,
+"Owned: Owns outright": 28,
+"Owned: Owns with a mortgage or loan": 29,
+"Owns with a mortgage or loan or shared ownership": 29,
+"Private rented": 32,
+"Private rented or lives rent free": 32,
+"Private rented: Other private rented": 9,
+"Private rented: Private landlord or letting agency": 23,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 2,
+"Social rented: Other social rented": 2,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 91
 }
 },
 "E00066021": {
@@ -53386,6 +54422,21 @@
 "Aged 85 years and over": 5,
 "Total": 277
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 117,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 2,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 127,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 6,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 46,
 "Occupancy rating of bedrooms: +2 or more": 69,
@@ -53444,6 +54495,21 @@
 "Aged 80 to 84 years": 14,
 "Aged 85 years and over": 10,
 "Total": 217
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 34,
+"Mains gas only": 73,
+"No central heating": 1,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 119,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 38,
@@ -53504,6 +54570,21 @@
 "Aged 85 years and over": 5,
 "Total": 342
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 119,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 134,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 1
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 45,
 "Occupancy rating of bedrooms: +2 or more": 51,
@@ -53562,6 +54643,21 @@
 "Aged 80 to 84 years": 9,
 "Aged 85 years and over": 12,
 "Total": 311
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 8,
+"Mains gas only": 112,
+"No central heating": 1,
+"Oil only": 2,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 2,
+"Total: All households": 138,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 53,
@@ -53622,6 +54718,21 @@
 "Aged 85 years and over": 7,
 "Total": 268
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 102,
+"No central heating": 3,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 118,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 54,
 "Occupancy rating of bedrooms: +2 or more": 32,
@@ -53680,6 +54791,21 @@
 "Aged 80 to 84 years": 10,
 "Aged 85 years and over": 10,
 "Total": 278
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 6,
+"Mains gas only": 107,
+"No central heating": 2,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 128,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 49,
@@ -53740,6 +54866,21 @@
 "Aged 85 years and over": 11,
 "Total": 272
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 4,
+"Mains gas only": 105,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 118,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 27,
 "Occupancy rating of bedrooms: +2 or more": 26,
@@ -53798,6 +54939,21 @@
 "Aged 80 to 84 years": 13,
 "Aged 85 years and over": 5,
 "Total": 289
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 110,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 124,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 36,
@@ -53858,6 +55014,21 @@
 "Aged 85 years and over": 7,
 "Total": 282
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 110,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 124,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 51,
 "Occupancy rating of bedrooms: +2 or more": 60,
@@ -53916,6 +55087,21 @@
 "Aged 80 to 84 years": 20,
 "Aged 85 years and over": 35,
 "Total": 516
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 173,
+"No central heating": 2,
+"Oil only": 0,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 204,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 24,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 35,
@@ -53976,6 +55162,21 @@
 "Aged 85 years and over": 10,
 "Total": 320
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 7,
+"Mains gas only": 141,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 162,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 13,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 76,
 "Occupancy rating of bedrooms: +2 or more": 38,
@@ -54034,6 +55235,21 @@
 "Aged 80 to 84 years": 4,
 "Aged 85 years and over": 15,
 "Total": 290
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 107,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 122,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 49,
@@ -54094,6 +55310,21 @@
 "Aged 85 years and over": 14,
 "Total": 209
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 100,
+"No central heating": 2,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 115,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 71,
 "Occupancy rating of bedrooms: +2 or more": 39,
@@ -54152,6 +55383,21 @@
 "Aged 80 to 84 years": 3,
 "Aged 85 years and over": 9,
 "Total": 338
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 5,
+"Mains gas only": 113,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 2,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 131,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 39,
@@ -54212,6 +55458,21 @@
 "Aged 85 years and over": 5,
 "Total": 291
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 115,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 3,
+"Renewable energy only": 0,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 0,
+"Total: All households": 125,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 4,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 40,
 "Occupancy rating of bedrooms: +2 or more": 49,
@@ -54270,6 +55531,21 @@
 "Aged 80 to 84 years": 19,
 "Aged 85 years and over": 12,
 "Total": 321
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 126,
+"No central heating": 1,
+"Oil only": 3,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 144,
+"Two or more types of central heating (including renewable energy)": 3,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 33,
@@ -54330,6 +55606,21 @@
 "Aged 85 years and over": 8,
 "Total": 293
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 104,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 108,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 3,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 30,
 "Occupancy rating of bedrooms: +2 or more": 66,
@@ -54388,6 +55679,21 @@
 "Aged 80 to 84 years": 10,
 "Aged 85 years and over": 3,
 "Total": 596
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 5,
+"Mains gas only": 213,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 3,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 242,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 20,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 93,
@@ -54448,6 +55754,21 @@
 "Aged 85 years and over": 7,
 "Total": 294
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 109,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 120,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 7,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 27,
 "Occupancy rating of bedrooms: +2 or more": 86,
@@ -54506,6 +55827,21 @@
 "Aged 80 to 84 years": 25,
 "Aged 85 years and over": 27,
 "Total": 364
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 104,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 0,
+"Total: All households": 122,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 14,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 16,
@@ -54566,6 +55902,21 @@
 "Aged 85 years and over": 17,
 "Total": 327
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 108,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 130,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 16,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 18,
 "Occupancy rating of bedrooms: +2 or more": 105,
@@ -54624,6 +55975,21 @@
 "Aged 80 to 84 years": 10,
 "Aged 85 years and over": 7,
 "Total": 348
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 119,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 135,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 35,
@@ -54684,6 +56050,21 @@
 "Aged 85 years and over": 16,
 "Total": 327
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 115,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 130,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 13,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 22,
 "Occupancy rating of bedrooms: +2 or more": 102,
@@ -54742,6 +56123,21 @@
 "Aged 80 to 84 years": 11,
 "Aged 85 years and over": 17,
 "Total": 301
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 123,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 131,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 7,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 29,
@@ -54802,6 +56198,21 @@
 "Aged 85 years and over": 14,
 "Total": 263
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 104,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 118,
+"Two or more types of central heating (including renewable energy)": 3,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 39,
 "Occupancy rating of bedrooms: +2 or more": 61,
@@ -54860,6 +56271,21 @@
 "Aged 80 to 84 years": 26,
 "Aged 85 years and over": 23,
 "Total": 222
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 106,
+"No central heating": 2,
+"Oil only": 4,
+"Other central heating only": 1,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 125,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 59,
@@ -54920,6 +56346,21 @@
 "Aged 85 years and over": 14,
 "Total": 309
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 123,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 138,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 53,
 "Occupancy rating of bedrooms: +2 or more": 77,
@@ -54978,6 +56419,21 @@
 "Aged 80 to 84 years": 17,
 "Aged 85 years and over": 10,
 "Total": 405
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 146,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 163,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 13,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 42,
@@ -55038,6 +56494,21 @@
 "Aged 85 years and over": 8,
 "Total": 308
 },
+"heating": {
+"District or communal heat networks only": 1,
+"Electric only": 3,
+"Mains gas only": 107,
+"No central heating": 0,
+"Oil only": 3,
+"Other central heating only": 0,
+"Renewable energy only": 3,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 130,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 26,
 "Occupancy rating of bedrooms: +2 or more": 98,
@@ -55096,6 +56567,21 @@
 "Aged 80 to 84 years": 13,
 "Aged 85 years and over": 22,
 "Total": 511
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 194,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 208,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 44,
@@ -55156,6 +56642,21 @@
 "Aged 85 years and over": 20,
 "Total": 418
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 43,
+"Mains gas only": 132,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 182,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 5,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 48,
 "Occupancy rating of bedrooms: +2 or more": 92,
@@ -55214,6 +56715,21 @@
 "Aged 80 to 84 years": 8,
 "Aged 85 years and over": 6,
 "Total": 336
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 104,
+"No central heating": 1,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 116,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 4,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 28,
@@ -55274,6 +56790,21 @@
 "Aged 85 years and over": 26,
 "Total": 281
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 7,
+"Mains gas only": 99,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 117,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 46,
 "Occupancy rating of bedrooms: +2 or more": 62,
@@ -55332,6 +56863,21 @@
 "Aged 80 to 84 years": 13,
 "Aged 85 years and over": 6,
 "Total": 335
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 109,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 128,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 32,
@@ -55392,6 +56938,21 @@
 "Aged 85 years and over": 10,
 "Total": 266
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 109,
+"No central heating": 1,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 128,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 33,
 "Occupancy rating of bedrooms: +2 or more": 88,
@@ -55450,6 +57011,21 @@
 "Aged 80 to 84 years": 17,
 "Aged 85 years and over": 41,
 "Total": 324
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 126,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 139,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 44,
@@ -55510,6 +57086,21 @@
 "Aged 85 years and over": 28,
 "Total": 235
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 112,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 124,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 60,
 "Occupancy rating of bedrooms: +2 or more": 53,
@@ -55568,6 +57159,21 @@
 "Aged 80 to 84 years": 19,
 "Aged 85 years and over": 9,
 "Total": 308
+},
+"heating": {
+"District or communal heat networks only": 1,
+"Electric only": 2,
+"Mains gas only": 126,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 0,
+"Total: All households": 142,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 66,
@@ -55628,6 +57234,21 @@
 "Aged 85 years and over": 24,
 "Total": 287
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 129,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 138,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 6,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 62,
 "Occupancy rating of bedrooms: +2 or more": 69,
@@ -55686,6 +57307,21 @@
 "Aged 80 to 84 years": 13,
 "Aged 85 years and over": 3,
 "Total": 353
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 14,
+"Mains gas only": 118,
+"No central heating": 3,
+"Oil only": 1,
+"Other central heating only": 2,
+"Renewable energy only": 2,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 149,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 60,
@@ -55746,6 +57382,21 @@
 "Aged 85 years and over": 20,
 "Total": 286
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 126,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 137,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 70,
 "Occupancy rating of bedrooms: +2 or more": 49,
@@ -55804,6 +57455,21 @@
 "Aged 80 to 84 years": 8,
 "Aged 85 years and over": 4,
 "Total": 302
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 109,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 123,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 39,
@@ -55864,6 +57530,21 @@
 "Aged 85 years and over": 10,
 "Total": 233
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 103,
+"No central heating": 5,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 117,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 6,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 52,
 "Occupancy rating of bedrooms: +2 or more": 39,
@@ -55922,6 +57603,21 @@
 "Aged 80 to 84 years": 12,
 "Aged 85 years and over": 5,
 "Total": 277
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 122,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 137,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 62,
@@ -55982,6 +57678,21 @@
 "Aged 85 years and over": 23,
 "Total": 229
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 106,
+"No central heating": 1,
+"Oil only": 3,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 122,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 74,
 "Occupancy rating of bedrooms: +2 or more": 39,
@@ -56040,6 +57751,21 @@
 "Aged 80 to 84 years": 31,
 "Aged 85 years and over": 24,
 "Total": 268
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 130,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 150,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 16,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 74,
@@ -56100,6 +57826,21 @@
 "Aged 85 years and over": 13,
 "Total": 290
 },
+"heating": {
+"District or communal heat networks only": 1,
+"Electric only": 4,
+"Mains gas only": 115,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 136,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 13,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 52,
 "Occupancy rating of bedrooms: +2 or more": 65,
@@ -56158,6 +57899,21 @@
 "Aged 80 to 84 years": 16,
 "Aged 85 years and over": 10,
 "Total": 280
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 123,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 2,
+"Total: All households": 134,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 6,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 71,
@@ -56218,6 +57974,21 @@
 "Aged 85 years and over": 2,
 "Total": 267
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 97,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 113,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 14,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 28,
 "Occupancy rating of bedrooms: +2 or more": 59,
@@ -56276,6 +58047,21 @@
 "Aged 80 to 84 years": 14,
 "Aged 85 years and over": 9,
 "Total": 336
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 120,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 138,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 59,
@@ -56336,6 +58122,21 @@
 "Aged 85 years and over": 5,
 "Total": 197
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 4,
+"Mains gas only": 101,
+"No central heating": 3,
+"Oil only": 0,
+"Other central heating only": 2,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 114,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 4,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 43,
 "Occupancy rating of bedrooms: +2 or more": 27,
@@ -56394,6 +58195,21 @@
 "Aged 80 to 84 years": 20,
 "Aged 85 years and over": 42,
 "Total": 274
+},
+"heating": {
+"District or communal heat networks only": 1,
+"Electric only": 4,
+"Mains gas only": 112,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 126,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 61,
@@ -56454,6 +58270,21 @@
 "Aged 85 years and over": 5,
 "Total": 351
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 111,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 129,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 46,
 "Occupancy rating of bedrooms: +2 or more": 72,
@@ -56512,6 +58343,21 @@
 "Aged 80 to 84 years": 17,
 "Aged 85 years and over": 4,
 "Total": 296
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 6,
+"Mains gas only": 110,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 120,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 4,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 40,
@@ -56572,6 +58418,21 @@
 "Aged 85 years and over": 12,
 "Total": 234
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 28,
+"Mains gas only": 85,
+"No central heating": 6,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 125,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 5,
+"Wood only": 1
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 33,
 "Occupancy rating of bedrooms: +2 or more": 43,
@@ -56630,6 +58491,21 @@
 "Aged 80 to 84 years": 10,
 "Aged 85 years and over": 9,
 "Total": 314
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 123,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 132,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 4,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 43,
@@ -56690,6 +58566,21 @@
 "Aged 85 years and over": 11,
 "Total": 290
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 106,
+"No central heating": 0,
+"Oil only": 1,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 120,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 49,
 "Occupancy rating of bedrooms: +2 or more": 62,
@@ -56748,6 +58639,21 @@
 "Aged 80 to 84 years": 5,
 "Aged 85 years and over": 11,
 "Total": 295
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 11,
+"Mains gas only": 109,
+"No central heating": 1,
+"Oil only": 1,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 134,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 46,
@@ -56808,6 +58714,21 @@
 "Aged 85 years and over": 13,
 "Total": 227
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 15,
+"Mains gas only": 84,
+"No central heating": 1,
+"Oil only": 1,
+"Other central heating only": 3,
+"Renewable energy only": 0,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 0,
+"Total: All households": 110,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 5,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 54,
 "Occupancy rating of bedrooms: +2 or more": 40,
@@ -56866,6 +58787,21 @@
 "Aged 80 to 84 years": 3,
 "Aged 85 years and over": 3,
 "Total": 233
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 5,
+"Mains gas only": 90,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 0,
+"Total: All households": 109,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 12,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 48,
@@ -56926,6 +58862,21 @@
 "Aged 85 years and over": 10,
 "Total": 223
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 107,
+"No central heating": 0,
+"Oil only": 0,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 0,
+"Total: All households": 121,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 66,
 "Occupancy rating of bedrooms: +2 or more": 25,
@@ -56984,6 +58935,21 @@
 "Aged 80 to 84 years": 8,
 "Aged 85 years and over": 8,
 "Total": 226
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 64,
+"No central heating": 1,
+"Oil only": 18,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 3,
+"Total: All households": 98,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 2
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 21,
@@ -57044,6 +59010,21 @@
 "Aged 85 years and over": 20,
 "Total": 258
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 11,
+"No central heating": 1,
+"Oil only": 56,
+"Other central heating only": 0,
+"Renewable energy only": 5,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 10,
+"Total: All households": 107,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 17,
+"Wood only": 2
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 28,
 "Occupancy rating of bedrooms: +2 or more": 71,
@@ -57068,6 +59049,80 @@
 "Social rented: Other social rented": 0,
 "Social rented: Rents from council or Local Authority": 3,
 "Total: All households": 107
+}
+},
+"E00066198": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 100,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 1,
+"Semi-detached": 16,
+"Terraced": 5,
+"Total": 122
+},
+"age": {
+"Aged 10 to 14 years": 20,
+"Aged 15 to 19 years": 25,
+"Aged 20 to 24 years": 20,
+"Aged 25 to 29 years": 10,
+"Aged 30 to 34 years": 8,
+"Aged 35 to 39 years": 10,
+"Aged 4 years and under": 12,
+"Aged 40 to 44 years": 17,
+"Aged 45 to 49 years": 24,
+"Aged 5 to 9 years": 11,
+"Aged 50 to 54 years": 27,
+"Aged 55 to 59 years": 29,
+"Aged 60 to 64 years": 27,
+"Aged 65 to 69 years": 19,
+"Aged 70 to 74 years": 19,
+"Aged 75 to 79 years": 18,
+"Aged 80 to 84 years": 10,
+"Aged 85 years and over": 3,
+"Total": 309
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 7,
+"Mains gas only": 10,
+"No central heating": 1,
+"Oil only": 71,
+"Other central heating only": 1,
+"Renewable energy only": 6,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 8,
+"Total: All households": 126,
+"Two or more types of central heating (including renewable energy)": 4,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 2
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 27,
+"Occupancy rating of bedrooms: +2 or more": 84,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 12,
+"Total: All households": 123
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 101,
+"Owned: Owns outright": 69,
+"Owned: Owns with a mortgage or loan": 32,
+"Owns with a mortgage or loan or shared ownership": 32,
+"Private rented": 19,
+"Private rented or lives rent free": 19,
+"Private rented: Other private rented": 3,
+"Private rented: Private landlord or letting agency": 16,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 3,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 3,
+"Total: All households": 123
 }
 },
 "E00066202": {
@@ -57102,6 +59157,21 @@
 "Aged 80 to 84 years": 5,
 "Aged 85 years and over": 5,
 "Total": 293
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 8,
+"No central heating": 2,
+"Oil only": 59,
+"Other central heating only": 0,
+"Renewable energy only": 8,
+"Solid fuel only": 4,
+"Tank or bottled gas only": 9,
+"Total: All households": 123,
+"Two or more types of central heating (including renewable energy)": 3,
+"Two or more types of central heating (not including renewable energy)": 28,
+"Wood only": 2
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 30,
@@ -57162,6 +59232,21 @@
 "Aged 85 years and over": 6,
 "Total": 182
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 14,
+"Mains gas only": 12,
+"No central heating": 3,
+"Oil only": 29,
+"Other central heating only": 0,
+"Renewable energy only": 3,
+"Solid fuel only": 4,
+"Tank or bottled gas only": 5,
+"Total: All households": 81,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 1
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 37,
 "Occupancy rating of bedrooms: +2 or more": 31,
@@ -57220,6 +59305,21 @@
 "Aged 80 to 84 years": 9,
 "Aged 85 years and over": 7,
 "Total": 416
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 7,
+"Mains gas only": 8,
+"No central heating": 3,
+"Oil only": 73,
+"Other central heating only": 2,
+"Renewable energy only": 13,
+"Solid fuel only": 6,
+"Tank or bottled gas only": 39,
+"Total: All households": 186,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 28,
+"Wood only": 5
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 46,
@@ -57280,6 +59380,21 @@
 "Aged 85 years and over": 4,
 "Total": 328
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 11,
+"Mains gas only": 10,
+"No central heating": 2,
+"Oil only": 71,
+"Other central heating only": 3,
+"Renewable energy only": 3,
+"Solid fuel only": 10,
+"Tank or bottled gas only": 13,
+"Total: All households": 141,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 18,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 42,
 "Occupancy rating of bedrooms: +2 or more": 80,
@@ -57338,6 +59453,21 @@
 "Aged 80 to 84 years": 6,
 "Aged 85 years and over": 5,
 "Total": 233
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 7,
+"Mains gas only": 15,
+"No central heating": 1,
+"Oil only": 47,
+"Other central heating only": 1,
+"Renewable energy only": 7,
+"Solid fuel only": 2,
+"Tank or bottled gas only": 9,
+"Total: All households": 106,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 26,
@@ -57398,6 +59528,21 @@
 "Aged 85 years and over": 4,
 "Total": 152
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 15,
+"No central heating": 1,
+"Oil only": 31,
+"Other central heating only": 0,
+"Renewable energy only": 3,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 3,
+"Total: All households": 64,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 10,
 "Occupancy rating of bedrooms: +2 or more": 49,
@@ -57456,6 +59601,21 @@
 "Aged 80 to 84 years": 9,
 "Aged 85 years and over": 5,
 "Total": 199
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 4,
+"Mains gas only": 51,
+"No central heating": 0,
+"Oil only": 15,
+"Other central heating only": 0,
+"Renewable energy only": 3,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 2,
+"Total: All households": 84,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 8,
+"Wood only": 1
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 22,
@@ -57516,6 +59676,21 @@
 "Aged 85 years and over": 6,
 "Total": 311
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 8,
+"Mains gas only": 5,
+"No central heating": 2,
+"Oil only": 62,
+"Other central heating only": 1,
+"Renewable energy only": 6,
+"Solid fuel only": 2,
+"Tank or bottled gas only": 17,
+"Total: All households": 134,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 27,
+"Wood only": 3
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 44,
 "Occupancy rating of bedrooms: +2 or more": 78,
@@ -57574,6 +59749,21 @@
 "Aged 80 to 84 years": 1,
 "Aged 85 years and over": 2,
 "Total": 156
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 5,
+"Mains gas only": 3,
+"No central heating": 4,
+"Oil only": 39,
+"Other central heating only": 0,
+"Renewable energy only": 0,
+"Solid fuel only": 4,
+"Tank or bottled gas only": 3,
+"Total: All households": 74,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 14,
+"Wood only": 2
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 26,
@@ -57634,6 +59824,21 @@
 "Aged 85 years and over": 17,
 "Total": 516
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 12,
+"No central heating": 0,
+"Oil only": 106,
+"Other central heating only": 2,
+"Renewable energy only": 12,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 37,
+"Total: All households": 202,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 26,
+"Wood only": 5
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 53,
 "Occupancy rating of bedrooms: +2 or more": 136,
@@ -57692,6 +59897,21 @@
 "Aged 80 to 84 years": 10,
 "Aged 85 years and over": 7,
 "Total": 346
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 17,
+"Mains gas only": 7,
+"No central heating": 2,
+"Oil only": 67,
+"Other central heating only": 1,
+"Renewable energy only": 8,
+"Solid fuel only": 4,
+"Tank or bottled gas only": 14,
+"Total: All households": 145,
+"Two or more types of central heating (including renewable energy)": 6,
+"Two or more types of central heating (not including renewable energy)": 16,
+"Wood only": 3
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 45,
@@ -57752,6 +59972,21 @@
 "Aged 85 years and over": 7,
 "Total": 221
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 1,
+"Mains gas only": 9,
+"No central heating": 1,
+"Oil only": 57,
+"Other central heating only": 0,
+"Renewable energy only": 3,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 7,
+"Total: All households": 98,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 18,
+"Wood only": 0
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 27,
 "Occupancy rating of bedrooms: +2 or more": 62,
@@ -57810,6 +60045,21 @@
 "Aged 80 to 84 years": 9,
 "Aged 85 years and over": 6,
 "Total": 320
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 12,
+"Mains gas only": 7,
+"No central heating": 3,
+"Oil only": 60,
+"Other central heating only": 5,
+"Renewable energy only": 11,
+"Solid fuel only": 7,
+"Tank or bottled gas only": 4,
+"Total: All households": 135,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 21,
+"Wood only": 4
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 52,
@@ -57870,6 +60120,21 @@
 "Aged 85 years and over": 4,
 "Total": 258
 },
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 8,
+"No central heating": 1,
+"Oil only": 56,
+"Other central heating only": 0,
+"Renewable energy only": 5,
+"Solid fuel only": 2,
+"Tank or bottled gas only": 14,
+"Total: All households": 99,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 1
+},
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 31,
 "Occupancy rating of bedrooms: +2 or more": 58,
@@ -57894,6 +60159,80 @@
 "Social rented: Other social rented": 5,
 "Social rented: Rents from council or Local Authority": 3,
 "Total: All households": 97
+}
+},
+"E00066236": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 33,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 16,
+"Terraced": 5,
+"Total": 54
+},
+"age": {
+"Aged 10 to 14 years": 7,
+"Aged 15 to 19 years": 12,
+"Aged 20 to 24 years": 4,
+"Aged 25 to 29 years": 6,
+"Aged 30 to 34 years": 6,
+"Aged 35 to 39 years": 4,
+"Aged 4 years and under": 5,
+"Aged 40 to 44 years": 9,
+"Aged 45 to 49 years": 10,
+"Aged 5 to 9 years": 4,
+"Aged 50 to 54 years": 19,
+"Aged 55 to 59 years": 8,
+"Aged 60 to 64 years": 10,
+"Aged 65 to 69 years": 8,
+"Aged 70 to 74 years": 11,
+"Aged 75 to 79 years": 4,
+"Aged 80 to 84 years": 2,
+"Aged 85 years and over": 1,
+"Total": 130
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 3,
+"Mains gas only": 7,
+"No central heating": 0,
+"Oil only": 23,
+"Other central heating only": 0,
+"Renewable energy only": 2,
+"Solid fuel only": 3,
+"Tank or bottled gas only": 4,
+"Total: All households": 51,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 18,
+"Occupancy rating of bedrooms: +2 or more": 33,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 2,
+"Total: All households": 53
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 32,
+"Owned: Owns outright": 19,
+"Owned: Owns with a mortgage or loan": 13,
+"Owns with a mortgage or loan or shared ownership": 13,
+"Private rented": 22,
+"Private rented or lives rent free": 22,
+"Private rented: Other private rented": 5,
+"Private rented: Private landlord or letting agency": 17,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 0,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 54
 }
 },
 "E00066237": {
@@ -57928,6 +60267,21 @@
 "Aged 80 to 84 years": 13,
 "Aged 85 years and over": 8,
 "Total": 267
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 12,
+"Mains gas only": 11,
+"No central heating": 3,
+"Oil only": 45,
+"Other central heating only": 1,
+"Renewable energy only": 9,
+"Solid fuel only": 4,
+"Tank or bottled gas only": 16,
+"Total: All households": 119,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 17,
+"Wood only": 0
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 29,
@@ -57987,6 +60341,21 @@
 "Aged 80 to 84 years": 11,
 "Aged 85 years and over": 8,
 "Total": 325
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 9,
+"No central heating": 0,
+"Oil only": 77,
+"Other central heating only": 0,
+"Renewable energy only": 6,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 20,
+"Total: All households": 133,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 2
 },
 "occupancy": {
 "Occupancy rating of bedrooms: +1": 41,
@@ -101600,6 +103969,80 @@
 "Total: All households": 176
 }
 },
+"E00067135": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 2,
+"Detached": 70,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 10,
+"Terraced": 0,
+"Total": 82
+},
+"age": {
+"Aged 10 to 14 years": 14,
+"Aged 15 to 19 years": 12,
+"Aged 20 to 24 years": 9,
+"Aged 25 to 29 years": 9,
+"Aged 30 to 34 years": 9,
+"Aged 35 to 39 years": 9,
+"Aged 4 years and under": 6,
+"Aged 40 to 44 years": 14,
+"Aged 45 to 49 years": 10,
+"Aged 5 to 9 years": 9,
+"Aged 50 to 54 years": 22,
+"Aged 55 to 59 years": 14,
+"Aged 60 to 64 years": 13,
+"Aged 65 to 69 years": 20,
+"Aged 70 to 74 years": 19,
+"Aged 75 to 79 years": 10,
+"Aged 80 to 84 years": 5,
+"Aged 85 years and over": 1,
+"Total": 205
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 0,
+"Mains gas only": 37,
+"No central heating": 2,
+"Oil only": 23,
+"Other central heating only": 0,
+"Renewable energy only": 2,
+"Solid fuel only": 2,
+"Tank or bottled gas only": 4,
+"Total: All households": 83,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 2
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 22,
+"Occupancy rating of bedrooms: +2 or more": 51,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 1,
+"Occupancy rating of bedrooms: 0": 8,
+"Total: All households": 82
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 68,
+"Owned: Owns outright": 47,
+"Owned: Owns with a mortgage or loan": 21,
+"Owns with a mortgage or loan or shared ownership": 21,
+"Private rented": 10,
+"Private rented or lives rent free": 10,
+"Private rented: Other private rented": 2,
+"Private rented: Private landlord or letting agency": 8,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 2,
+"Social rented: Other social rented": 2,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 80
+}
+},
 "E00067136": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -109074,6 +111517,154 @@
 "Total: All households": 131
 }
 },
+"E00067241": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 34,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 8,
+"Terraced": 0,
+"Total": 42
+},
+"age": {
+"Aged 10 to 14 years": 3,
+"Aged 15 to 19 years": 10,
+"Aged 20 to 24 years": 6,
+"Aged 25 to 29 years": 3,
+"Aged 30 to 34 years": 6,
+"Aged 35 to 39 years": 4,
+"Aged 4 years and under": 0,
+"Aged 40 to 44 years": 3,
+"Aged 45 to 49 years": 9,
+"Aged 5 to 9 years": 4,
+"Aged 50 to 54 years": 14,
+"Aged 55 to 59 years": 11,
+"Aged 60 to 64 years": 9,
+"Aged 65 to 69 years": 7,
+"Aged 70 to 74 years": 5,
+"Aged 75 to 79 years": 6,
+"Aged 80 to 84 years": 8,
+"Aged 85 years and over": 2,
+"Total": 110
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 13,
+"No central heating": 0,
+"Oil only": 23,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 1,
+"Tank or bottled gas only": 0,
+"Total: All households": 44,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 3,
+"Wood only": 1
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 14,
+"Occupancy rating of bedrooms: +2 or more": 24,
+"Occupancy rating of bedrooms: -1": 3,
+"Occupancy rating of bedrooms: -2 or less": 1,
+"Occupancy rating of bedrooms: 0": 1,
+"Total: All households": 43
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 30,
+"Owned: Owns outright": 23,
+"Owned: Owns with a mortgage or loan": 7,
+"Owns with a mortgage or loan or shared ownership": 7,
+"Private rented": 9,
+"Private rented or lives rent free": 9,
+"Private rented: Other private rented": 6,
+"Private rented: Private landlord or letting agency": 3,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 1,
+"Social rented: Other social rented": 1,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 40
+}
+},
+"E00067250": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 28,
+"In a commercial building, for example, in an office building, hotel or over a shop": 1,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 9,
+"Terraced": 4,
+"Total": 42
+},
+"age": {
+"Aged 10 to 14 years": 7,
+"Aged 15 to 19 years": 6,
+"Aged 20 to 24 years": 7,
+"Aged 25 to 29 years": 4,
+"Aged 30 to 34 years": 5,
+"Aged 35 to 39 years": 8,
+"Aged 4 years and under": 1,
+"Aged 40 to 44 years": 3,
+"Aged 45 to 49 years": 11,
+"Aged 5 to 9 years": 1,
+"Aged 50 to 54 years": 13,
+"Aged 55 to 59 years": 12,
+"Aged 60 to 64 years": 9,
+"Aged 65 to 69 years": 10,
+"Aged 70 to 74 years": 7,
+"Aged 75 to 79 years": 3,
+"Aged 80 to 84 years": 0,
+"Aged 85 years and over": 0,
+"Total": 107
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 2,
+"Mains gas only": 15,
+"No central heating": 0,
+"Oil only": 12,
+"Other central heating only": 1,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 4,
+"Total: All households": 43,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 5,
+"Wood only": 2
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 14,
+"Occupancy rating of bedrooms: +2 or more": 23,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 5,
+"Total: All households": 42
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 30,
+"Owned: Owns outright": 15,
+"Owned: Owns with a mortgage or loan": 15,
+"Owns with a mortgage or loan or shared ownership": 15,
+"Private rented": 8,
+"Private rented or lives rent free": 8,
+"Private rented: Other private rented": 0,
+"Private rented: Private landlord or letting agency": 8,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 2,
+"Social rented: Other social rented": 2,
+"Social rented: Rents from council or Local Authority": 0,
+"Total: All households": 40
+}
+},
 "E00067251": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 1,
@@ -113364,6 +115955,80 @@
 "Social rented: Other social rented": 5,
 "Social rented: Rents from council or Local Authority": 2,
 "Total: All households": 211
+}
+},
+"E00170745": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 0,
+"In a commercial building, for example, in an office building, hotel or over a shop": 14,
+"In a purpose-built block of flats or tenement": 133,
+"Part of a converted or shared house, including bedsits": 3,
+"Part of another converted building, for example, former school, church or warehouse": 8,
+"Semi-detached": 2,
+"Terraced": 1,
+"Total": 161
+},
+"age": {
+"Aged 10 to 14 years": 2,
+"Aged 15 to 19 years": 8,
+"Aged 20 to 24 years": 27,
+"Aged 25 to 29 years": 52,
+"Aged 30 to 34 years": 15,
+"Aged 35 to 39 years": 16,
+"Aged 4 years and under": 0,
+"Aged 40 to 44 years": 6,
+"Aged 45 to 49 years": 5,
+"Aged 5 to 9 years": 1,
+"Aged 50 to 54 years": 7,
+"Aged 55 to 59 years": 44,
+"Aged 60 to 64 years": 3,
+"Aged 65 to 69 years": 6,
+"Aged 70 to 74 years": 5,
+"Aged 75 to 79 years": 4,
+"Aged 80 to 84 years": 1,
+"Aged 85 years and over": 0,
+"Total": 202
+},
+"heating": {
+"District or communal heat networks only": 2,
+"Electric only": 135,
+"Mains gas only": 8,
+"No central heating": 10,
+"Oil only": 1,
+"Other central heating only": 3,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 160,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 0,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 102,
+"Occupancy rating of bedrooms: +2 or more": 2,
+"Occupancy rating of bedrooms: -1": 1,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 53,
+"Total: All households": 158
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 48,
+"Owned: Owns outright": 13,
+"Owned: Owns with a mortgage or loan": 35,
+"Owns with a mortgage or loan or shared ownership": 36,
+"Private rented": 90,
+"Private rented or lives rent free": 90,
+"Private rented: Other private rented": 5,
+"Private rented: Private landlord or letting agency": 85,
+"Shared ownership": 1,
+"Shared ownership: Shared ownership": 1,
+"Social rented": 19,
+"Social rented: Other social rented": 17,
+"Social rented: Rents from council or Local Authority": 2,
+"Total: All households": 158
 }
 },
 "E00170747": {
@@ -117806,6 +120471,80 @@
 "Total: All households": 144
 }
 },
+"E00185489": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 44,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 47,
+"Terraced": 4,
+"Total": 95
+},
+"age": {
+"Aged 10 to 14 years": 7,
+"Aged 15 to 19 years": 9,
+"Aged 20 to 24 years": 12,
+"Aged 25 to 29 years": 6,
+"Aged 30 to 34 years": 10,
+"Aged 35 to 39 years": 9,
+"Aged 4 years and under": 3,
+"Aged 40 to 44 years": 7,
+"Aged 45 to 49 years": 16,
+"Aged 5 to 9 years": 13,
+"Aged 50 to 54 years": 23,
+"Aged 55 to 59 years": 18,
+"Aged 60 to 64 years": 18,
+"Aged 65 to 69 years": 19,
+"Aged 70 to 74 years": 12,
+"Aged 75 to 79 years": 13,
+"Aged 80 to 84 years": 5,
+"Aged 85 years and over": 1,
+"Total": 201
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 5,
+"Mains gas only": 57,
+"No central heating": 1,
+"Oil only": 16,
+"Other central heating only": 0,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 5,
+"Total: All households": 95,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 31,
+"Occupancy rating of bedrooms: +2 or more": 46,
+"Occupancy rating of bedrooms: -1": 1,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 17,
+"Total: All households": 95
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 82,
+"Owned: Owns outright": 52,
+"Owned: Owns with a mortgage or loan": 30,
+"Owns with a mortgage or loan or shared ownership": 31,
+"Private rented": 4,
+"Private rented or lives rent free": 4,
+"Private rented: Other private rented": 1,
+"Private rented: Private landlord or letting agency": 3,
+"Shared ownership": 1,
+"Shared ownership: Shared ownership": 1,
+"Social rented": 7,
+"Social rented: Other social rented": 1,
+"Social rented: Rents from council or Local Authority": 6,
+"Total: All households": 94
+}
+},
 "E00185492": {
 "accommodation": {
 "A caravan or other mobile or temporary structure": 0,
@@ -117952,6 +120691,80 @@
 "Social rented: Other social rented": 2,
 "Social rented: Rents from council or Local Authority": 3,
 "Total: All households": 164
+}
+},
+"E00185508": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 29,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 0,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 15,
+"Terraced": 27,
+"Total": 71
+},
+"age": {
+"Aged 10 to 14 years": 13,
+"Aged 15 to 19 years": 12,
+"Aged 20 to 24 years": 92,
+"Aged 25 to 29 years": 162,
+"Aged 30 to 34 years": 184,
+"Aged 35 to 39 years": 147,
+"Aged 4 years and under": 7,
+"Aged 40 to 44 years": 113,
+"Aged 45 to 49 years": 90,
+"Aged 5 to 9 years": 5,
+"Aged 50 to 54 years": 55,
+"Aged 55 to 59 years": 42,
+"Aged 60 to 64 years": 26,
+"Aged 65 to 69 years": 14,
+"Aged 70 to 74 years": 16,
+"Aged 75 to 79 years": 6,
+"Aged 80 to 84 years": 4,
+"Aged 85 years and over": 4,
+"Total": 992
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 4,
+"Mains gas only": 28,
+"No central heating": 0,
+"Oil only": 16,
+"Other central heating only": 0,
+"Renewable energy only": 3,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 6,
+"Total: All households": 70,
+"Two or more types of central heating (including renewable energy)": 2,
+"Two or more types of central heating (not including renewable energy)": 11,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 14,
+"Occupancy rating of bedrooms: +2 or more": 49,
+"Occupancy rating of bedrooms: -1": 0,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 8,
+"Total: All households": 71
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 60,
+"Owned: Owns outright": 41,
+"Owned: Owns with a mortgage or loan": 19,
+"Owns with a mortgage or loan or shared ownership": 20,
+"Private rented": 8,
+"Private rented or lives rent free": 8,
+"Private rented: Other private rented": 2,
+"Private rented: Private landlord or letting agency": 6,
+"Shared ownership": 1,
+"Shared ownership: Shared ownership": 1,
+"Social rented": 3,
+"Social rented: Other social rented": 0,
+"Social rented: Rents from council or Local Authority": 3,
+"Total: All households": 72
 }
 },
 "E00185518": {
@@ -118470,6 +121283,80 @@
 "Social rented: Other social rented": 0,
 "Social rented: Rents from council or Local Authority": 0,
 "Total: All households": 55
+}
+},
+"E00185543": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 150,
+"In a commercial building, for example, in an office building, hotel or over a shop": 0,
+"In a purpose-built block of flats or tenement": 2,
+"Part of a converted or shared house, including bedsits": 0,
+"Part of another converted building, for example, former school, church or warehouse": 0,
+"Semi-detached": 26,
+"Terraced": 8,
+"Total": 186
+},
+"age": {
+"Aged 10 to 14 years": 24,
+"Aged 15 to 19 years": 17,
+"Aged 20 to 24 years": 19,
+"Aged 25 to 29 years": 47,
+"Aged 30 to 34 years": 47,
+"Aged 35 to 39 years": 34,
+"Aged 4 years and under": 40,
+"Aged 40 to 44 years": 24,
+"Aged 45 to 49 years": 38,
+"Aged 5 to 9 years": 31,
+"Aged 50 to 54 years": 32,
+"Aged 55 to 59 years": 33,
+"Aged 60 to 64 years": 18,
+"Aged 65 to 69 years": 20,
+"Aged 70 to 74 years": 20,
+"Aged 75 to 79 years": 9,
+"Aged 80 to 84 years": 6,
+"Aged 85 years and over": 4,
+"Total": 463
+},
+"heating": {
+"District or communal heat networks only": 0,
+"Electric only": 7,
+"Mains gas only": 154,
+"No central heating": 0,
+"Oil only": 2,
+"Other central heating only": 0,
+"Renewable energy only": 2,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 3,
+"Total: All households": 184,
+"Two or more types of central heating (including renewable energy)": 0,
+"Two or more types of central heating (not including renewable energy)": 15,
+"Wood only": 1
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 30,
+"Occupancy rating of bedrooms: +2 or more": 145,
+"Occupancy rating of bedrooms: -1": 2,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 9,
+"Total: All households": 186
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 170,
+"Owned: Owns outright": 54,
+"Owned: Owns with a mortgage or loan": 116,
+"Owns with a mortgage or loan or shared ownership": 116,
+"Private rented": 11,
+"Private rented or lives rent free": 11,
+"Private rented: Other private rented": 2,
+"Private rented: Private landlord or letting agency": 9,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 5,
+"Social rented: Other social rented": 3,
+"Social rented: Rents from council or Local Authority": 2,
+"Total: All households": 186
 }
 },
 "E00185547": {
@@ -119950,6 +122837,80 @@
 "Social rented: Other social rented": 10,
 "Social rented: Rents from council or Local Authority": 4,
 "Total: All households": 58
+}
+},
+"E00189227": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 2,
+"In a commercial building, for example, in an office building, hotel or over a shop": 5,
+"In a purpose-built block of flats or tenement": 118,
+"Part of a converted or shared house, including bedsits": 5,
+"Part of another converted building, for example, former school, church or warehouse": 6,
+"Semi-detached": 8,
+"Terraced": 10,
+"Total": 154
+},
+"age": {
+"Aged 10 to 14 years": 4,
+"Aged 15 to 19 years": 8,
+"Aged 20 to 24 years": 18,
+"Aged 25 to 29 years": 23,
+"Aged 30 to 34 years": 9,
+"Aged 35 to 39 years": 12,
+"Aged 4 years and under": 6,
+"Aged 40 to 44 years": 7,
+"Aged 45 to 49 years": 8,
+"Aged 5 to 9 years": 6,
+"Aged 50 to 54 years": 9,
+"Aged 55 to 59 years": 12,
+"Aged 60 to 64 years": 13,
+"Aged 65 to 69 years": 17,
+"Aged 70 to 74 years": 23,
+"Aged 75 to 79 years": 17,
+"Aged 80 to 84 years": 6,
+"Aged 85 years and over": 9,
+"Total": 207
+},
+"heating": {
+"District or communal heat networks only": 1,
+"Electric only": 71,
+"Mains gas only": 67,
+"No central heating": 1,
+"Oil only": 0,
+"Other central heating only": 2,
+"Renewable energy only": 0,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 1,
+"Total: All households": 153,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 9,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 26,
+"Occupancy rating of bedrooms: +2 or more": 5,
+"Occupancy rating of bedrooms: -1": 2,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 120,
+"Total: All households": 153
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 4,
+"Owned: Owns outright": 3,
+"Owned: Owns with a mortgage or loan": 1,
+"Owns with a mortgage or loan or shared ownership": 1,
+"Private rented": 54,
+"Private rented or lives rent free": 54,
+"Private rented: Other private rented": 1,
+"Private rented: Private landlord or letting agency": 53,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 94,
+"Social rented: Other social rented": 86,
+"Social rented: Rents from council or Local Authority": 8,
+"Total: All households": 152
 }
 },
 "E00189228": {
@@ -122836,6 +125797,80 @@
 "Social rented: Other social rented": 17,
 "Social rented: Rents from council or Local Authority": 6,
 "Total: All households": 168
+}
+},
+"E00189317": {
+"accommodation": {
+"A caravan or other mobile or temporary structure": 0,
+"Detached": 2,
+"In a commercial building, for example, in an office building, hotel or over a shop": 35,
+"In a purpose-built block of flats or tenement": 102,
+"Part of a converted or shared house, including bedsits": 12,
+"Part of another converted building, for example, former school, church or warehouse": 13,
+"Semi-detached": 0,
+"Terraced": 4,
+"Total": 168
+},
+"age": {
+"Aged 10 to 14 years": 0,
+"Aged 15 to 19 years": 13,
+"Aged 20 to 24 years": 70,
+"Aged 25 to 29 years": 63,
+"Aged 30 to 34 years": 31,
+"Aged 35 to 39 years": 11,
+"Aged 4 years and under": 0,
+"Aged 40 to 44 years": 12,
+"Aged 45 to 49 years": 7,
+"Aged 5 to 9 years": 1,
+"Aged 50 to 54 years": 6,
+"Aged 55 to 59 years": 11,
+"Aged 60 to 64 years": 5,
+"Aged 65 to 69 years": 1,
+"Aged 70 to 74 years": 0,
+"Aged 75 to 79 years": 0,
+"Aged 80 to 84 years": 0,
+"Aged 85 years and over": 0,
+"Total": 231
+},
+"heating": {
+"District or communal heat networks only": 10,
+"Electric only": 94,
+"Mains gas only": 39,
+"No central heating": 5,
+"Oil only": 0,
+"Other central heating only": 5,
+"Renewable energy only": 1,
+"Solid fuel only": 0,
+"Tank or bottled gas only": 2,
+"Total: All households": 167,
+"Two or more types of central heating (including renewable energy)": 1,
+"Two or more types of central heating (not including renewable energy)": 10,
+"Wood only": 0
+},
+"occupancy": {
+"Occupancy rating of bedrooms: +1": 40,
+"Occupancy rating of bedrooms: +2 or more": 5,
+"Occupancy rating of bedrooms: -1": 2,
+"Occupancy rating of bedrooms: -2 or less": 0,
+"Occupancy rating of bedrooms: 0": 120,
+"Total: All households": 167
+},
+"tenure": {
+"Lives rent free": 0,
+"Owned": 8,
+"Owned: Owns outright": 3,
+"Owned: Owns with a mortgage or loan": 5,
+"Owns with a mortgage or loan or shared ownership": 5,
+"Private rented": 146,
+"Private rented or lives rent free": 146,
+"Private rented: Other private rented": 3,
+"Private rented: Private landlord or letting agency": 143,
+"Shared ownership": 0,
+"Shared ownership: Shared ownership": 0,
+"Social rented": 13,
+"Social rented: Other social rented": 10,
+"Social rented: Rents from council or Local Authority": 3,
+"Total: All households": 167
 }
 },
 "E01012763": {

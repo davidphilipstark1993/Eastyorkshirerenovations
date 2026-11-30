@@ -25,8 +25,41 @@ import { TOWNS } from "./lib/site.mjs";
 import { SERVICES, SERVICE_BY_KEY, HUB_ONLY_SERVICES, projectLink } from "./data/local-services.mjs";
 import { projects as allProjects } from "./data/projects.mjs";
 import { householdNotes, householdSummary, householdFlags, householdTables } from "./data/local-households.mjs";
+import { pickGuide } from "./data/local-guides.mjs";
+
+// What sets the length of each kind of job (no invented durations; case
+// study timings are added where we have them).
+const DURATION = {
+  "kitchen-fitting": "how much the layout changes, whether a wall comes out, made-to-measure worktops (templated once the units are in), and what is found behind the old kitchen",
+  "bathroom-fitting": "the size of the room, whether it becomes a wet room, how much is tiled, floor repairs found once the suite is out, and lead times on the suite",
+  "house-renovations": "the number of rooms, whether you live in during the work, any structural work, and how early decisions on kitchens, bathrooms and finishes are made",
+  "damp-proofing": "the cause and how much plaster has to be replaced, and then the drying period before decorating",
+  "garage-conversions": "approvals, the state of the floor and walls, and what the room is for",
+  "loft-conversions": "design and approvals before the start, the roof structure, a dormer or rooflights, and any party wall notice periods",
+  orangeries: "approvals, groundworks and drains, and made-to-order glazing and lantern lead times",
+  "conservatory-transformations": "the condition of the base and frames, approvals, and the lead time on the roof system",
+  "garden-rooms": "the size, the base, the length of the power cable run, and any approvals",
+  plastering: "the area, whether it is a skim or a full replaster, and drying time",
+  "water-softeners": "where the main enters the house and the route to a drain; the free assessment and the installation are separate visits",
+};
+
+// A short facts panel for service pages: only facts that matter for the work.
+function serviceFacts(ctx, kind) {
+  const l = ctx.l;
+  const rows = [
+    ["Road time from our base", l.drive_min <= 3 ? "Under 5 minutes (we are based in Hessle)" : `About ${l.drive_min} minutes (${l.drive_km} km)`],
+    ["Local council", `<a href="${ctx.council.url}" rel="noopener">${ctx.council.name}</a>`],
+    ["Conservation areas", ctx.caNames.length ? esc(listText(ctx.caNames.slice(0, 3)) + (ctx.caNames.length > 3 ? ` and ${ctx.caNames.length - 3} more` : "")) : "None in the mapped settlement area"],
+    ["Listed buildings", l.heritage.listed_total ? `${l.heritage.listed_total} in the mapped settlement area` : "None recorded"],
+    (kind === "extension" || kind === "damp" || kind === "inside") && l.flood ? ["Flood zone sample", l.flood.fz3 || l.flood.fz2 ? `${l.flood.fz3 + l.flood.fz2} of ${l.flood.points} points in Flood Zone 2 or 3` : `0 of ${l.flood.points} points in Flood Zones 2 or 3`] : null,
+  ].filter(Boolean);
+  return `        <dl class="facts">\n${rows.map(([k, v]) => `          <div><dt>${k}</dt><dd>${v}</dd></div>`).join("\n")}\n        </dl>`;
+}
 
 const REG = JSON.parse(readFileSync("scripts/data/locations.json", "utf8"));
+// The previous build's manifest, read before it is overwritten, so pages that
+// were published last time and are not now can be redirected.
+const PREV_MANIFEST = existsSync("scripts/data/local-pages-manifest.json") ? JSON.parse(readFileSync("scripts/data/local-pages-manifest.json", "utf8")) : { pages: [] };
 const GENERATED_MARK = "<!-- generated: build-local-pages -->";
 const today = new Date().toISOString().slice(0, 10);
 
@@ -145,8 +178,11 @@ const censusAvg = {};
 }
 
 const inScope = REG.locations.filter((l) => l.boundary_status === "within-boundary" && !l.exclusion);
+// Cities, towns and villages; Hull suburbs from the brief; and other suburbs
+// with their own civil parish and at least 400 households (e.g. Molescroft).
 const isHubCandidate = (l) =>
-  ["City", "Town", "Village"].includes(l.settlement_type) ? l.slug !== "hull" || true : HULL_SUBURB_HUBS.has(l.slug);
+  ["City", "Town", "Village"].includes(l.settlement_type) || HULL_SUBURB_HUBS.has(l.slug) ||
+  (l.settlement_type === "Suburban Area" && l.parish && !/unparished/i.test(l.parish) && l.parish.startsWith(l.os_name) && (l.census?.households || 0) >= 400);
 const hubCands = inScope.filter(isHubCandidate);
 const hubSlugs = new Set(hubCands.map((l) => l.slug));
 const bySlug = new Map(REG.locations.map((l) => [l.slug, l]));
@@ -199,7 +235,8 @@ function context(l) {
   const lsoaPhrase = !h ? l.name : single ? `the statistical area that includes ${l.name}` : `the ${h.lsoas.length} statistical areas covering ${l.name}`;
   const nearbyHubs = (l.nearby || []).map((n) => bySlug.get(n.slug)).filter((n) => n && hubSlugs.has(n.slug)).slice(0, 6);
   const caNames = [...new Set(cas.map((c) => c.name))];
-  const caText = caNames.length === 1 ? `a conservation area (${caNames[0]})` : `${caNames.length} conservation areas (${listText(caNames.slice(0, 6))}${caNames.length > 6 ? " and others" : ""})`;
+  // One consistent form: "the Beverley conservation area".
+  const caText = caNames.length === 1 ? `the ${caNames[0]} conservation area` : `${caNames.length} conservation areas (${listText(caNames.slice(0, 6).map((n) => `the ${n}`))}${caNames.length > 6 ? " and others" : ""})`;
   const g = l.heritage.listed_by_grade || {};
   const gi = (g["I"] || 0), gii = (g["II*"] || 0);
   const gradeText = gi || gii ? `, including ${[gi ? `${gi} at Grade I` : "", gii ? `${gii} at Grade II*` : ""].filter(Boolean).join(" and ")}` : "";
@@ -225,7 +262,8 @@ function context(l) {
   const driveText = l.drive_min <= 3 ? "a few minutes from our Hessle base" : `about ${l.drive_min} minutes from our Hessle base`;
   return {
     l, name: l.name, slug: l.slug, region: regionLabel(l), council, housing: h, pct, typ, flags, lsoaPhrase,
-    caNames, caText, caSentence: caNames.length ? `${l.name} has ${caText}, designated by ${council.name}.` : "",
+    caNames, caText, caSentence: caNames.length ? `${caText.charAt(0).toUpperCase() + caText.slice(1)} ${caNames.length === 1 ? "lies within or touches" : "lie within or touch"} ${poss(l.name)} mapped extent (designated by ${council.name}).` : "",
+    caLead: caNames.length ? `${caText.charAt(0).toUpperCase() + caText.slice(1)} ${caNames.length === 1 ? "lies within or touches" : "lie within or touch"} ${poss(l.name)} mapped extent.` : "",
     heritage: l.heritage, gradeText,
     parentText: parent ? ` (part of the ${parent} area)` : "",
     baseShort: "Hessle-based",
@@ -303,8 +341,8 @@ ${types.map(([k, v]) => `            <tr><th scope="row">${k}</th><td>${v}%</td>
 function localPlanning(ctx, kind) {
   const l = ctx.l;
   const out = [];
-  if (ctx.caDetail.length === 1) out.push(`There is one conservation area here: ${esc(ctx.caDetail[0].startsWith(ctx.l.os_name) || ctx.caDetail[0].startsWith(ctx.name) ? `the ${ctx.caDetail[0].replace(/ \(designated (\d{4})\)/, " conservation area, designated in $1")}` : ctx.caDetail[0])}. Its boundary does not take in every street, so we check your address against ${ctx.council.name}'s map.`);
-  else if (ctx.caDetail.length) out.push(`Conservation areas in and around ${esc(ctx.name)}: ${esc(listText(ctx.caDetail.slice(0, 5)))}${ctx.caDetail.length > 5 ? ` and ${ctx.caDetail.length - 5} more` : ""}. Boundaries are drawn street by street, so we check your address against ${ctx.council.name}'s map.`);
+  const caLabel = (d) => `the ${d.replace(/ \(designated (\d{4})\)$/, " conservation area (designated $1)")}${/\(designated/.test(d) ? "" : " conservation area"}`;
+  if (ctx.caDetail.length) out.push(`${ctx.caDetail.length === 1 ? "One conservation area lies" : `${ctx.caDetail.length} conservation areas lie`} within or touch${ctx.caDetail.length === 1 ? "es" : ""} ${esc(poss(ctx.name))} mapped extent: ${esc(listText(ctx.caDetail.slice(0, 5).map(caLabel)))}${ctx.caDetail.length > 5 ? ` and ${ctx.caDetail.length - 5} more` : ""}. Boundaries are drawn street by street, so we check your address against ${ctx.council.name}'s map.`);
   if (ctx.notableText) out.push(`Listed buildings here include ${esc(ctx.notableText)}${l.heritage.listed_total > ctx.notable.length ? `, among ${l.heritage.listed_total} entries on Historic England's list within the village or town's mapped extent` : ""}.`);
   else if (l.heritage.listed_total) {
     const ex = (l.heritage.listed_notable || []).slice(0, 3).map((x) => x.name);
@@ -376,7 +414,7 @@ function ctaSection(ctx, svc) {
         <div>
           <p class="kicker">Get in touch</p>
           <h2 class="section-title">${svc ? `${svc.name} in ${esc(ctx.name)}: talk to us` : `Planning work on a home in ${esc(ctx.name)}?`}</h2>
-          <p>Send your postcode and a few details. We reply within 3 hours, Monday to Friday, 8am to 4:30pm.</p>
+          <p>Send your postcode and a few details. We reply within 3 hours, Monday to Friday, 8am to 4:30pm. One team runs the whole job, quotes are free, written and itemised, and anything found once work starts is agreed with you before we do it.</p>
           <div class="button-group"><a class="btn primary" href="${href}">${label}</a> ${visit}</div>
         </div>
         <div class="callout">
@@ -442,7 +480,7 @@ function plannedServicePage(l, svc, ctx, published) {
 
   const localFaqs = [
     { q: `Do you cover ${esc(ctx.name)}?`, a: `Yes. ${ctx.drivePara}${ctx.covered.length ? ` We also cover ${esc(listText(ctx.covered.slice(0, 6).map((c) => c.name)))} nearby.` : ""}` },
-    ctx.flags.conservation ? { q: `Is ${esc(ctx.name)} in a conservation area?`, a: `${esc(ctx.caSentence)} Whether your house is inside the boundary depends on the address; we check it before any design or quote that could be affected.` } : null,
+    ctx.flags.conservation ? { q: `Is there a conservation area in ${esc(ctx.name)}?`, a: `${esc(ctx.caSentence)} Whether your house is inside the boundary depends on the address; we check it before any design or quote that could be affected.` } : null,
     ctx.floodText && ["orangeries", "garden-rooms", "garage-conversions", "damp-proofing", "house-renovations"].includes(svc.key) ? { q: `Is ${esc(ctx.name)} at risk of flooding?`, a: `${esc(ctx.floodText)} That is a sample, not a property check: look up your address on the government's flood map for planning, and we take it into account in the design.` } : null,
     np ? { q: `Have you done ${svc.lower} work near ${esc(ctx.name)}?`, a: `Yes: see our ${esc(np.p.title)} case study${np.p.location === ctx.name ? "" : `, ${np.km} km away`}.${np.p.duration ? ` It took ${np.p.duration}${np.p.priceBand ? ` and came to ${np.p.priceBand}` : ""}.` : ""}` } : null,
   ].filter(Boolean);
@@ -459,14 +497,15 @@ function plannedServicePage(l, svc, ctx, published) {
 
   const kind = { orangeries: "extension", "garden-rooms": "extension", "garage-conversions": "extension", "conservatory-transformations": "extension", "house-renovations": "inside", "kitchen-fitting": "inside", "bathroom-fitting": "inside", "damp-proofing": "damp" }[svc.key];
   const stageList = svc.stages(ctx);
+  const guide = pickGuide(svc.key, ctx, 7, 1, svc);
+  const showRegs = ["kitchen-fitting", "bathroom-fitting", "house-renovations", "plastering"].includes(svc.key);
+  const caseLine = np && np.p.duration ? `Our ${esc(np.p.title)} took ${np.p.duration}${np.p.priceBand ? ` and came to ${np.p.priceBand}` : ""}.` : "";
   const body = `${crumbsHtml(crumbs)}${hero({ kicker: `${esc(ctx.name)} &middot; ${esc(svc.name)}`, h1, intro: svc.intro(ctx), primary: { href: ctaHref(svc, ctx), label: svc.cta.label }, ctx, svc })}
-${section(`${esc(ctx.name)} at a glance`, `Local facts that affect ${svc.lower} in ${esc(ctx.name)}.`, factsBox(ctx))}
-${section("Homes in " + esc(ctx.name), `What ${esc(poss(ctx.name))} housing means for your ${svc.noun}.`, paras(svc.homes(ctx)) + "\n" + housingTable(ctx))}
-${l.census ? section("Households", `Who lives in ${esc(ctx.name)}, and what it changes.`, paras([householdSummary(ctx)].concat(householdNotes(ctx, svc.key))) + "\n" + householdTables(ctx)) : ""}
-${section("Planning and regulations", `Planning, building regulations and heritage in ${esc(ctx.name)}.`, paras(localPlanning(ctx, kind).concat(svc.regs(ctx))) + `\n        <p>More on the rules: <a href="${svc.mainPage}">${svc.mainLabel}</a>${svc.guides[0] ? ` and <a href="${svc.guides[0][0]}">${svc.guides[0][1].toLowerCase()}</a>` : ""}.</p>`)}
-${section("What's included", `What our ${svc.lower} in ${esc(ctx.name)} covers.`, ul(svc.included(ctx).slice(0, 2).concat(extrasFor(ctx, svc).map((e) => e.item(ctx, svc))), "tick-list") + `\n        <p>The job runs in ${stageList.length} stages, from ${stageList[0][0].toLowerCase()} to ${stageList[stageList.length - 1][0].toLowerCase()}. ${stageList[0][1]} The full process is on our <a href="${svc.mainPage}">${svc.mainLabel}</a> page.</p>`)}
-${section("Cost and timescale", `What affects the cost of ${svc.lower} in ${esc(ctx.name)}.`, paras([svc.cost(ctx)[0], ...svc.cost(ctx).slice(1).filter((x) => x.includes("case study")), extrasFor(ctx, svc).length ? `For a ${svc.noun} in ${esc(ctx.name)}, the local factors most likely to affect the price are: ${extrasFor(ctx, svc).map((e) => e.cost(ctx)).join("; ")}.` : ""]) + (svc.guides.length ? `\n        <p>Read more: ${svc.guides.map(([h, t]) => `<a href="${h}">${t}</a>`).join(" &middot; ")}.</p>` : ""))}
-${tipPick.length ? section("Practical advice", `Before you start: advice for ${esc(ctx.name)} homeowners.`, tipPick.map((t) => `        <h3>${t.h}</h3>\n        <p>${t.p}</p>`).join("\n")) : ""}
+${section("Local considerations", `${esc(ctx.name)}: what affects ${svc.lower} here.`, serviceFacts(ctx, kind) + (showRegs ? "\n" + paras(svc.regs(ctx)) : "") + `\n        <p>The full local picture (housing age, households, heritage and flood data) is on our <a href="${hubUrl(l)}">${esc(ctx.name)} page</a>.</p>`)}
+${section("Practical guide", `${svc.name} in ${esc(ctx.name)}: what you need to know.`, guide.map((g) => `        <h3>${g.h}</h3>\n        <p>${g.p}</p>`).join("\n") + `\n        <p>More on design, materials and the process: our main <a href="${svc.mainPage}">${svc.mainLabel}</a> page.</p>`)}
+${(() => { const notes = []; const plan = localPlanning(ctx, kind).filter((x) => !(guide.some((g) => g.id === "flood") && x.includes("Flood Map")) && !(guide.some((g) => g.id === "listed" || g.id === "conservation") && /conservation area|Listed buildings here|Historic England's list/.test(x))); return notes.length || plan.length ? section("In " + esc(ctx.name), `What's different about ${svc.lower} in ${esc(ctx.name)}.`, paras(plan.concat(notes))) : ""; })()}
+${section("What's included", `What our ${svc.lower} in ${esc(ctx.name)} covers.`, ul(svc.included(ctx).slice(0, 2).concat(extrasFor(ctx, svc).map((e) => e.item(ctx, svc))), "tick-list") + `\n        <p>The job runs in ${stageList.length} stages, from ${stageList[0][0].toLowerCase()} to ${stageList[stageList.length - 1][0].toLowerCase()}: ${stageList.map((x) => x[0].toLowerCase()).join(", ")}. The full process is on our <a href="${svc.mainPage}">${svc.mainLabel}</a> page.</p>`)}
+${section("Cost, quotes and timescale", `What affects the cost and length of ${svc.lower} in ${esc(ctx.name)}.`, paras([["kitchen-fitting", "bathroom-fitting", "damp-proofing", "water-softeners"].includes(svc.key) ? svc.cost(ctx)[0] : `We don't publish a typical price for ${svc.lower === "house renovations" ? "a renovation" : `a ${svc.noun}`}, because the range is too wide to be useful; you get a fixed, itemised written quote after a free visit.`, extrasFor(ctx, svc).length ? `For a ${svc.noun} in ${esc(ctx.name)}, the local factors most likely to affect the price are: ${extrasFor(ctx, svc).map((e) => e.cost(ctx)).join("; ")}.` : "", `How long it takes depends on ${DURATION[svc.key]}. ${caseLine} We give you a written programme with the quote.`]) + (svc.guides.length ? `\n        <p>Read more: ${svc.guides.map(([h, t]) => `<a href="${h}">${t}</a>`).join(" &middot; ")}.</p>` : ""))}
 ${np ? section("Our work", np.km <= 1 && np.p.location === ctx.name ? `A finished job in ${esc(ctx.name)}.` : `A finished job near ${esc(ctx.name)}.`, `        <div class="cards">\n${caseStudyCard(np, ctx)}\n        </div>`) : ""}
 ${section("Related", `Other services in ${esc(ctx.name)} and nearby.`, `        <div class="split">
           <div>
@@ -527,6 +566,30 @@ function typicalJobs(ctx, svcPages) {
   return `\n        <h3>What the housing data points to in ${esc(ctx.name)}</h3>\n${ul(jobs.map(([, txt]) => txt.charAt(0).toUpperCase() + txt.slice(1)))}`;
 }
 
+// A short, factual section for a hamlet or smaller place covered from a hub:
+// where it is, its own heritage, flood and household data, and enquiry links.
+function bearing(from, to) {
+  const ang = (Math.atan2(to.easting - from.easting, to.northing - from.northing) * 180) / Math.PI;
+  return ["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"][Math.round(((ang + 360) % 360) / 45) % 8];
+}
+function coveredPlace(c, hub, ctx) {
+  const d = km(c, hub);
+  const type = { Hamlet: "hamlet", "Other Settlement": "small settlement", "Suburban Area": "suburb", Village: "village" }[c.settlement_type] || "place";
+  const notable = (c.heritage.listed_notable || []).slice(0, 3).map((x) => `${x.name} (Grade ${x.grade})`);
+  const cas = [...new Set((c.heritage.conservation_areas || []).map((x) => x.name))];
+  const bits = [
+    `${esc(c.name)} is a ${type} ${d < 0.5 ? "next to" : `${d.toFixed(1)} km ${bearing(hub, c)} of`} ${esc(ctx.name)}, about ${c.drive_min} minutes by road from our base in Hessle${c.parish && !/unparished/i.test(c.parish) && c.parish !== c.os_name ? `, in the parish of ${esc(c.parish)}` : ""}${c.postcode_district ? ` (${c.postcode_district})` : ""}.`,
+    c.heritage.listed_total ? `Historic England lists ${c.heritage.listed_total} building${c.heritage.listed_total === 1 ? "" : "s"} here${notable.length ? `, including ${esc(listText(notable))}` : ""}, so check whether yours is listed before planning alterations.` : "",
+    cas.length ? `It falls within or touches ${cas.length === 1 ? `the ${esc(cas[0])} conservation area` : `${cas.length} conservation areas`}.` : "",
+    c.flood ? (c.flood.fz3 || c.flood.fz2 ? `${c.flood.fz3 + c.flood.fz2} of the ${c.flood.points} points we sampled around it are in the Environment Agency's Flood Zone 2 or 3, which matters for extensions and ground-floor finishes.` : `None of the ${c.flood.points} points we sampled around it are in Flood Zones 2 or 3.`) : "",
+    c.census && c.census.level === "output areas" && c.census.heating_pct.mains_gas < 50 ? `Most homes in its census output area are off the gas grid (${c.census.heating_pct.mains_gas}% use mains gas only), which shapes heating, hot water and kitchen choices.` : "",
+  ].filter(Boolean);
+  const q = (svc) => ctaHref(svc, { name: c.name });
+  return `        <h3 id="place-${c.slug}">${esc(c.name)}</h3>
+        <p>${bits.join(" ")}</p>
+        <p>Enquire about work in ${esc(c.name)}: <a href="${q(SERVICE_BY_KEY["kitchen-fitting"])}">kitchens</a> &middot; <a href="${q(SERVICE_BY_KEY["bathroom-fitting"])}">bathrooms</a> &middot; <a href="${q(SERVICE_BY_KEY["house-renovations"])}">renovations</a> &middot; <a href="${q(SERVICE_BY_KEY["damp-proofing"])}">damp survey</a> &middot; <a href="${q(SERVICE_BY_KEY["loft-conversions"])}">conversions</a></p>`;
+}
+
 function hubPage(l, ctx, svcPages, region) {
   const isExisting = !!EXISTING_HUB[l.slug];
   if (isExisting) return null;
@@ -550,10 +613,10 @@ function hubPage(l, ctx, svcPages, region) {
     { q: `Do you work in ${esc(ctx.name)}?`, a: `Yes. ${ctx.drivePara}` },
     local.length ? { q: `Which services have their own page for ${esc(ctx.name)}?`, a: `${esc(listText(local.map((x) => x.s.name)))}. Everything else we do is available here too.` } : null,
     ctx.floodText ? { q: `Is ${esc(ctx.name)} in a flood zone?`, a: `${esc(ctx.floodText)} Check your own address on the government's flood map for planning.` } : null,
-    ctx.flags.conservation ? { q: `Is ${esc(ctx.name)} a conservation area?`, a: `${esc(ctx.caSentence)} Whether a particular house is inside the boundary depends on the address, so we check it before design work.` } : { q: `Are there planning restrictions in ${esc(ctx.name)}?`, a: `Historic England's data shows no conservation area within ${esc(poss(ctx.name))} mapped extent. Normal planning and permitted development rules apply, and some estates have their own conditions, which we check.` },
+    ctx.flags.conservation ? { q: `Is there a conservation area in ${esc(ctx.name)}?`, a: `${esc(ctx.caSentence)} Whether a particular house is inside the boundary depends on the address, so we check it before design work.` } : { q: `Are there planning restrictions in ${esc(ctx.name)}?`, a: `Historic England's data shows no conservation area within ${esc(poss(ctx.name))} mapped extent. Normal planning and permitted development rules apply, and some estates have their own conditions, which we check.` },
     { q: `How much is a damp survey in ${esc(ctx.name)}?`, a: "£119, with a written report of the cause and our recommendations. We aim to inspect within 5 days." },
   ].filter(Boolean);
-  const coveredHtml = ctx.covered.length ? `\n        <p>From ${esc(ctx.name)} we also cover the smaller places nearby: ${esc(listText(ctx.covered.map((c) => c.name)))}.</p>` : "";
+  const coveredHtml = ctx.covered.length ? `\n        <p>From ${esc(ctx.name)} we also cover the smaller places nearby, listed below.</p>` : "";
   const body = `${crumbsHtml(crumbs)}${hero({ kicker: `${esc(ctx.name)} &middot; ${esc(region ? region.name : ctx.region)}`, h1, intro: `Kitchens, bathrooms, damp proofing, conversions and full renovations for homes in ${esc(ctx.name)}${ctx.parentText}, carried out by one team from our base in Hessle. ${ctx.drivePara}`, primary: { href: ctaHref(null, ctx), label: "Request a free quote" }, ctx, svc: null })}
 ${section(`${esc(ctx.name)} at a glance`, `Local facts for homeowners in ${esc(ctx.name)}.`, factsBox(ctx))}
 ${section("Local homes", `Homes in ${esc(ctx.name)} and what they usually need.`, paras(hubHomes(ctx)) + "\n" + housingTable(ctx) + typicalJobs(ctx, svcPages))}
@@ -562,13 +625,20 @@ ${(l.heritage.listed_notable || []).length ? section("Listed buildings", `Listed
 ${section("Planning and heritage", `Planning and heritage in ${esc(ctx.name)}.`, paras(localPlanning(ctx, "extension").concat([
     ctx.flags.conservation ? `Inside a conservation area, side extensions, dormers, cladding and some outbuildings need planning permission.` : `With no conservation area in ${esc(poss(ctx.name))} mapped extent, normal permitted development rules usually apply.`,
   ])))}
-${section("Services", `Our services in ${esc(ctx.name)}.`, (local.length ? `        <p>Pages written for ${esc(ctx.name)}, with local notes for each kind of work:</p>\n${ul(local.map(({ s, href }) => `<a href="${href}">${s.name} in ${esc(ctx.name)}</a>`))}\n` : "") + `        <p>${local.length ? "Also available here" : `Everything we do is available in ${esc(ctx.name)}`}: ${svcCards.filter((x) => !x.href).map(({ s }) => `<a href="${s.mainPage}">${s.name.toLowerCase()}</a>`).concat(HUB_ONLY_SERVICES.map((s) => `<a href="${s.mainPage}">${s.name.toLowerCase()}</a>`)).join(", ")}.</p>`)}
+${section("Services", `Our services in ${esc(ctx.name)}.`, `        <div class="table-wrap" id="services"><table class="area-table">
+          <thead><tr><th scope="col">Service</th><th scope="col">Information</th><th scope="col">Enquire</th></tr></thead>
+          <tbody>
+${svcCards.map(({ s: sv, href }) => `            <tr><th scope="row">${sv.name}</th><td>${href ? `<a href="${href}">${sv.name} in ${esc(ctx.name)}</a>` : `<a href="${sv.mainPage}">${sv.mainLabel.charAt(0).toUpperCase() + sv.mainLabel.slice(1)}</a>`}</td><td><a href="${ctaHref(sv, ctx)}">${sv.cta.kind === "damp" ? "Book a survey" : sv.cta.kind === "water" ? "Book an assessment" : "Get a quote"}</a></td></tr>`).join("\n")}
+          </tbody>
+        </table></div>
+        <p>We also do ${HUB_ONLY_SERVICES.map((x) => `<a href="${x.mainPage}">${x.name.toLowerCase()}</a>`).join(", ")}.</p>`)}
 ${section("Damp, mould and condensation", `Damp problems in ${esc(ctx.name)}.`, paras([
     ctx.flags.oldStock || ctx.flags.someOld ? `Older solid-walled houses in ${esc(ctx.name)} are often diagnosed with rising damp when the real cause is outside: high ground levels, failed pointing, leaking gutters or impermeable render and paint. Newer houses more often have condensation.` : `In ${esc(ctx.name)}'s mostly modern housing, black mould and wet windows are usually condensation, and the fix is ventilation, not chemicals.`,
     `Our £119 <a href="${svcPages.has(`${l.slug}|damp-proofing`) ? `/areas/${l.slug}/damp-proofing/` : EXISTING_SERVICE_PAGE[`${l.slug}|damp-proofing`] || "/damp-proofing/damp-surveys/"}">damp survey${svcPages.has(`${l.slug}|damp-proofing`) || EXISTING_SERVICE_PAGE[`${l.slug}|damp-proofing`] ? ` in ${esc(ctx.name)}` : ""}</a> finds the cause before anyone quotes for treatment.`,
   ]))}
 ${np.length ? section("Our work nearby", `Finished jobs near ${esc(ctx.name)}.`, `        <div class="cards">\n${np.map((x) => caseStudyCard(x, ctx)).join("\n")}\n        </div>`) : ""}
 ${section("Nearby", `Around ${esc(ctx.name)}.`, `        <p>Nearby places we cover: ${ctx.nearbyHubs.map((n) => `<a href="${hubUrl(n)}">${esc(n.name)}</a> (${km(n, l).toFixed(1)} km)`).join(", ")}.${region ? ` See all of <a href="${region.url}">${region.name}</a>.` : ""}</p>${coveredHtml}`)}
+${ctx.covered.length ? section("Also covered from here", `Smaller places we cover from ${esc(ctx.name)}.`, ctx.covered.map((c) => coveredPlace(c, l, ctx)).join("\n")) : ""}
 ${section("Frequently asked questions", `Renovation FAQs for ${esc(ctx.name)}.`, faqHtml(faqs))}
 ${ctaSection(ctx, null)}`;
   const html = page({
@@ -673,7 +743,7 @@ const ctxs = new Map(hubCands.map((l) => [l.slug, context(l)]));
 const candidates = [];
 for (const l of hubCands) for (const k of servicePlan(l)) {
   if (EXISTING_SERVICE_PAGE[`${l.slug}|${k}`]) continue;
-  if (k === "house-renovations" && EXISTING_HUB[l.slug]) continue; // the town page targets "renovations in X"
+
   candidates.push({ l, svc: SERVICE_BY_KEY[k], pr: priorityOf(l) });
 }
 // Within a priority group, bigger places first (towns, then by households),
@@ -768,6 +838,31 @@ for (const [slug, c] of ctxs) {
 // A service page needs a published hub (its parent) to exist.
 for (const k of [...published]) if (!hubPublished.has(k.split("|")[0])) { published.delete(k); passResults.get(k).reasons.push("parent location hub withheld"); passResults.get(k).ok = false; }
 
+// Final check: render the service pages exactly as they will be written
+// (with final links) and re-test them against each other in priority order,
+// repeating until no page changes status.
+for (let round = 0; round < 4; round++) {
+  const acc = [];
+  let dropped = 0;
+  for (const c of candidates) {
+    const key = `${c.l.slug}|${c.svc.key}`;
+    if (!published.has(key)) continue;
+    const r = plannedServicePage(c.l, c.svc, ctxs.get(c.l.slug), published);
+    const full = shingles(mainText(r.html, false));
+    const prose = shingles(proseOf(r.html));
+    let worst = 0, worstKey = null, worstP = 0;
+    for (const o of acc) { const j = jaccard(full, o.full); if (j > worst) { worst = j; worstKey = o.key; } const jp = jaccard(prose, o.prose); if (jp > worstP) worstP = jp; }
+    if (worst > LIMITS.fullJaccard || worstP > LIMITS.proseJaccard) {
+      published.delete(key); dropped++;
+      const g = passResults.get(key);
+      g.ok = false; g.reasons.push(`final check: ${Math.round(worst * 100)}% shared phrases with ${worstKey} once final links were added`);
+      continue;
+    }
+    acc.push({ key: r.url, full, prose });
+  }
+  if (!dropped) break;
+}
+
 // Pass 2: render final pages with final link sets.
 const outPages = [];
 for (const c of candidates) {
@@ -816,6 +911,40 @@ for (const p of outPages) {
 }
 
 // ---------------------------------------------------------------------------
+// Retired URLs: any /areas/ page that has ever been published and no longer
+// is gets a permanent redirect to the page that now covers it (the place's
+// hub, or the hub that covers the place), so links and any rankings carry
+// over. The list only grows: scripts/data/local-retired.json.
+{
+  const RETIRED_PATH = "scripts/data/local-retired.json";
+  const retired = existsSync(RETIRED_PATH) ? JSON.parse(readFileSync(RETIRED_PATH, "utf8")) : {};
+  const everPublished = new Set(Object.keys(retired));
+  for (const m of PREV_MANIFEST.pages) if (m.published && m.url.startsWith("/areas/")) everPublished.add(m.url);
+  const live = new Set(outPages.map((p) => p.url));
+  const target = (slug, anchor) => {
+    const l = bySlug.get(slug);
+    if (hubPublished.has(slug)) return `${hubUrl(l)}${anchor && EXISTING_HUB[slug] ? "#local-detail" : anchor}`;
+    const h = coveredBy.get(slug);
+    return h ? `${hubUrl(bySlug.get(h))}#place-${slug}` : "/areas.html";
+  };
+  const next = {};
+  for (const url of everPublished) {
+    if (live.has(url)) continue;
+    const [, , slug, svcKey] = url.split("/");
+    next[url] = svcKey ? target(slug, "#services") : target(slug, "");
+  }
+  writeFileSync(RETIRED_PATH, JSON.stringify(next, null, 1) + "\n");
+  const vercel = JSON.parse(readFileSync("vercel.json", "utf8"));
+  vercel.redirects = vercel.redirects.filter((r) => !(r.source.startsWith("/areas/") && !r.source.includes("(")));
+  const rules = Object.entries(next).sort().map(([from, to]) => ({ source: from, destination: to, permanent: true, retiredLocal: true }));
+  // Before the /areas/ pattern rules, so the specific redirect wins.
+  const at = vercel.redirects.findIndex((r) => r.source.startsWith("/areas/("));
+  vercel.redirects.splice(at < 0 ? vercel.redirects.length : at, 0, ...rules);
+  writeFileSync("vercel.json", JSON.stringify(vercel, null, 2).replace(/,\n\s*"retiredLocal": true/g, "") + "\n");
+  console.log(`retired local URLs redirected: ${rules.length}`);
+}
+
+// ---------------------------------------------------------------------------
 // Links from existing pages (marker blocks)
 // ---------------------------------------------------------------------------
 const block = (name, inner) => `<!-- local:${name} -->\n${inner}\n<!-- /local:${name} -->`;
@@ -844,13 +973,13 @@ for (const [slug, file] of Object.entries(EXISTING_HUB)) {
   const links = SERVICES.filter((s) => published.has(`${slug}|${s.key}`)).map((s) => `<a href="/areas/${slug}/${s.key}/">${s.name} in ${esc(l.name)}</a>`);
   const near = ctx.nearbyHubs.filter((n) => hubPublished.has(n.slug)).map((n) => `<a href="${hubUrl(n)}">${esc(n.name)}</a>`);
   const region = REGIONS[l.cluster];
-  const inner = `    <section class="section">
+  const inner = `    <section class="section" id="local-detail">
       <div class="container">
         <p class="kicker">${esc(l.name)} in detail</p>
         <h2 class="section-title">Local service pages for ${esc(l.name)}.</h2>
 ${links.length ? ul(links) : ""}
 ${factsBox(ctx)}
-        <p>Nearby: ${near.join(", ")}.${region && !region.existing ? ` See all of <a href="${region.url}">${region.name}</a>.` : ""}</p>${ctx.covered.length ? `\n        <p>We also cover ${esc(listText(ctx.covered.map((c) => c.name)))} from here.</p>` : ""}
+        <p>Nearby: ${near.join(", ")}.${region && !region.existing ? ` See all of <a href="${region.url}">${region.name}</a>.` : ""}</p>${ctx.covered.length ? `\n        <h3>Smaller places we cover from ${esc(l.name)}</h3>\n${ctx.covered.map((c) => coveredPlace(c, l, ctx).replace(/<h3 /g, "<h4 ").replace(/<\/h3>/g, "</h4>")).join("\n")}` : ""}
       </div>
     </section>`;
   setBlock(file.replace(/^\//, ""), "town-detail", inner, afterTownServices);
@@ -864,7 +993,11 @@ for (const s of SERVICES) {
   const byRegion = {};
   for (const k of published) { const [slug, key] = k.split("|"); if (key !== s.key) continue; const l = bySlug.get(slug); (byRegion[l.cluster] ||= []).push(l); }
   const groups = Object.entries(byRegion).sort((a, b) => Object.keys(REGIONS).indexOf(a[0]) - Object.keys(REGIONS).indexOf(b[0]));
-  if (!groups.length) continue;
+  if (!groups.length) { // no local pages for this service: remove any old block
+    const html = readFileSync(file, "utf8").replace(/\n?<!-- local:service-places -->[\s\S]*?<!-- \/local:service-places -->/, "");
+    writeFileSync(file, html);
+    continue;
+  }
   const inner = `    <section class="section">
       <div class="container">
         <p class="kicker">Local pages</p>
