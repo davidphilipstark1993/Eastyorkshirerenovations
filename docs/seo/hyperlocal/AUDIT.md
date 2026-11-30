@@ -16,21 +16,20 @@ Calculated by `scripts/local-audit.mjs` from the registry, the page manifest, th
 |   evaluated as candidate pages | 1365 |
 |   covered by an existing legacy URL | 12 |
 |   not planned for that place (smaller places get a subset of services; Hull city is served by the Hull-focused main pages) | 1571 |
-| Published service-location pages | 202 |
-| Withheld combinations | 1163 |
+| Published service-location pages | 249 |
+| Withheld combinations | 1116 |
 | Existing legacy service-location URLs (kept canonical) | 13 |
-| Retired /areas/ URLs with a permanent redirect | 529 |
-| Total sitemap URLs (all indexable, canonical, 200) | 522 |
+| Retired /areas/ URLs with a permanent redirect | 515 |
+| Total sitemap URLs (all indexable, canonical, 200) | 569 |
 
 ## Why combinations were withheld
 
 | Reason | Combinations |
 |---|---|
-| Wording over 50% the same as a higher-priority page (numbers and tables ignored) | 827 |
-| Substantive content over 45% similar | 129 |
-| Keyword phrase repeated too often | 103 |
-| Over 48% shared phrases with a higher-priority page | 91 |
-| Parent location hub withheld | 13 |
+| Wording over 50% the same as a higher-priority page (numbers and tables ignored) | 884 |
+| Substantive content over 45% similar | 140 |
+| Over 48% shared phrases with a higher-priority page | 77 |
+| Parent location hub withheld | 15 |
 
 Every withheld combination, with its exact reason and the page it was compared with, is in `PAGE-INVENTORY.csv`.
 

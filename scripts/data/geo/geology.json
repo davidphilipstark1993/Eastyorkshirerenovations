@@ -1,0 +1,7444 @@
+{
+"osgb4000000074307667": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074307973": {
+"bedrock": {
+"Ironstone": 9
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074308022": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074308606": {
+"bedrock": {
+"Mudstone": 2,
+"Mudstone and limestone, interbedded": 1,
+"Ooid-limestone": 4,
+"Sandstone and siltstone, interbedded": 1,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Kellaways Sand Member": 1,
+"Lower Lincolnshire Limestone Member": 1,
+"Thorncroft Sand Member": 1,
+"Upper Lincolnshire Limestone Member": 4,
+"Whitby Mudstone Formation": 2
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly sand": 3,
+"Blown sand | Sand": 2,
+"None": 4
+}
+},
+"osgb4000000074308612": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 6,
+"Flamborough Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074310754": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Beach and Tidal Flat Deposits (Undifferentiated) | Clay, silt and sand": 2,
+"Blown sand | Sand": 1,
+"Tidal flat deposits | Clay and silt": 1,
+"Tidal flat deposits | Sand and gravel": 5
+}
+},
+"osgb4000000074325696": {
+"bedrock": {
+"Argillaceous rocks with subordinate sandstone and limestone": 3,
+"Limestone": 6
+},
+"bedrock_formation": {
+"Lincolnshire Limestone Formation": 6,
+"Rutland Formation": 3
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074325775": {
+"bedrock": {
+"Limestone": 4,
+"Mudstone": 1,
+"Sandstone": 4
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Spilsby Sandstone Formation": 3,
+"Tealby Formation": 1,
+"Tealby Limestone Member": 4
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074331466": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly silty sand": 1,
+"Bielby Sand Member | Sand and clay": 2,
+"Pocklington Gravel Formation | Sandy gravel": 6
+}
+},
+"osgb4000000074331984": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 3,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 5,
+"Warp | Clay and silt": 1
+}
+},
+"osgb4000000074332084": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074332346": {
+"bedrock": {
+"Limestone": 3,
+"Mudstone and limestone, interbedded": 5,
+"Ooid-limestone": 1
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 8,
+"Upper Lincolnshire Limestone Member": 1
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074332365": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sand and gravel of uncertain age and origin | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074332935": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Oxford Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"River Terrace Deposits (Undifferentiated) | Sand and gravel": 5
+}
+},
+"osgb4000000074333021": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074333166": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074333331": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 2,
+"Welton Chalk Formation": 7
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074333386": {
+"bedrock": {
+"Argillaceous rocks with subordinate sandstone and limestone": 1,
+"Limestone": 8
+},
+"bedrock_formation": {
+"Lincolnshire Limestone Formation": 8,
+"Rutland Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074333388": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 8,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074333827": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074333872": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 5,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074333878": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 6,
+"Rowe Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074333880": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074334243": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 8,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1
+}
+},
+"osgb4000000074334260": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 9
+}
+},
+"osgb4000000074342785": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sand and gravel of uncertain age and origin | Sand and gravel": 8,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074540869": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Oxford Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Peat | Peat": 9
+}
+},
+"osgb4000000074541061": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074541074": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay and silt": 1,
+"Alluvium | Clay, peat and silt": 2,
+"Bielby Sand Member | Sand and clay": 2,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 4
+}
+},
+"osgb4000000074541092": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074541369": {
+"bedrock": {
+"Chalk": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Ferriby Chalk Formation": 5,
+"Hunstanton Formation": 2,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 5,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 2
+}
+},
+"osgb4000000074542137": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Kelsey Hill Gravels (Beds) | Clay and silt": 2,
+"Kelsey Hill Gravels (Beds) | Sand and gravel": 3,
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074542140": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074542143": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074542145": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074542149": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074542151": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 5,
+"Welton Chalk Formation": 4
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074542156": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 5,
+"Flamborough Chalk Formation": 4
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Tidal flat deposits | Clay and silt": 5,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074542160": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074542161": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 7,
+"Flamborough Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074542169": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074542264": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 9
+}
+},
+"osgb4000000074542334": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Tidal flat deposits | Clay and silt": 3,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074542589": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand and silt": 6,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 3
+}
+},
+"osgb4000000074542746": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 7,
+"Welton Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074542791": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, peat and silt": 1,
+"Bielby Sand Member | Sand and clay": 4,
+"Breighton Sand Formation | Sand and silt": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 3
+}
+},
+"osgb4000000074542980": {
+"bedrock": {
+"Mudstone": 1,
+"Sandstone": 8
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 1,
+"Sherwood Sandstone Group": 8
+},
+"points": 9,
+"superficial": {
+"Skipwith Sand Member | Clayey sand": 5,
+"Thorganby Clay Member | Silty clay": 4
+}
+},
+"osgb4000000074543058": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 2,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 6
+}
+},
+"osgb4000000074543112": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Breighton Sand Formation | Sand": 5
+}
+},
+"osgb4000000074543127": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074543185": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074543292": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074543293": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074543614": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 9
+}
+},
+"osgb4000000074543615": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 9
+}
+},
+"osgb4000000074543616": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 6,
+"None": 3
+}
+},
+"osgb4000000074543617": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Sutton Sand Formation | Sand": 1,
+"Warp | Clay and silt": 4
+}
+},
+"osgb4000000074543618": {
+"bedrock": {
+"Chalk": 1,
+"Ooid-limestone": 2,
+"Sandstone and siltstone, interbedded": 3,
+"Sandstone, siltstone and mudstone": 3
+},
+"bedrock_formation": {
+"Brantingham Member": 2,
+"Ferriby Chalk Formation": 1,
+"Kellaways Sand Member": 1,
+"Thorncroft Sand Member": 3,
+"Upper Lincolnshire Limestone Member": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Bielby Sand Member | Gravelly sand": 7,
+"None": 1
+}
+},
+"osgb4000000074543619": {
+"bedrock": {
+"Mudstone": 3,
+"Ooid-limestone": 1,
+"Sandstone": 1,
+"Sandstone and siltstone, interbedded": 1,
+"Sandstone, siltstone and mudstone": 3
+},
+"bedrock_formation": {
+"Ancholme Group": 3,
+"Brantingham Member": 1,
+"Kellaways Sand Member": 1,
+"Thorncroft Sand Member": 3,
+"Upper Lincolnshire Limestone Member": 1
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly sand": 7,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 1
+}
+},
+"osgb4000000074543620": {
+"bedrock": {
+"Chalk": 5,
+"Mudstone": 3,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Ancholme Group": 3,
+"Brantingham Member": 1,
+"Ferriby Chalk Formation": 4,
+"Hunstanton Formation": 1
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074543621": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 9
+}
+},
+"osgb4000000074543622": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 1,
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Mudstone": 4,
+"Ooid-limestone": 3
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 3,
+"Lower Lincolnshire Limestone Member": 1,
+"Marlstone Rock Formation": 1,
+"Upper Lincolnshire Limestone Member": 3,
+"Whitby Mudstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 1,
+"Blown sand | Sand": 2,
+"Head | Clay, silt, sand and gravel": 2,
+"None": 4
+}
+},
+"osgb4000000074543623": {
+"bedrock": {
+"Ironstone": 1,
+"Mudstone": 6,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 5,
+"Frodingham Ironstone Member": 1,
+"Scunthorpe Mudstone Formation": 2,
+"Whitby Mudstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Bielby Sand Member | Sand and clay": 3,
+"Blown sand | Sand": 1,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 1,
+"Peat | Peat": 1
+}
+},
+"osgb4000000074543624": {
+"bedrock": {
+"Chalk": 4,
+"Mudstone": 4,
+"Sandstone and siltstone, interbedded": 1
+},
+"bedrock_formation": {
+"Ancholme Group": 4,
+"Brantingham Member": 1,
+"Ferriby Chalk Formation": 1,
+"Hunstanton Formation": 1,
+"Welton Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly sand": 2,
+"Head | Clay, silt, sand and gravel": 2,
+"None": 5
+}
+},
+"osgb4000000074543625": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543626": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543627": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543628": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 1,
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Mudstone": 2,
+"Mudstone and limestone, interbedded": 2,
+"Sandstone": 1,
+"Sandstone and siltstone, interbedded": 1,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 2,
+"Kellaways Formation": 1,
+"Kellaways Sand Member": 1,
+"Marlstone Rock Formation": 1,
+"Raventhorpe Beds And Kirton Cementstone Beds (Undifferentiated)": 1,
+"Scunthorpe Mudstone Formation": 2,
+"Thorncroft Sand Member": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Bielby Sand Member | Gravelly sand": 1,
+"Bielby Sand Member | Sand and clay": 1,
+"Blown sand | Sand": 3,
+"None": 3
+}
+},
+"osgb4000000074543629": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 6,
+"Whitby Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 3,
+"None": 6
+}
+},
+"osgb4000000074543630": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543631": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 5,
+"Bielby Sand Member | Sand and clay": 1,
+"Bielby Sand Member | Sand and silt": 1,
+"Breighton Sand Formation | Sand and silt": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 1
+}
+},
+"osgb4000000074543632": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 7,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074543633": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand and silt": 6,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 3
+}
+},
+"osgb4000000074543634": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 2,
+"Breighton Sand Formation | Sand and silt": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 6
+}
+},
+"osgb4000000074543635": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 9
+}
+},
+"osgb4000000074543636": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand and silt": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 7,
+"Warp | Clay and silt": 1
+}
+},
+"osgb4000000074543637": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 5
+}
+},
+"osgb4000000074543638": {
+"bedrock": {
+"Mudstone": 3,
+"Mudstone and limestone, interbedded": 6
+},
+"bedrock_formation": {
+"Penarth Group": 3,
+"Scunthorpe Mudstone Formation": 6
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 7,
+"None": 2
+}
+},
+"osgb4000000074543639": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074543640": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand and silt": 3,
+"Thorganby Clay Member | Silty clay": 6
+}
+},
+"osgb4000000074543641": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 6,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 3
+}
+},
+"osgb4000000074543642": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074543643": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Thorganby Clay Member | Silty clay": 9
+}
+},
+"osgb4000000074543644": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Thorganby Clay Member | Silty clay": 9
+}
+},
+"osgb4000000074543645": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 7,
+"Flamborough Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074543646": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 7,
+"Penarth Group": 1,
+"Redcar Mudstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Head | Clay, silt and sand": 1,
+"None": 6,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074543647": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, peat and silt": 2,
+"Bielby Sand Member | Gravelly silty sand": 5,
+"Thorganby Clay Member | Silty clay": 2
+}
+},
+"osgb4000000074543648": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, peat and silt": 1,
+"Bielby Sand Member | Gravelly silty sand": 8
+}
+},
+"osgb4000000074543649": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly silty sand": 9
+}
+},
+"osgb4000000074543650": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Pocklington Gravel Formation | Sandy gravel": 9
+}
+},
+"osgb4000000074543651": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly silty sand": 8,
+"Pocklington Gravel Formation | Sandy gravel": 1
+}
+},
+"osgb4000000074543892": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 9
+}
+},
+"osgb4000000074543893": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 6,
+"None": 3
+}
+},
+"osgb4000000074543894": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 8,
+"None": 1
+}
+},
+"osgb4000000074543895": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 6,
+"None": 3
+}
+},
+"osgb4000000074543896": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 8,
+"None": 1
+}
+},
+"osgb4000000074543897": {
+"bedrock": {
+"Mudstone": 3,
+"Sandstone": 6
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 3,
+"Sherwood Sandstone Group": 6
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 9
+}
+},
+"osgb4000000074543898": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074543899": {
+"bedrock": {
+"Mudstone": 2,
+"Mudstone and limestone, interbedded": 7
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 1,
+"Penarth Group": 1,
+"Scunthorpe Mudstone Formation": 7
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 6,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 2,
+"None": 1
+}
+},
+"osgb4000000074543900": {
+"bedrock": {
+"Mudstone": 6,
+"Mudstone and limestone, interbedded": 3
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 6,
+"Scunthorpe Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 2,
+"None": 2,
+"Sutton Sand Formation | Sand": 5
+}
+},
+"osgb4000000074543901": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Mudstone": 1,
+"Ooid-limestone": 3,
+"Sandstone and siltstone, interbedded": 2,
+"Sandstone, siltstone and mudstone": 2
+},
+"bedrock_formation": {
+"Kellaways Formation And Brantingham Member (Undifferentiated)": 2,
+"Raventhorpe Beds And Kirton Cementstone Beds (Undifferentiated)": 1,
+"Thorncroft Sand Member": 2,
+"Upper Lincolnshire Limestone Member": 3,
+"West Walton Formation and Ampthill Clay Formation (Undifferentiated)": 1
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543902": {
+"bedrock": {
+"Chalk": 2,
+"Mudstone": 2,
+"Ooid-limestone": 3,
+"Sandstone, siltstone and mudstone": 2
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 1,
+"Hunstanton Formation": 1,
+"Thorncroft Sand Member": 2,
+"Upper Lincolnshire Limestone Member": 3,
+"West Walton Formation and Ampthill Clay Formation (Undifferentiated)": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074543903": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Breighton Sand Formation | Sand and silt": 2,
+"Warp | Clay and silt": 3
+}
+},
+"osgb4000000074543904": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 9
+}
+},
+"osgb4000000074543905": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 3,
+"Ooid-limestone": 1,
+"Sandstone and siltstone, interbedded": 3,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Hunstanton Formation": 1,
+"Kellaways Formation And Brantingham Member (Undifferentiated)": 3,
+"Thorncroft Sand Member": 1,
+"Upper Lincolnshire Limestone Member": 1,
+"West Walton Formation and Ampthill Clay Formation (Undifferentiated)": 3
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543906": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 6,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 3
+}
+},
+"osgb4000000074543907": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Breighton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074543908": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 8
+}
+},
+"osgb4000000074543909": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"None": 5
+}
+},
+"osgb4000000074543910": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074543911": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 3,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 6
+}
+},
+"osgb4000000074543912": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074543913": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074543914": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074543915": {
+"bedrock": {
+"Chalk": 2,
+"Mudstone": 2,
+"Ooid-limestone": 3,
+"Sandstone, siltstone and mudstone": 2
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 2,
+"Thorncroft Sand Member": 2,
+"Upper Lincolnshire Limestone Member": 3,
+"Whitby Mudstone Formation": 2
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074543916": {
+"bedrock": {
+"Mudstone": 5,
+"Mudstone and limestone, interbedded": 4
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 3,
+"Redcar Mudstone Formation": 2,
+"Scunthorpe Mudstone Formation": 4
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Bielby Sand Member | Sand and clay": 4,
+"None": 2,
+"Till, Mid Pleistocene | Diamicton": 2
+}
+},
+"osgb4000000074543917": {
+"bedrock": {
+"Chalk": 4,
+"Mudstone": 5
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 3,
+"Redcar Mudstone Formation": 5,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074543918": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074543919": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Breighton Sand Formation | Sand": 8
+}
+},
+"osgb4000000074543920": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Breighton Sand Formation | Sand": 8
+}
+},
+"osgb4000000074543921": {
+"bedrock": {
+"Mudstone": 3,
+"Sandstone": 6
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 3,
+"Sherwood Sandstone Group": 6
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 9
+}
+},
+"osgb4000000074543922": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 7,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074543925": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Breighton Sand Formation | Sand": 3,
+"None": 1,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074543931": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Thorganby Clay Member | Silty clay": 9
+}
+},
+"osgb4000000074543932": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, peat and silt": 1,
+"Skipwith Sand Member | Gravelly clayey sand": 8
+}
+},
+"osgb4000000074544176": {
+"bedrock": {
+"Mudstone": 3,
+"Sandstone": 6
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 3,
+"Sherwood Sandstone Group": 6
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 5,
+"None": 1,
+"Warp | Clay and silt": 3
+}
+},
+"osgb4000000074544177": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 8,
+"None": 1
+}
+},
+"osgb4000000074544182": {
+"bedrock": {
+"Mudstone": 3,
+"Pebbly (gravelly) sandstone": 6
+},
+"bedrock_formation": {
+"Chester Formation": 6,
+"Mercia Mudstone Group": 3
+},
+"points": 9,
+"superficial": {
+"Peat | Peat": 1,
+"Sutton Sand Formation | Sand": 8
+}
+},
+"osgb4000000074544183": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"None": 2
+}
+},
+"osgb4000000074544184": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 4,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 5
+}
+},
+"osgb4000000074544185": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 2,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 7
+}
+},
+"osgb4000000074544186": {
+"bedrock": {
+"Mudstone": 6,
+"Sandstone": 3
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 6,
+"Sherwood Sandstone Group": 3
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Breighton Sand Formation | Sand": 2,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 4
+}
+},
+"osgb4000000074544187": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 9
+}
+},
+"osgb4000000074544188": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 6,
+"None": 2,
+"Warp | Clay and silt": 1
+}
+},
+"osgb4000000074544189": {
+"bedrock": {
+"Mudstone": 5,
+"Mudstone and limestone, interbedded": 4
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 2,
+"Penarth Group": 3,
+"Scunthorpe Mudstone Formation": 4
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 7,
+"None": 2
+}
+},
+"osgb4000000074544190": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074544191": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074544192": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074544193": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074544194": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074544195": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Bielby Sand Member | Sand and clay": 3,
+"None": 1,
+"Pocklington Gravel Formation | Sandy gravel": 4
+}
+},
+"osgb4000000074544196": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074544199": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Breighton Sand Formation | Sand": 5,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 2
+}
+},
+"osgb4000000074544200": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Skipwith Sand Member | Clayey sand": 5,
+"Thorganby Clay Member | Silty clay": 4
+}
+},
+"osgb4000000074544201": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Thorganby Clay Member | Silty clay": 9
+}
+},
+"osgb4000000074544202": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Thorganby Clay Member | Silty clay": 9
+}
+},
+"osgb4000000074544203": {
+"bedrock": {
+"Mudstone": 2,
+"Sandstone": 7
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 2,
+"Sherwood Sandstone Group": 7
+},
+"points": 9,
+"superficial": {
+"Skipwith Sand Member | Clayey sand": 4,
+"Thorganby Clay Member | Silty clay": 5
+}
+},
+"osgb4000000074544209": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Skipwith Sand Member | Gravelly clayey sand": 9
+}
+},
+"osgb4000000074544461": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Sand and clay": 9
+}
+},
+"osgb4000000074544462": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, peat and silt": 2,
+"Bielby Sand Member | Gravelly silty sand": 7
+}
+},
+"osgb4000000074544463": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, peat and silt": 2,
+"Bielby Sand Member | Gravelly silty sand": 7
+}
+},
+"osgb4000000074544464": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly silty sand": 6,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 3
+}
+},
+"osgb4000000074544465": {
+"bedrock": {
+"Chalk": 5,
+"Mudstone": 4
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 3,
+"Hunstanton Formation": 1,
+"Redcar Mudstone Formation": 4,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074544466": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 1,
+"Pocklington Gravel Formation | Sandy gravel": 7
+}
+},
+"osgb4000000074544467": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Pocklington Gravel Formation | Sandy gravel": 7
+}
+},
+"osgb4000000074544476": {
+"bedrock": {
+"Mudstone": 2,
+"Sandstone": 7
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 2,
+"Sherwood Sandstone Group": 7
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly silty sand": 2,
+"Escrick Moraine Member | Gravelly sandy clay": 7
+}
+},
+"osgb4000000074544984": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074545024": {
+"bedrock": {
+"Argillaceous rock": 1,
+"Mudstone and limestone, interbedded": 2,
+"Ooid-limestone": 5,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 2,
+"Rutland Formation": 1,
+"Thorncroft Sand Member": 1,
+"Upper Lincolnshire Limestone Member": 5
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 1,
+"None": 7,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074545304": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Limestone": 5,
+"Mudstone and limestone, interbedded": 3
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"None": 5,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074545305": {
+"bedrock": {
+"Limestone": 5,
+"Mudstone and limestone, interbedded": 4
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074545306": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 5,
+"Limestone": 3,
+"Mudstone and limestone, interbedded": 1
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 9
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074545307": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 1,
+"Mudstone": 6,
+"Ooid-limestone": 1,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 1,
+"Grantham Formation": 1,
+"Lower Lincolnshire Limestone Member": 1,
+"Marlstone Rock Formation": 1,
+"Whitby Mudstone Formation": 5
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074545308": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 8
+},
+"bedrock_formation": {
+"Scunthorpe Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074545309": {
+"bedrock": {
+"Limestone": 2,
+"Mudstone": 1,
+"Mudstone and limestone, interbedded": 6
+},
+"bedrock_formation": {
+"Penarth Group": 1,
+"Scunthorpe Mudstone Formation": 8
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074545310": {
+"bedrock": {
+"Ironstone": 1,
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 7
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 1,
+"Scunthorpe Mudstone Formation": 8
+},
+"points": 9,
+"superficial": {
+"None": 6,
+"Sutton Sand Formation | Sand": 3
+}
+},
+"osgb4000000074545593": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Limestone": 6,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 9
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 1,
+"None": 5,
+"Sutton Sand Formation | Sand": 1,
+"Tufa | Calcareous tufa": 2
+}
+},
+"osgb4000000074545594": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Limestone": 5,
+"Mudstone and limestone, interbedded": 3
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 9
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074545595": {
+"bedrock": {
+"Interbedded argillaceous rock and [subequal/subordinate] limestone": 4,
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Sandstone": 3,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Grantham Formation": 1,
+"Lower Lincolnshire Limestone Member": 1,
+"Northampton Sand Formation": 1,
+"Rutland Formation, Blisworth Limestone Formation And Blisworth Clay Formation (Undifferentiated)": 4,
+"Thorncroft Sand Member": 2
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074545596": {
+"bedrock": {
+"Ironstone": 2,
+"Limestone": 2,
+"Mudstone and limestone, interbedded": 5
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 2,
+"Scunthorpe Mudstone Formation": 7
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 6,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074545597": {
+"bedrock": {
+"Mudstone": 2,
+"Mudstone and limestone, interbedded": 7
+},
+"bedrock_formation": {
+"Penarth Group": 2,
+"Scunthorpe Mudstone Formation": 7
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 1,
+"None": 1,
+"Sutton Sand Formation | Sand": 7
+}
+},
+"osgb4000000074545598": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 5,
+"Ooid-limestone": 3
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 6,
+"Upper Lincolnshire Limestone Member": 3
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074545890": {
+"bedrock": {
+"Ironstone": 6,
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 6,
+"Scunthorpe Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"None": 7,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074545891": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone": 3,
+"Mudstone and limestone, interbedded": 5
+},
+"bedrock_formation": {
+"Penarth Group": 3,
+"Scunthorpe Mudstone Formation": 6
+},
+"points": 9,
+"superficial": {
+"None": 7,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074545892": {
+"bedrock": {
+"Ironstone": 9
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 9
+},
+"points": 9,
+"superficial": {
+"None": 5,
+"Sutton Sand Formation | Sand": 4
+}
+},
+"osgb4000000074545893": {
+"bedrock": {
+"Ironstone": 9
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 9
+},
+"points": 9,
+"superficial": {
+"None": 5,
+"Sutton Sand Formation | Sand": 4
+}
+},
+"osgb4000000074545894": {
+"bedrock": {
+"Ironstone": 6,
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 6,
+"Scunthorpe Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074545895": {
+"bedrock": {
+"Limestone": 2,
+"Mudstone": 3,
+"Mudstone and limestone, interbedded": 4
+},
+"bedrock_formation": {
+"Penarth Group": 3,
+"Scunthorpe Mudstone Formation": 6
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074545896": {
+"bedrock": {
+"Mudstone": 8,
+"Mudstone and limestone, interbedded": 1
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 5,
+"Penarth Group": 3,
+"Scunthorpe Mudstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 8,
+"Warp | Clay and silt": 1
+}
+},
+"osgb4000000074546184": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 5,
+"Warp | Clay and silt": 4
+}
+},
+"osgb4000000074546185": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 9
+}
+},
+"osgb4000000074546186": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Clarborough Member": 5,
+"Mercia Mudstone Group": 4
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074546187": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 1,
+"None": 7,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074546188": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Clarborough Member": 1,
+"Mercia Mudstone Group": 8
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 4,
+"Peat | Peat": 2,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074546189": {
+"bedrock": {
+"Ironstone": 6,
+"Mudstone and limestone, interbedded": 3
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 6,
+"Scunthorpe Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 2,
+"None": 6,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074546476": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074546477": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074546478": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074546479": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Warp | Clay and silt": 5
+}
+},
+"osgb4000000074546480": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Warp | Clay and silt": 6
+}
+},
+"osgb4000000074546481": {
+"bedrock": {
+"Ironstone": 6,
+"Mudstone": 3
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 6,
+"Mercia Mudstone Group": 1,
+"Penarth Group": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Blown sand | Sand": 1,
+"None": 5,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074546764": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Warp | Clay and silt": 6
+}
+},
+"osgb4000000074546765": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 7,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074546766": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 5,
+"Sutton Sand Formation | Sand": 4
+}
+},
+"osgb4000000074546767": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074546768": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 1,
+"Sutton Sand Formation | Sand": 8
+}
+},
+"osgb4000000074546769": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Sutton Sand Formation | Sand": 7
+}
+},
+"osgb4000000074546770": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"None": 1,
+"Warp | Clay and silt": 1
+}
+},
+"osgb4000000074546772": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 1,
+"Lacustrine beach deposits | Sand and gravel": 3,
+"None": 2,
+"Warp | Clay and silt": 2
+}
+},
+"osgb4000000074546773": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 5,
+"Lacustrine beach deposits | Sand and gravel": 4
+}
+},
+"osgb4000000074546774": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Breighton Sand Formation | Sand": 8
+}
+},
+"osgb4000000074546776": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 1,
+"Lacustrine beach deposits | Sand and gravel": 3,
+"None": 4
+}
+},
+"osgb4000000074547001": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 1,
+"None": 4
+}
+},
+"osgb4000000074547065": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074547066": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 4,
+"Peat | Peat": 1,
+"Sutton Sand Formation | Sand": 3
+}
+},
+"osgb4000000074547067": {
+"bedrock": {
+"Mudstone and limestone, interbedded": 5,
+"Ooid-limestone": 4
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 7,
+"Upper Lincolnshire Limestone Member": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074547068": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 8
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 4,
+"Ferriby Chalk Formation": 1,
+"Kimmeridge Clay Formation": 4
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand and silt": 6,
+"None": 3
+}
+},
+"osgb4000000074547069": {
+"bedrock": {
+"Chalk": 2,
+"Mudstone": 7
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 3,
+"Ferriby Chalk Formation": 1,
+"Hunstanton Formation": 1,
+"Kimmeridge Clay Formation": 4
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand and silt": 4,
+"None": 5
+}
+},
+"osgb4000000074547070": {
+"bedrock": {
+"Limestone": 2,
+"Mudstone and limestone, interbedded": 7
+},
+"bedrock_formation": {
+"Lower Lincolnshire Limestone Member": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074547071": {
+"bedrock": {
+"Ironstone": 3,
+"Limestone": 3,
+"Mudstone": 3
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 1,
+"Lower Lincolnshire Limestone Member": 3,
+"Pecten Ironstone Member": 3,
+"Whitby Mudstone Formation": 2
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 6,
+"None": 3
+}
+},
+"osgb4000000074547364": {
+"bedrock": {
+"Ironstone": 4,
+"Limestone": 2,
+"Mudstone and limestone, interbedded": 3
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 4,
+"Scunthorpe Mudstone Formation": 5
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 9
+}
+},
+"osgb4000000074547365": {
+"bedrock": {
+"Ironstone": 4,
+"Limestone": 4,
+"Mudstone and limestone, interbedded": 1
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 4,
+"Scunthorpe Mudstone Formation": 5
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074547366": {
+"bedrock": {
+"Chalk": 2,
+"Mudstone": 7
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 6,
+"Ferriby Chalk Formation": 1,
+"Hunstanton Formation": 1,
+"Kimmeridge Clay Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Breighton Sand Formation | Sand and silt": 4,
+"None": 2
+}
+},
+"osgb4000000074547367": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 6,
+"Tidal flat deposits | Clay and silt": 3
+}
+},
+"osgb4000000074547368": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 2,
+"Mudstone and limestone, interbedded": 4,
+"Ooid-limestone": 2,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Grantham Formation": 1,
+"Lower Lincolnshire Limestone Member": 6,
+"Upper Lincolnshire Limestone Member": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"None": 6
+}
+},
+"osgb4000000074547369": {
+"bedrock": {
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 2,
+"Limestone": 3,
+"Mudstone and limestone, interbedded": 1,
+"Sandstone": 1,
+"Sandstone, siltstone and mudstone": 2
+},
+"bedrock_formation": {
+"Grantham Formation": 2,
+"Lower Lincolnshire Limestone Member": 6,
+"Northampton Sand Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074547374": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Breighton Sand Formation | Sand": 2,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 2,
+"Lacustrine beach deposits | Sand and gravel": 5
+}
+},
+"osgb4000000074547652": {
+"bedrock": {
+"Ironstone": 5,
+"Limestone": 3,
+"Mudstone and limestone, interbedded": 1
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 5,
+"Scunthorpe Mudstone Formation": 4
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074547653": {
+"bedrock": {
+"Ironstone": 7,
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 1
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 7,
+"Scunthorpe Mudstone Formation": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 1,
+"None": 6
+}
+},
+"osgb4000000074547654": {
+"bedrock": {
+"Limestone": 7,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Scunthorpe Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Blown sand | Sand": 8
+}
+},
+"osgb4000000074547655": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 2,
+"Interbedded limestone and [subequal/subordinate] argillaceous rocks": 1,
+"Mudstone": 4,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 2,
+"Lower Lincolnshire Limestone Member": 3,
+"Marlstone Rock Formation": 2,
+"Whitby Mudstone Formation": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 4
+}
+},
+"osgb4000000074547656": {
+"bedrock": {
+"Ironstone": 1,
+"Limestone": 2,
+"Mudstone": 1,
+"Mudstone and limestone, interbedded": 5
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 1,
+"Penarth Group": 1,
+"Scunthorpe Mudstone Formation": 7
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074547657": {
+"bedrock": {
+"Mudstone and limestone, interbedded": 9
+},
+"bedrock_formation": {
+"Scunthorpe Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Blown sand | Sand": 6,
+"Breighton Sand Formation | Sand and silt": 1,
+"None": 1
+}
+},
+"osgb4000000074547659": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Hemingbrough Glaciolacustrine Formation | Silty clay": 2,
+"Lacustrine beach deposits | Sand and gravel": 1,
+"None": 5
+}
+},
+"osgb4000000074547943": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Warp | Clay and silt": 7
+}
+},
+"osgb4000000074547944": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone": 8
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 7,
+"Penarth Group": 1,
+"Scunthorpe Mudstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"Head | Clay, silt, sand and gravel": 1,
+"Tidal flat deposits | Clay and silt": 1
+}
+},
+"osgb4000000074547945": {
+"bedrock": {
+"Ironstone": 1,
+"Limestone": 4,
+"Mudstone and limestone, interbedded": 4
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 1,
+"Scunthorpe Mudstone Formation": 8
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 4,
+"None": 5
+}
+},
+"osgb4000000074547946": {
+"bedrock": {
+"Ironstone": 2,
+"Mudstone": 3,
+"Mudstone and limestone, interbedded": 4
+},
+"bedrock_formation": {
+"Frodingham Ironstone Member": 2,
+"Penarth Group": 3,
+"Scunthorpe Mudstone Formation": 4
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 3,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 5
+}
+},
+"osgb4000000074547948": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 5,
+"Warp | Clay and silt": 1
+}
+},
+"osgb4000000074547954": {
+"bedrock": {
+"Chalk": 6,
+"Mudstone": 3
+},
+"bedrock_formation": {
+"Ancholme Group": 3,
+"Burnham Chalk Formation": 1,
+"Ferriby Chalk Formation": 2,
+"Welton Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 1,
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074547955": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 6,
+"Sandstone and siltstone, interbedded": 2
+},
+"bedrock_formation": {
+"Ancholme Group": 6,
+"Brantingham Member": 2,
+"Ferriby Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Bielby Sand Member | Gravelly sand": 1,
+"Breighton Sand Formation | Sand and silt": 2,
+"None": 1,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074549899": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 5,
+"Welton Chalk Formation": 4
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074549900": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074549913": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone": 3,
+"Sandstone, siltstone and mudstone": 5
+},
+"bedrock_formation": {
+"Blisworth Clay Formation": 2,
+"Cornbrash Formation": 1,
+"Kellaways Formation": 5,
+"Oxford Clay Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074549917": {
+"bedrock": {
+"Mudstone": 4,
+"Sandstone and siltstone, interbedded": 5
+},
+"bedrock_formation": {
+"Kellaways Clay Member": 2,
+"Kellaways Sand Member": 5,
+"Oxford Clay Formation": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 7,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074549919": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone and limestone, interbedded": 4,
+"Sandstone": 4
+},
+"bedrock_formation": {
+"Carstone Formation": 4,
+"Hunstanton Formation": 1,
+"Roach Formation": 4
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 5,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 3
+}
+},
+"osgb4000000074550238": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"None": 4,
+"Till, Mid Pleistocene | Diamicton": 2
+}
+},
+"osgb4000000074550240": {
+"bedrock": {
+"Mudstone": 4,
+"Sandstone and siltstone, interbedded": 5
+},
+"bedrock_formation": {
+"Kellaways Clay Member": 3,
+"Kellaways Sand Member": 5,
+"Oxford Clay Formation": 1
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074550241": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone": 2,
+"Sandstone and siltstone, interbedded": 6
+},
+"bedrock_formation": {
+"Cornbrash Formation": 1,
+"Kellaways Clay Member": 2,
+"Kellaways Sand Member": 6
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074550243": {
+"bedrock": {
+"Mudstone": 6,
+"Sandstone and siltstone, interbedded": 3
+},
+"bedrock_formation": {
+"Blisworth Clay Formation": 1,
+"Kellaways Clay Member": 2,
+"Kellaways Sand Member": 3,
+"Oxford Clay Formation": 3
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 5,
+"Till, Mid Pleistocene | Diamicton": 3
+}
+},
+"osgb4000000074552125": {
+"bedrock": {
+"Mudstone": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 8,
+"Spilsby Sandstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Blown sand | Sand": 1,
+"None": 6,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074552127": {
+"bedrock": {
+"Ironstone": 1,
+"Mudstone": 8
+},
+"bedrock_formation": {
+"Claxby Ironstone Formation": 1,
+"Kimmeridge Clay Formation": 8
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 1,
+"None": 7,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074552131": {
+"bedrock": {
+"Chalk": 2,
+"Limestone": 3,
+"Mudstone": 3,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Ferriby Chalk Formation": 1,
+"Hunstanton Formation": 1,
+"Kimmeridge Clay Formation": 2,
+"Tealby Formation": 1,
+"Tealby Limestone Member": 3
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074552132": {
+"bedrock": {
+"Mudstone": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Kimmeridge Clay Formation": 8
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 4,
+"None": 3,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074552133": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sutton Sand Formation | Sand": 9
+}
+},
+"osgb4000000074552134": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Mid Pleistocene | Diamicton": 9
+}
+},
+"osgb4000000074552135": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Till, Mid Pleistocene | Diamicton": 7
+}
+},
+"osgb4000000074552136": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 3,
+"Till, Mid Pleistocene | Diamicton": 5
+}
+},
+"osgb4000000074552453": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 7,
+"Welton Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074552454": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074552456": {
+"bedrock": {
+"Chalk": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Ferriby Chalk Formation": 5,
+"Hunstanton Formation": 1,
+"Welton Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 2,
+"None": 5
+}
+},
+"osgb4000000074552457": {
+"bedrock": {
+"Chalk": 7,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 4,
+"Hunstanton Formation": 2,
+"Roach Formation": 2,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 2,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 6
+}
+},
+"osgb4000000074552458": {
+"bedrock": {
+"Chalk": 4,
+"Limestone": 2,
+"Mudstone and limestone, interbedded": 2,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Ferriby Chalk Formation": 1,
+"Hunstanton Formation": 3,
+"Roach Formation": 2,
+"Tealby Limestone Member": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 3,
+"None": 5
+}
+},
+"osgb4000000074552459": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074554044": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 6,
+"Welton Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074554058": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Blown sand | Sand": 6,
+"None": 1,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074554061": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074554062": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Blown sand | Sand": 4,
+"Sutton Sand Formation | Sand": 1,
+"Till, Mid Pleistocene | Diamicton": 2
+}
+},
+"osgb4000000074554867": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074555223": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sand and gravel of uncertain age and origin | Sand and gravel": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074555224": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sand and gravel of uncertain age and origin | Sand and gravel": 4,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074555225": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074555227": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Escrick Moraine Member | Clay, sand and gravel": 5,
+"Escrick Moraine Member | Sand and gravel": 4
+}
+},
+"osgb4000000074555229": {
+"bedrock": {
+"Sandstone": 9
+},
+"bedrock_formation": {
+"Sherwood Sandstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Bielby Sand Member | Gravelly silty sand": 4,
+"Escrick Moraine Member | Clay, sand and gravel": 3,
+"Vale Of York Formation | Clay, sand and gravel": 1
+}
+},
+"osgb4000000074555231": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Bielby Sand Member | Gravelly silty sand": 3,
+"Escrick Moraine Member | Clay, sand and gravel": 1,
+"Thorganby Clay Member | Clay and silt": 5
+}
+},
+"osgb4000000074555592": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 4,
+"Flamborough Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074555593": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074555594": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074555595": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 4,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074555596": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 3,
+"Flamborough Chalk Formation": 6
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074555597": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074555598": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074555991": {
+"bedrock": {
+"Chalk": 7,
+"Mudstone": 2
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 3,
+"Redcar Mudstone Formation": 2,
+"Welton Chalk Formation": 4
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074556362": {
+"bedrock": {
+"Mudstone": 7,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Lias Group": 2,
+"Penarth Group": 1,
+"Redcar Mudstone Formation": 6
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits | Clayey gravel": 1,
+"Till, Mid Pleistocene | Clay and gravel": 5,
+"Till, Mid Pleistocene | Clay, sand and gravel": 3
+}
+},
+"osgb4000000074556363": {
+"bedrock": {
+"Chalk": 6,
+"Mudstone": 3
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 5,
+"Hunstanton Formation": 1,
+"Redcar Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074556732": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074556733": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay and silt": 1,
+"None": 5,
+"Pocklington Gravel Formation | Sandy gravel": 3
+}
+},
+"osgb4000000074557474": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay and silt": 4,
+"Bielby Sand Member | Gravelly silty sand": 4,
+"None": 1
+}
+},
+"osgb4000000074557475": {
+"bedrock": {
+"Chalk": 5,
+"Interbedded sandstone and [subequal/subordinate] limestone": 4
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 5,
+"Lebberston Member": 4
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074557835": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074557836": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074568584": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074568585": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"Interglacial beach deposits | Sand and gravel": 2,
+"None": 1,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074568586": {
+"bedrock": {
+"Chalk": 5,
+"Mudstone": 2,
+"Sandstone": 2
+},
+"bedrock_formation": {
+"Carstone Formation": 2,
+"Ferriby Chalk Formation": 5,
+"Kimmeridge Clay Formation": 2
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 1,
+"Head | Clay, silt, sand and gravel": 2,
+"None": 4,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074568587": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 8
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 1,
+"Kimmeridge Clay Formation": 8
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 4,
+"None": 2,
+"Sutton Sand Formation | Sand": 3
+}
+},
+"osgb4000000074568588": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 7,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Carstone Formation": 1,
+"Ferriby Chalk Formation": 1,
+"Kimmeridge Clay Formation": 7
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 5,
+"Sutton Sand Formation | Sand": 4
+}
+},
+"osgb4000000074568589": {
+"bedrock": {
+"Mudstone": 8,
+"Mudstone and siltstone": 1
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 8,
+"West Walton Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 3,
+"Glaciolacustrine deposits | Clay and silt": 1,
+"Glaciolacustrine deposits | Sand and gravel": 2,
+"None": 1,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074568590": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568591": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568592": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568593": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568594": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074568595": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074568596": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568597": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 3,
+"Flamborough Chalk Formation": 6
+},
+"points": 9,
+"superficial": {
+"Sand and gravel of uncertain age and origin | Sand and gravel": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074568598": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074568599": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568933": {
+"bedrock": {
+"Mudstone": 8,
+"Mudstone and siltstone": 1
+},
+"bedrock_formation": {
+"Kellaways Clay Member": 1,
+"Oxford Clay Formation": 7,
+"West Walton Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciolacustrine deposits | Clay and silt": 1,
+"Glaciolacustrine deposits | Sand and gravel": 5,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074568934": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 1,
+"Glaciolacustrine deposits | Sand and gravel": 6,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 1
+}
+},
+"osgb4000000074568935": {
+"bedrock": {
+"Mudstone": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Elsham Sandstone Member": 1,
+"Kimmeridge Clay Formation": 8
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 4,
+"Glaciolacustrine deposits | Clay and silt": 1,
+"Sutton Sand Formation | Sand": 4
+}
+},
+"osgb4000000074568936": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 8
+},
+"bedrock_formation": {
+"Hunstanton Formation": 1,
+"Kimmeridge Clay Formation": 8
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 8,
+"Head | Clay, silt, sand and gravel": 1
+}
+},
+"osgb4000000074568937": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074568938": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074568939": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 4,
+"Flamborough Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074568940": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074568941": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074568942": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568943": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 5
+}
+},
+"osgb4000000074568944": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Lacustrine deposits | Sand, silt and clay": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074568945": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074568946": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074568947": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074568948": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569284": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 7,
+"Flamborough Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"None": 1,
+"Tidal flat deposits | Clay and silt": 6,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074569285": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569286": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569287": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569288": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569289": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 3,
+"None": 1,
+"Peat | Peat": 1,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074569290": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Sand and gravel of uncertain age and origin | Sand and gravel": 5,
+"Tidal flat deposits | Clay and silt": 4
+}
+},
+"osgb4000000074569291": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 2,
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074569292": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 3,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074569293": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569294": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 3,
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074569295": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 6,
+"Flamborough Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"None": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569296": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569297": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569299": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 5,
+"Till, Devensian | Diamicton": 3
+}
+},
+"osgb4000000074569300": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 4,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074569302": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 8,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074569629": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074569630": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569631": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569632": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569633": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 2,
+"Kimmeridge Clay Formation": 7
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 3,
+"Breighton Sand Formation | Sand and silt": 4,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 1
+}
+},
+"osgb4000000074569634": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 3,
+"Kimmeridge Clay Formation": 6
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 6,
+"Breighton Sand Formation | Sand and silt": 1,
+"None": 2
+}
+},
+"osgb4000000074569635": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 3,
+"Flamborough Chalk Formation": 6
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569636": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569637": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569638": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569639": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569640": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569641": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074569642": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074569644": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569645": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569646": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569647": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 6,
+"Till, Devensian | Diamicton": 3
+}
+},
+"osgb4000000074569954": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569955": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Lacustrine deposits | Sand, silt and clay": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074569956": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074569957": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 8,
+"Flamborough Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569958": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Tidal flat deposits | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074569960": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 2,
+"Welton Chalk Formation": 7
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 7
+}
+},
+"osgb4000000074569961": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074569962": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Head | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074569963": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074569964": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569965": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074569966": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074569967": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074569968": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074569969": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569970": {
+"bedrock": {
+"Chalk": 8,
+"Unknown": 1
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 8,
+"Unknown": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 3,
+"None": 1,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074569971": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074569972": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570164": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074570307": {
+"bedrock": {
+"Chalk": 8,
+"Unknown": 1
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 8,
+"Unknown": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Beach and Tidal Flat Deposits (Undifferentiated) | Clay, silt and sand": 1,
+"Blown sand | Sand": 1,
+"None": 1,
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074570308": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 4,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074570309": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074570310": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074570311": {
+"bedrock": {
+"Chalk": 8,
+"Mudstone": 1
+},
+"bedrock_formation": {
+"Ancholme Group": 1,
+"Burnham Chalk Formation": 1,
+"Ferriby Chalk Formation": 1,
+"Welton Chalk Formation": 6
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074570312": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570313": {
+"bedrock": {
+"Chalk": 7,
+"Unknown": 2
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 7,
+"Unknown": 2
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Beach and Tidal Flat Deposits (Undifferentiated) | Clay, silt and sand": 1,
+"None": 2,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074570314": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570315": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074570316": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570317": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 5,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074570318": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074570678": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074570679": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570680": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 1,
+"Flamborough Chalk Formation": 8
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074570681": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074570682": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 6,
+"Flamborough Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570683": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074570684": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074570685": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 4,
+"Rowe Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"Lacustrine deposits | Sand, silt and clay": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074570686": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074570687": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074570688": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Kelsey Hill Gravels (Beds) | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074571035": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 7,
+"Tidal flat deposits | Sand and gravel": 2
+}
+},
+"osgb4000000074571036": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074571037": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074571038": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 4,
+"Flamborough Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074571041": {
+"bedrock": {
+"Chalk": 8,
+"Unknown": 1
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 8,
+"Unknown": 1
+},
+"points": 9,
+"superficial": {
+"Beach deposits | Sand and gravel": 1,
+"None": 1,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074571042": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 4,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074571043": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074571045": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074571046": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074571047": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074571390": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074571391": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074571393": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074571394": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074571395": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Kelsey Hill Gravels (Beds) | Clay and silt": 1,
+"Kelsey Hill Gravels (Beds) | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074571396": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Kelsey Hill Gravels (Beds) | Sand and gravel": 4,
+"Till, Devensian | Diamicton": 3
+}
+},
+"osgb4000000074571397": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Tidal flat deposits | Clay and silt": 3,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074571739": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074571740": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 6,
+"None": 1
+}
+},
+"osgb4000000074571741": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074571742": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 4,
+"Welton Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074571743": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074571744": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Kelsey Hill Gravels (Beds) | Clay and silt": 2,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074571745": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Tidal flat deposits | Clay and silt": 6,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074571746": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074571747": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Kelsey Hill Gravels (Beds) | Clay and silt": 1,
+"Kelsey Hill Gravels (Beds) | Sand and gravel": 4,
+"None": 2,
+"Tidal flat deposits | Clay and silt": 2
+}
+},
+"osgb4000000074571748": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074571749": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074571750": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Marine deposits | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074571752": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074572085": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572086": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 8,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074572087": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 4,
+"Welton Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 1,
+"None": 5
+}
+},
+"osgb4000000074572088": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 1,
+"Welton Chalk Formation": 8
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 3,
+"None": 5
+}
+},
+"osgb4000000074572089": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 5,
+"Hunstanton Formation": 2,
+"Welton Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 5,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 1,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 2
+}
+},
+"osgb4000000074572090": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074572091": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 5,
+"Flamborough Chalk Formation": 4
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074572092": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572093": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572094": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572243": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074572411": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572412": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572413": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074572414": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 5,
+"Flamborough Chalk Formation": 4
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074572415": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074572416": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074572417": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074572418": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074572750": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 4,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074572751": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074572752": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Beach and Tidal Flat Deposits (Undifferentiated) | Clay, silt and sand": 3,
+"Tidal flat deposits | Clay and silt": 6
+}
+},
+"osgb4000000074572753": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 8,
+"Flamborough Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572754": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074572755": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 8,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074572756": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572757": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074572758": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074572759": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 8,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074572760": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074573093": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Glaciolacustrine deposits, Devensian | Clay and silt": 1,
+"None": 3,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074573094": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074573095": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074573096": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074573097": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074573098": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Tidal flat deposits | Clay and silt": 7
+}
+},
+"osgb4000000074573099": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074573100": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Tidal flat deposits | Clay and silt": 7
+}
+},
+"osgb4000000074573101": {
+"bedrock": {
+"Chalk": 8,
+"Unknown": 1
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 8,
+"Unknown": 1
+},
+"points": 9,
+"superficial": {
+"Marine deposits | Sand and gravel": 2,
+"None": 1,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074573102": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074573103": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074573104": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 6,
+"Rowe Chalk Formation": 3
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074573105": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 5,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074573428": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074573429": {
+"bedrock": {
+"Chalk": 3,
+"Mudstone": 6
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 1,
+"Kimmeridge Clay Formation": 6,
+"Welton Chalk Formation": 2
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074573430": {
+"bedrock": {
+"Mudstone": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 8,
+"Spilsby Sandstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074573431": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"River Terrace Deposits (Undifferentiated) | Sand and gravel": 1,
+"Sutton Sand Formation | Sand": 7
+}
+},
+"osgb4000000074573432": {
+"bedrock": {
+"Chalk": 1,
+"Mudstone": 6,
+"Sandstone": 2
+},
+"bedrock_formation": {
+"Carstone Formation": 2,
+"Ferriby Chalk Formation": 1,
+"Kimmeridge Clay Formation": 6
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 1,
+"Peat | Peat": 2,
+"Sutton Sand Formation | Sand": 5
+}
+},
+"osgb4000000074573433": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074573434": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074573435": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074573437": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074573438": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074573439": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074573440": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074573441": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 4,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074573442": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074573765": {
+"bedrock": {
+"Chalk": 3,
+"Mudstone": 6
+},
+"bedrock_formation": {
+"Ferriby Chalk Formation": 2,
+"Kimmeridge Clay Formation": 6,
+"Welton Chalk Formation": 1
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 5,
+"Head | Clay, silt, sand and gravel": 1,
+"None": 3
+}
+},
+"osgb4000000074573766": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 4,
+"Head | Clay, silt, sand and gravel": 2,
+"None": 3
+}
+},
+"osgb4000000074573767": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Kimmeridge Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 2,
+"None": 1,
+"Sutton Sand Formation | Sand": 6
+}
+},
+"osgb4000000074573768": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 1,
+"Glaciolacustrine deposits, Devensian | Clay and silt": 1,
+"None": 1,
+"Sutton Sand Formation | Sand": 1,
+"Till, Mid Pleistocene | Diamicton": 5
+}
+},
+"osgb4000000074573769": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Ampthill Clay Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 4,
+"Sutton Sand Formation | Sand": 1,
+"Till, Mid Pleistocene | Diamicton": 4
+}
+},
+"osgb4000000074573770": {
+"bedrock": {
+"Mudstone": 6,
+"Mudstone and siltstone": 3
+},
+"bedrock_formation": {
+"Oxford Clay Formation": 6,
+"West Walton Formation": 3
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 9
+}
+},
+"osgb4000000074573771": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Welton Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 4,
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 4
+}
+},
+"osgb4000000074573772": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 4,
+"Welton Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074573773": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 2,
+"Welton Chalk Formation": 7
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074573774": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 4,
+"Welton Chalk Formation": 5
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074573775": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074573776": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 7,
+"Till, Devensian | Diamicton": 2
+}
+},
+"osgb4000000074573777": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 4,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074573778": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Sand and gravel of uncertain age and origin | Sand and gravel": 1,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074573779": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074573780": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 6
+}
+},
+"osgb4000000074573781": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 3,
+"Till, Devensian | Diamicton": 5
+}
+},
+"osgb4000000074573782": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 4,
+"Glaciofluvial deposits, Devensian | Sand and gravel": 5
+}
+},
+"osgb4000000074573783": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"Till, Devensian | Diamicton": 8
+}
+},
+"osgb4000000074573784": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 3,
+"Till, Devensian | Diamicton": 6
+}
+},
+"osgb4000000074574337": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 4,
+"Limestone": 1,
+"Mudstone": 3,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 1,
+"Grantham Formation": 1,
+"Lincolnshire Limestone Formation": 1,
+"Marlstone Rock Formation": 4,
+"Whitby Mudstone Formation": 2
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074574338": {
+"bedrock": {
+"Limestone": 9
+},
+"bedrock_formation": {
+"Lincolnshire Limestone Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074574339": {
+"bedrock": {
+"Argillaceous rock": 1,
+"Limestone": 8
+},
+"bedrock_formation": {
+"Blisworth Limestone Formation": 8,
+"Rutland Formation": 1
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074574340": {
+"bedrock": {
+"Argillaceous rock": 5,
+"Limestone": 4
+},
+"bedrock_formation": {
+"Blisworth Limestone Formation": 4,
+"Rutland Formation": 5
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074574341": {
+"bedrock": {
+"Limestone": 2,
+"Mudstone": 5,
+"Sandstone, siltstone and mudstone": 2
+},
+"bedrock_formation": {
+"Grantham Formation": 2,
+"Lincolnshire Limestone Formation": 2,
+"Whitby Mudstone Formation": 5
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074574603": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 3,
+"Mudstone": 3,
+"Sandstone, siltstone and mudstone": 3
+},
+"bedrock_formation": {
+"Grantham Formation": 3,
+"Marlstone Rock Formation": 3,
+"Whitby Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074574604": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 2,
+"Ferruginous sandstone": 1,
+"Mudstone": 6
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 3,
+"Marlstone Rock Formation": 2,
+"Northampton Sand Formation": 1,
+"Whitby Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 6,
+"Till, Mid Pleistocene | Diamicton": 2
+}
+},
+"osgb4000000074574605": {
+"bedrock": {
+"Mudstone": 3,
+"Mudstone and limestone, interbedded": 6
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 3,
+"Scunthorpe Mudstone Formation": 6
+},
+"points": 9,
+"superficial": {
+"Till, Mid Pleistocene | Diamicton": 9
+}
+},
+"osgb4000000074574606": {
+"bedrock": {
+"Argillaceous rock": 2,
+"Limestone": 5,
+"Mudstone and limestone, interbedded": 2
+},
+"bedrock_formation": {
+"Blisworth Limestone Formation": 5,
+"Lower Lincolnshire Limestone Member": 2,
+"Rutland Formation": 2
+},
+"points": 9,
+"superficial": {
+"None": 8,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074574873": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 6,
+"Mudstone": 3
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 3,
+"Marlstone Rock Formation": 6
+},
+"points": 9,
+"superficial": {
+"None": 6,
+"Till, Mid Pleistocene | Diamicton": 3
+}
+},
+"osgb4000000074574874": {
+"bedrock": {
+"Limestone": 9
+},
+"bedrock_formation": {
+"Lincolnshire Limestone Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 9
+}
+},
+"osgb4000000074574880": {
+"bedrock": {
+"Limestone": 7,
+"Mudstone": 1,
+"Ooid-limestone": 1
+},
+"bedrock_formation": {
+"Blisworth Clay Formation": 1,
+"Blisworth Limestone Formation": 7,
+"Upper Lincolnshire Limestone Member": 1
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 2,
+"None": 6,
+"Sutton Sand Formation | Sand": 1
+}
+},
+"osgb4000000074574881": {
+"bedrock": {
+"Ooid-limestone": 8,
+"Sandstone": 1
+},
+"bedrock_formation": {
+"Thorncroft Sand Member": 1,
+"Upper Lincolnshire Limestone Member": 8
+},
+"points": 9,
+"superficial": {
+"Glaciolacustrine deposits | Sand and gravel": 6,
+"None": 3
+}
+},
+"osgb4000000074574882": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 3,
+"Ferruginous sandstone": 2,
+"Mudstone": 3,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Grantham Formation": 1,
+"Marlstone Rock Formation": 3,
+"Northampton Sand Formation": 2,
+"Whitby Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074574883": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 3,
+"Mudstone": 6
+},
+"bedrock_formation": {
+"Marlstone Rock Formation": 3,
+"Whitby Mudstone Formation": 6
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 3,
+"None": 5,
+"Till, Mid Pleistocene | Diamicton": 1
+}
+},
+"osgb4000000074574884": {
+"bedrock": {
+"Ferruginous sandstone": 1,
+"Limestone": 3,
+"Mudstone": 4,
+"Ooid-limestone": 1
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 3,
+"Lower Lincolnshire Limestone Member": 4,
+"Northampton Sand Formation": 1,
+"Whitby Mudstone Formation": 1
+},
+"points": 9,
+"superficial": {
+"Head | Clay, silt, sand and gravel": 1,
+"None": 8
+}
+},
+"osgb4000000074574885": {
+"bedrock": {
+"Limestone": 2,
+"Mudstone and limestone, interbedded": 7
+},
+"bedrock_formation": {
+"Scunthorpe Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"None": 7
+}
+},
+"osgb4000000074575140": {
+"bedrock": {
+"Limestone": 1,
+"Mudstone and limestone, interbedded": 8
+},
+"bedrock_formation": {
+"Scunthorpe Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Sutton Sand Formation | Sand": 7
+}
+},
+"osgb4000000074575428": {
+"bedrock": {
+"Mudstone and limestone, interbedded": 9
+},
+"bedrock_formation": {
+"Scunthorpe Mudstone Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Mid Pleistocene | Diamicton": 9
+}
+},
+"osgb4000000074575429": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 2,
+"Penarth Group": 7
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 9
+}
+},
+"osgb4000000074575722": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Mid Pleistocene | Sand and gravel": 3,
+"River Terrace Deposits, 1 | Sand and gravel": 3,
+"Sutton Sand Formation | Sand": 3
+}
+},
+"osgb4000000074576005": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Clarborough Member": 7,
+"Mercia Mudstone Group": 2
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Sutton Sand Formation | Sand": 7
+}
+},
+"osgb4000000074580268": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"None": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074582035": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Rowe Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074582113": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial sheet deposits, Devensian | Sand and gravel": 8,
+"Till, Devensian | Diamicton": 1
+}
+},
+"osgb4000000074582117": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Till, Devensian | Diamicton": 9
+}
+},
+"osgb4000000074585591": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Glaciofluvial deposits, Devensian | Sand and gravel": 5,
+"Head | Clay, silt, sand and gravel": 2,
+"None": 2
+}
+},
+"osgb4000000074784149": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay and silt": 1,
+"Pocklington Gravel Formation | Sandy gravel": 8
+}
+},
+"osgb4000000074810162": {
+"bedrock": {
+"Mudstone": 9
+},
+"bedrock_formation": {
+"Mercia Mudstone Group": 9
+},
+"points": 9,
+"superficial": {
+"Thorganby Clay Member | Silty clay": 9
+}
+},
+"osgb4000000074810693": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074810694": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Burnham Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074813514": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074813519": {
+"bedrock": {
+"Ferruginous limestone and ferruginous sandstone": 2,
+"Mudstone": 5,
+"Sandstone": 1,
+"Sandstone, siltstone and mudstone": 1
+},
+"bedrock_formation": {
+"Charmouth Mudstone Formation": 2,
+"Grantham Formation": 1,
+"Marlstone Rock Formation": 2,
+"Northampton Sand Formation": 1,
+"Whitby Mudstone Formation": 3
+},
+"points": 9,
+"superficial": {
+"Blown sand | Sand": 4,
+"None": 3,
+"Sutton Sand Formation | Sand": 2
+}
+},
+"osgb4000000074813592": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 9
+}
+},
+"osgb4000000074813702": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Alluvium | Clay, silt, sand and gravel": 2,
+"Till, Devensian | Diamicton": 7
+}
+},
+"osgb4000000074813907": {
+"bedrock": {
+"Chalk": 9
+},
+"bedrock_formation": {
+"Flamborough Chalk Formation": 9
+},
+"points": 9,
+"superficial": {
+"Tidal flat deposits | Clay and silt": 8,
+"Tidal flat deposits | Sand and gravel": 1
+}
+}
+}

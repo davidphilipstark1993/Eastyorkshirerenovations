@@ -201,6 +201,30 @@ def voa_profile(codes, bp, ty):
         },
     }
 
+# ---------------------------------------------------------------- coast
+# Approximate shorelines (lon, lat), traced at roughly 1-3 km intervals from
+# OS mapping: the North Sea coast from Bridlington to Spurn and Cleethorpes to
+# Tetney, and both banks of the Humber to Trent Falls. Accurate to about a
+# kilometre, so the pages only ever say "about N km".
+NORTH_SEA = [(-0.19, 54.083), (-0.205, 53.977), (-0.158, 53.912), (-0.135, 53.876), (-0.08, 53.83), (-0.01, 53.77), (0.035, 53.73), (0.06, 53.705), (0.12, 53.65), (0.14, 53.62), (0.11, 53.58)], [(-0.02, 53.56), (0.02, 53.52), (0.04, 53.49)]
+HUMBER = [(0.11, 53.58), (0.0, 53.67), (-0.23, 53.72), (-0.33, 53.74), (-0.44, 53.715), (-0.51, 53.715), (-0.57, 53.72), (-0.67, 53.715), (-0.70, 53.70)], [(-0.70, 53.70), (-0.63, 53.71), (-0.59, 53.69), (-0.50, 53.68), (-0.43, 53.70), (-0.36, 53.70), (-0.31, 53.70), (-0.24, 53.68), (-0.21, 53.65), (-0.19, 53.62), (-0.07, 53.58), (-0.02, 53.56)]
+_btr = None
+def _bng(lon, lat):
+    global _btr
+    if _btr is None:
+        from pyproj import Transformer
+        _btr = Transformer.from_crs("EPSG:4326", "EPSG:27700", always_xy=True)
+    return _btr.transform(lon, lat)
+def line_km(c, lines):
+    best = 1e9
+    for line in lines:
+        pts = [_bng(*p) for p in line]
+        for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+            dx, dy = x2 - x1, y2 - y1
+            t = max(0, min(1, ((c["easting"] - x1) * dx + (c["northing"] - y1) * dy) / ((dx * dx + dy * dy) or 1)))
+            best = min(best, math.hypot(c["easting"] - (x1 + t * dx), c["northing"] - (y1 + t * dy)))
+    return round(best / 1000, 1)
+
 # ---------------------------------------------------------------- census 2021
 _census = None
 def census_has(codes):
@@ -298,6 +322,8 @@ def main(voa_dir):
     bp, ty = load_voa(voa_dir)
     global flood
     flood = json.load(open(f"{G}/flood-samples.json")) if os.path.exists(f"{G}/flood-samples.json") else {}
+    global geology
+    geology = json.load(open(f"{G}/geology.json")) if os.path.exists(f"{G}/geology.json") else {}
     pool = [c for c in cands if in_scope_area(c)]
     seed_ids = {}
     for n, c in seed_match.items():
@@ -380,6 +406,9 @@ def main(voa_dir):
             "census": cen,
             "heritage": heritage(c),
             "flood": flood.get(c["os_id"]),
+            "geology": geology.get(c["os_id"]),
+            "coast_km": line_km(c, NORTH_SEA),
+            "humber_km": line_km(c, HUMBER),
         }
         out.append(rec)
 
