@@ -1647,6 +1647,11 @@
       "permanent": true
     },
     {
+      "source": "/areas/aldbrough/loft-conversions/",
+      "destination": "/areas/aldbrough/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/alkborough/bathroom-fitting/",
       "destination": "/areas/alkborough/#services",
       "permanent": true
@@ -1682,17 +1687,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/anlaby-park/damp-proofing/",
-      "destination": "/areas/anlaby-park/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/anlaby-park/garage-conversions/",
       "destination": "/areas/anlaby-park/#services",
       "permanent": true
     },
     {
-      "source": "/areas/anlaby-park/house-renovations/",
+      "source": "/areas/anlaby-park/garden-rooms/",
       "destination": "/areas/anlaby-park/#services",
       "permanent": true
     },
@@ -1707,7 +1707,17 @@
       "permanent": true
     },
     {
-      "source": "/areas/anlaby/plastering/",
+      "source": "/areas/anlaby-park/orangeries/",
+      "destination": "/areas/anlaby-park/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/anlaby/damp-proofing/",
+      "destination": "/anlaby.html#local-detail",
+      "permanent": true
+    },
+    {
+      "source": "/areas/anlaby/garden-rooms/",
       "destination": "/anlaby.html#local-detail",
       "permanent": true
     },
@@ -1752,7 +1762,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/barmby-on-the-marsh/kitchen-fitting/",
+      "source": "/areas/barmby-on-the-marsh/bathroom-fitting/",
+      "destination": "/areas/barmby-on-the-marsh/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/barmby-on-the-marsh/loft-conversions/",
       "destination": "/areas/barmby-on-the-marsh/#services",
       "permanent": true
     },
@@ -1794,6 +1809,11 @@
     {
       "source": "/areas/barrow-upon-humber/loft-conversions/",
       "destination": "/areas/barrow-upon-humber/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/barton-upon-humber/bathroom-fitting/",
+      "destination": "/areas/barton-upon-humber/#services",
       "permanent": true
     },
     {
@@ -1852,6 +1872,11 @@
       "permanent": true
     },
     {
+      "source": "/areas/beverley/house-renovations/",
+      "destination": "/beverley.html#local-detail",
+      "permanent": true
+    },
+    {
       "source": "/areas/beverley/plastering/",
       "destination": "/beverley.html#local-detail",
       "permanent": true
@@ -1872,6 +1897,16 @@
       "permanent": true
     },
     {
+      "source": "/areas/bilton/bathroom-fitting/",
+      "destination": "/areas/bilton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/bilton/house-renovations/",
+      "destination": "/areas/bilton/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/bilton/kitchen-fitting/",
       "destination": "/areas/bilton/#services",
       "permanent": true
@@ -1887,33 +1922,8 @@
       "permanent": true
     },
     {
-      "source": "/areas/blacktoft/damp-proofing/",
-      "destination": "/areas/blacktoft/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/blacktoft/garden-rooms/",
-      "destination": "/areas/blacktoft/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/blacktoft/loft-conversions/",
       "destination": "/areas/blacktoft/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/blacktoft/orangeries/",
-      "destination": "/areas/blacktoft/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/blacktoft/water-softeners/",
-      "destination": "/areas/blacktoft/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/bolton/damp-proofing/",
-      "destination": "/areas/bolton/#services",
       "permanent": true
     },
     {
@@ -1947,8 +1957,18 @@
       "permanent": true
     },
     {
+      "source": "/areas/brandesburton/kitchen-fitting/",
+      "destination": "/areas/brandesburton/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/brantingham/house-renovations/",
       "destination": "/areas/brantingham/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/brigg/bathroom-fitting/",
+      "destination": "/areas/brigg/#services",
       "permanent": true
     },
     {
@@ -1968,6 +1988,11 @@
     },
     {
       "source": "/areas/broomfleet/loft-conversions/",
+      "destination": "/areas/broomfleet/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/broomfleet/orangeries/",
       "destination": "/areas/broomfleet/#services",
       "permanent": true
     },
@@ -1992,16 +2017,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/brough/orangeries/",
-      "destination": "/brough.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/brough/water-softeners/",
-      "destination": "/brough.html#local-detail",
-      "permanent": true
-    },
-    {
       "source": "/areas/broughton/bathroom-fitting/",
       "destination": "/areas/broughton/#services",
       "permanent": true
@@ -2017,11 +2032,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/burton-upon-stather/bathroom-fitting/",
-      "destination": "/areas/burton-upon-stather/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/burton-upon-stather/damp-proofing/",
       "destination": "/areas/burton-upon-stather/#services",
       "permanent": true
@@ -2032,18 +2042,18 @@
       "permanent": true
     },
     {
-      "source": "/areas/caistor/house-renovations/",
-      "destination": "/areas/caistor/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/caistor/kitchen-fitting/",
       "destination": "/areas/caistor/#services",
       "permanent": true
     },
     {
+      "source": "/areas/catwick/",
+      "destination": "/areas/leven/#place-catwick",
+      "permanent": true
+    },
+    {
       "source": "/areas/catwick/house-renovations/",
-      "destination": "/areas/catwick/#services",
+      "destination": "/areas/leven/#place-catwick",
       "permanent": true
     },
     {
@@ -2077,11 +2087,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/cherry-burton/kitchen-fitting/",
-      "destination": "/areas/cherry-burton/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/cherry-burton/orangeries/",
       "destination": "/areas/cherry-burton/#services",
       "permanent": true
@@ -2094,6 +2099,11 @@
     {
       "source": "/areas/cleethorpes/loft-conversions/",
       "destination": "/areas/cleethorpes/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/coniston/damp-proofing/",
+      "destination": "/areas/coniston/#services",
       "permanent": true
     },
     {
@@ -2117,6 +2127,11 @@
       "permanent": true
     },
     {
+      "source": "/areas/cottingham/loft-conversions/",
+      "destination": "/cottingham.html#local-detail",
+      "permanent": true
+    },
+    {
       "source": "/areas/cottingham/orangeries/",
       "destination": "/cottingham.html#local-detail",
       "permanent": true
@@ -2132,17 +2147,22 @@
       "permanent": true
     },
     {
-      "source": "/areas/crowle/bathroom-fitting/",
-      "destination": "/areas/crowle/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/crowle/damp-proofing/",
       "destination": "/areas/crowle/#services",
       "permanent": true
     },
     {
+      "source": "/areas/driffield/conservatory-transformations/",
+      "destination": "/areas/driffield/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/driffield/damp-proofing/",
+      "destination": "/areas/driffield/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/driffield/garage-conversions/",
       "destination": "/areas/driffield/#services",
       "permanent": true
     },
@@ -2152,7 +2172,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/driffield/plastering/",
+      "source": "/areas/driffield/orangeries/",
       "destination": "/areas/driffield/#services",
       "permanent": true
     },
@@ -2162,7 +2182,32 @@
       "permanent": true
     },
     {
+      "source": "/areas/dunswell/conservatory-transformations/",
+      "destination": "/areas/dunswell/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/dunswell/damp-proofing/",
+      "destination": "/areas/dunswell/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/dunswell/garage-conversions/",
+      "destination": "/areas/dunswell/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/dunswell/garden-rooms/",
+      "destination": "/areas/dunswell/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/dunswell/house-renovations/",
+      "destination": "/areas/dunswell/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/dunswell/orangeries/",
       "destination": "/areas/dunswell/#services",
       "permanent": true
     },
@@ -2222,17 +2267,17 @@
       "permanent": true
     },
     {
-      "source": "/areas/ellerker/conservatory-transformations/",
+      "source": "/areas/ellerker/house-renovations/",
+      "destination": "/areas/ellerker/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/ellerker/kitchen-fitting/",
       "destination": "/areas/ellerker/#services",
       "permanent": true
     },
     {
       "source": "/areas/ellerker/loft-conversions/",
-      "destination": "/areas/ellerker/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/ellerker/orangeries/",
       "destination": "/areas/ellerker/#services",
       "permanent": true
     },
@@ -2307,23 +2352,28 @@
       "permanent": true
     },
     {
-      "source": "/areas/etton/garage-conversions/",
-      "destination": "/areas/etton/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/etton/garden-rooms/",
-      "destination": "/areas/etton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/etton/kitchen-fitting/",
       "destination": "/areas/etton/#services",
       "permanent": true
     },
     {
       "source": "/areas/etton/loft-conversions/",
       "destination": "/areas/etton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/etton/orangeries/",
+      "destination": "/areas/etton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/etton/water-softeners/",
+      "destination": "/areas/etton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/everingham/bathroom-fitting/",
+      "destination": "/areas/everingham/#services",
       "permanent": true
     },
     {
@@ -2348,11 +2398,6 @@
     },
     {
       "source": "/areas/fangfoss/damp-proofing/",
-      "destination": "/areas/fangfoss/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/fangfoss/house-renovations/",
       "destination": "/areas/fangfoss/#services",
       "permanent": true
     },
@@ -2392,17 +2437,22 @@
       "permanent": true
     },
     {
-      "source": "/areas/garton-on-the-wolds/house-renovations/",
-      "destination": "/areas/garton-on-the-wolds/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/garton-on-the-wolds/loft-conversions/",
       "destination": "/areas/garton-on-the-wolds/#services",
       "permanent": true
     },
     {
       "source": "/areas/gilberdyke/conservatory-transformations/",
+      "destination": "/areas/gilberdyke/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/gilberdyke/damp-proofing/",
+      "destination": "/areas/gilberdyke/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/gilberdyke/garage-conversions/",
       "destination": "/areas/gilberdyke/#services",
       "permanent": true
     },
@@ -2447,16 +2497,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/goole/conservatory-transformations/",
-      "destination": "/areas/goole/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/goole/orangeries/",
-      "destination": "/areas/goole/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/goole/plastering/",
       "destination": "/areas/goole/#services",
       "permanent": true
@@ -2497,6 +2537,11 @@
       "permanent": true
     },
     {
+      "source": "/areas/great-cowden/kitchen-fitting/",
+      "destination": "/areas/great-cowden/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/great-hatfield/bathroom-fitting/",
       "destination": "/areas/great-hatfield/#services",
       "permanent": true
@@ -2514,6 +2559,11 @@
     {
       "source": "/areas/grimsby/kitchen-fitting/",
       "destination": "/areas/grimsby/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/habrough/bathroom-fitting/",
+      "destination": "/areas/habrough/#services",
       "permanent": true
     },
     {
@@ -2552,11 +2602,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/hedon/garage-conversions/",
-      "destination": "/areas/hedon/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/hedon/house-renovations/",
       "destination": "/areas/hedon/#services",
       "permanent": true
@@ -2582,13 +2627,8 @@
       "permanent": true
     },
     {
-      "source": "/areas/hessle/damp-proofing/",
-      "destination": "/hessle.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/hessle/plastering/",
-      "destination": "/hessle.html#local-detail",
+      "source": "/areas/hibaldstow/bathroom-fitting/",
+      "destination": "/areas/hibaldstow/#services",
       "permanent": true
     },
     {
@@ -2597,17 +2637,22 @@
       "permanent": true
     },
     {
+      "source": "/areas/hollym/bathroom-fitting/",
+      "destination": "/areas/hollym/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/hollym/damp-proofing/",
       "destination": "/areas/hollym/#services",
       "permanent": true
     },
     {
-      "source": "/areas/holme-on-spalding-moor/bathroom-fitting/",
-      "destination": "/areas/holme-on-spalding-moor/#services",
+      "source": "/areas/hollym/house-renovations/",
+      "destination": "/areas/hollym/#services",
       "permanent": true
     },
     {
-      "source": "/areas/holme-on-spalding-moor/damp-proofing/",
+      "source": "/areas/holme-on-spalding-moor/bathroom-fitting/",
       "destination": "/areas/holme-on-spalding-moor/#services",
       "permanent": true
     },
@@ -2632,17 +2677,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/horkstow/damp-proofing/",
-      "destination": "/areas/horkstow/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/hornsea/damp-proofing/",
-      "destination": "/areas/hornsea/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/hornsea/garden-rooms/",
       "destination": "/areas/hornsea/#services",
       "permanent": true
     },
@@ -2662,8 +2697,8 @@
       "permanent": true
     },
     {
-      "source": "/areas/hornsea/water-softeners/",
-      "destination": "/areas/hornsea/#services",
+      "source": "/areas/hotham/conservatory-transformations/",
+      "destination": "/areas/hotham/#services",
       "permanent": true
     },
     {
@@ -2677,12 +2712,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/hotham/garden-rooms/",
+      "source": "/areas/hotham/house-renovations/",
       "destination": "/areas/hotham/#services",
       "permanent": true
     },
     {
-      "source": "/areas/hotham/house-renovations/",
+      "source": "/areas/hotham/orangeries/",
       "destination": "/areas/hotham/#services",
       "permanent": true
     },
@@ -2702,17 +2737,22 @@
       "permanent": true
     },
     {
+      "source": "/areas/howden/garage-conversions/",
+      "destination": "/howden.html#local-detail",
+      "permanent": true
+    },
+    {
+      "source": "/areas/howden/garden-rooms/",
+      "destination": "/howden.html#local-detail",
+      "permanent": true
+    },
+    {
       "source": "/areas/howden/kitchen-fitting/",
       "destination": "/howden.html#local-detail",
       "permanent": true
     },
     {
       "source": "/areas/howden/loft-conversions/",
-      "destination": "/howden.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/howden/orangeries/",
       "destination": "/howden.html#local-detail",
       "permanent": true
     },
@@ -2732,43 +2772,23 @@
       "permanent": true
     },
     {
-      "source": "/areas/hull-bridge/",
-      "destination": "/areas/tickton/#place-hull-bridge",
-      "permanent": true
-    },
-    {
       "source": "/areas/hull-bridge/bathroom-fitting/",
-      "destination": "/areas/tickton/#place-hull-bridge",
-      "permanent": true
-    },
-    {
-      "source": "/areas/hull-bridge/conservatory-transformations/",
-      "destination": "/areas/tickton/#place-hull-bridge",
+      "destination": "/areas/hull-bridge/#services",
       "permanent": true
     },
     {
       "source": "/areas/hull-bridge/damp-proofing/",
-      "destination": "/areas/tickton/#place-hull-bridge",
-      "permanent": true
-    },
-    {
-      "source": "/areas/hull-bridge/garage-conversions/",
-      "destination": "/areas/tickton/#place-hull-bridge",
-      "permanent": true
-    },
-    {
-      "source": "/areas/hull-bridge/house-renovations/",
-      "destination": "/areas/tickton/#place-hull-bridge",
-      "permanent": true
-    },
-    {
-      "source": "/areas/hull-bridge/kitchen-fitting/",
-      "destination": "/areas/tickton/#place-hull-bridge",
+      "destination": "/areas/hull-bridge/#services",
       "permanent": true
     },
     {
       "source": "/areas/hull-bridge/water-softeners/",
-      "destination": "/areas/tickton/#place-hull-bridge",
+      "destination": "/areas/hull-bridge/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/humberston/bathroom-fitting/",
+      "destination": "/areas/humberston/#services",
       "permanent": true
     },
     {
@@ -2812,11 +2832,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/keadby/damp-proofing/",
-      "destination": "/areas/keadby/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/keelby/bathroom-fitting/",
       "destination": "/areas/keelby/#services",
       "permanent": true
@@ -2832,17 +2847,32 @@
       "permanent": true
     },
     {
+      "source": "/areas/kelleythorpe/kitchen-fitting/",
+      "destination": "/areas/kelleythorpe/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kelleythorpe/loft-conversions/",
+      "destination": "/areas/kelleythorpe/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/kilnwick/house-renovations/",
       "destination": "/areas/kilnwick/#services",
       "permanent": true
     },
     {
-      "source": "/areas/kilnwick/water-softeners/",
-      "destination": "/areas/kilnwick/#services",
+      "source": "/areas/kirk-ella/garage-conversions/",
+      "destination": "/kirk-ella.html#local-detail",
       "permanent": true
     },
     {
-      "source": "/areas/kirk-ella/garage-conversions/",
+      "source": "/areas/kirk-ella/garden-rooms/",
+      "destination": "/kirk-ella.html#local-detail",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kirk-ella/house-renovations/",
       "destination": "/kirk-ella.html#local-detail",
       "permanent": true
     },
@@ -2863,7 +2893,7 @@
     },
     {
       "source": "/areas/kirkburn/",
-      "destination": "/areas/kelleythorpe/#place-kirkburn",
+      "destination": "/areas/tibthorpe/#place-kirkburn",
       "permanent": true
     },
     {
@@ -2907,22 +2937,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/laxton/garage-conversions/",
-      "destination": "/areas/laxton/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/laxton/kitchen-fitting/",
-      "destination": "/areas/laxton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/laxton/loft-conversions/",
-      "destination": "/areas/laxton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/laxton/orangeries/",
       "destination": "/areas/laxton/#services",
       "permanent": true
     },
@@ -2938,6 +2953,11 @@
     },
     {
       "source": "/areas/leconfield/house-renovations/",
+      "destination": "/areas/leconfield/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/leconfield/kitchen-fitting/",
       "destination": "/areas/leconfield/#services",
       "permanent": true
     },
@@ -2977,17 +2997,17 @@
       "permanent": true
     },
     {
+      "source": "/areas/little-weighton/bathroom-fitting/",
+      "destination": "/areas/little-weighton/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/little-weighton/conservatory-transformations/",
       "destination": "/areas/little-weighton/#services",
       "permanent": true
     },
     {
       "source": "/areas/little-weighton/garage-conversions/",
-      "destination": "/areas/little-weighton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/little-weighton/garden-rooms/",
       "destination": "/areas/little-weighton/#services",
       "permanent": true
     },
@@ -3007,6 +3027,11 @@
       "permanent": true
     },
     {
+      "source": "/areas/lockington/conservatory-transformations/",
+      "destination": "/areas/lockington/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/lockington/damp-proofing/",
       "destination": "/areas/lockington/#services",
       "permanent": true
@@ -3017,7 +3042,22 @@
       "permanent": true
     },
     {
+      "source": "/areas/lockington/garden-rooms/",
+      "destination": "/areas/lockington/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/lockington/kitchen-fitting/",
+      "destination": "/areas/lockington/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/lockington/loft-conversions/",
+      "destination": "/areas/lockington/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/lockington/orangeries/",
       "destination": "/areas/lockington/#services",
       "permanent": true
     },
@@ -3037,22 +3077,17 @@
       "permanent": true
     },
     {
+      "source": "/areas/long-riston/kitchen-fitting/",
+      "destination": "/areas/long-riston/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/long-riston/loft-conversions/",
       "destination": "/areas/long-riston/#services",
       "permanent": true
     },
     {
-      "source": "/areas/lund/",
-      "destination": "/areas/lockington/#place-lund",
-      "permanent": true
-    },
-    {
       "source": "/areas/market-weighton/conservatory-transformations/",
-      "destination": "/areas/market-weighton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/market-weighton/damp-proofing/",
       "destination": "/areas/market-weighton/#services",
       "permanent": true
     },
@@ -3067,32 +3102,17 @@
       "permanent": true
     },
     {
-      "source": "/areas/market-weighton/kitchen-fitting/",
-      "destination": "/areas/market-weighton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/market-weighton/loft-conversions/",
-      "destination": "/areas/market-weighton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/market-weighton/orangeries/",
-      "destination": "/areas/market-weighton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/market-weighton/plastering/",
-      "destination": "/areas/market-weighton/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/market-weighton/water-softeners/",
       "destination": "/areas/market-weighton/#services",
       "permanent": true
     },
     {
       "source": "/areas/melbourne/bathroom-fitting/",
+      "destination": "/areas/melbourne/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/melbourne/house-renovations/",
       "destination": "/areas/melbourne/#services",
       "permanent": true
     },
@@ -3152,22 +3172,22 @@
       "permanent": true
     },
     {
-      "source": "/areas/middleton-on-the-wolds/damp-proofing/",
-      "destination": "/areas/middleton-on-the-wolds/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/middleton-on-the-wolds/garden-rooms/",
-      "destination": "/areas/middleton-on-the-wolds/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/middleton-on-the-wolds/water-softeners/",
       "destination": "/areas/middleton-on-the-wolds/#services",
       "permanent": true
     },
     {
+      "source": "/areas/millington/bathroom-fitting/",
+      "destination": "/areas/millington/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/millington/damp-proofing/",
+      "destination": "/areas/millington/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/millington/house-renovations/",
       "destination": "/areas/millington/#services",
       "permanent": true
     },
@@ -3183,11 +3203,6 @@
     },
     {
       "source": "/areas/moor-end/bathroom-fitting/",
-      "destination": "/areas/moor-end/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/moor-end/damp-proofing/",
       "destination": "/areas/moor-end/#services",
       "permanent": true
     },
@@ -3222,6 +3237,11 @@
       "permanent": true
     },
     {
+      "source": "/areas/new-holland/bathroom-fitting/",
+      "destination": "/areas/new-holland/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/new-waltham/bathroom-fitting/",
       "destination": "/areas/new-waltham/#services",
       "permanent": true
@@ -3232,12 +3252,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/newport/damp-proofing/",
-      "destination": "/areas/newport/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/newport/garden-rooms/",
+      "source": "/areas/newport/conservatory-transformations/",
       "destination": "/areas/newport/#services",
       "permanent": true
     },
@@ -3262,27 +3277,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/newton-upon-derwent/kitchen-fitting/",
-      "destination": "/areas/newton-upon-derwent/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/north-cave/bathroom-fitting/",
-      "destination": "/areas/north-cave/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/north-cave/conservatory-transformations/",
       "destination": "/areas/north-cave/#services",
       "permanent": true
     },
     {
       "source": "/areas/north-cave/garden-rooms/",
-      "destination": "/areas/north-cave/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/north-cave/kitchen-fitting/",
       "destination": "/areas/north-cave/#services",
       "permanent": true
     },
@@ -3297,42 +3297,42 @@
       "permanent": true
     },
     {
+      "source": "/areas/north-dalton/",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
+      "permanent": true
+    },
+    {
       "source": "/areas/north-dalton/bathroom-fitting/",
-      "destination": "/areas/north-dalton/#services",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
       "permanent": true
     },
     {
       "source": "/areas/north-dalton/conservatory-transformations/",
-      "destination": "/areas/north-dalton/#services",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
       "permanent": true
     },
     {
       "source": "/areas/north-dalton/garage-conversions/",
-      "destination": "/areas/north-dalton/#services",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
       "permanent": true
     },
     {
       "source": "/areas/north-dalton/garden-rooms/",
-      "destination": "/areas/north-dalton/#services",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
       "permanent": true
     },
     {
       "source": "/areas/north-dalton/house-renovations/",
-      "destination": "/areas/north-dalton/#services",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
       "permanent": true
     },
     {
       "source": "/areas/north-dalton/water-softeners/",
-      "destination": "/areas/north-dalton/#services",
+      "destination": "/areas/middleton-on-the-wolds/#place-north-dalton",
       "permanent": true
     },
     {
       "source": "/areas/north-ferriby/bathroom-fitting/",
-      "destination": "/north-ferriby.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/north-ferriby/conservatory-transformations/",
       "destination": "/north-ferriby.html#local-detail",
       "permanent": true
     },
@@ -3353,11 +3353,6 @@
     },
     {
       "source": "/areas/north-ferriby/kitchen-fitting/",
-      "destination": "/north-ferriby.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/north-ferriby/loft-conversions/",
       "destination": "/north-ferriby.html#local-detail",
       "permanent": true
     },
@@ -3387,7 +3382,17 @@
       "permanent": true
     },
     {
+      "source": "/areas/north-frodingham/kitchen-fitting/",
+      "destination": "/areas/north-frodingham/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/north-newbald/bathroom-fitting/",
+      "destination": "/areas/north-newbald/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-newbald/conservatory-transformations/",
       "destination": "/areas/north-newbald/#services",
       "permanent": true
     },
@@ -3402,13 +3407,13 @@
       "permanent": true
     },
     {
-      "source": "/areas/north-newbald/orangeries/",
+      "source": "/areas/north-newbald/water-softeners/",
       "destination": "/areas/north-newbald/#services",
       "permanent": true
     },
     {
-      "source": "/areas/north-newbald/water-softeners/",
-      "destination": "/areas/north-newbald/#services",
+      "source": "/areas/nunburnholme/bathroom-fitting/",
+      "destination": "/areas/nunburnholme/#services",
       "permanent": true
     },
     {
@@ -3422,22 +3427,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/old-ellerby/kitchen-fitting/",
-      "destination": "/areas/old-ellerby/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/patrington-haven/bathroom-fitting/",
       "destination": "/areas/patrington-haven/#services",
       "permanent": true
     },
     {
       "source": "/areas/patrington-haven/damp-proofing/",
-      "destination": "/areas/patrington-haven/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/patrington-haven/house-renovations/",
       "destination": "/areas/patrington-haven/#services",
       "permanent": true
     },
@@ -3457,12 +3452,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/pocklington/conservatory-transformations/",
+      "source": "/areas/pocklington/damp-proofing/",
       "destination": "/areas/pocklington/#services",
       "permanent": true
     },
     {
-      "source": "/areas/pocklington/damp-proofing/",
+      "source": "/areas/pocklington/garden-rooms/",
       "destination": "/areas/pocklington/#services",
       "permanent": true
     },
@@ -3483,11 +3478,6 @@
     },
     {
       "source": "/areas/pocklington/plastering/",
-      "destination": "/areas/pocklington/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/pocklington/water-softeners/",
       "destination": "/areas/pocklington/#services",
       "permanent": true
     },
@@ -3542,7 +3532,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/rawcliffe/house-renovations/",
+      "source": "/areas/rawcliffe/kitchen-fitting/",
       "destination": "/areas/rawcliffe/#services",
       "permanent": true
     },
@@ -3557,18 +3547,28 @@
       "permanent": true
     },
     {
+      "source": "/areas/routh/",
+      "destination": "/areas/tickton/#place-routh",
+      "permanent": true
+    },
+    {
       "source": "/areas/routh/garden-rooms/",
-      "destination": "/areas/routh/#services",
+      "destination": "/areas/tickton/#place-routh",
+      "permanent": true
+    },
+    {
+      "source": "/areas/routh/house-renovations/",
+      "destination": "/areas/tickton/#place-routh",
       "permanent": true
     },
     {
       "source": "/areas/routh/loft-conversions/",
-      "destination": "/areas/routh/#services",
+      "destination": "/areas/tickton/#place-routh",
       "permanent": true
     },
     {
       "source": "/areas/routh/orangeries/",
-      "destination": "/areas/routh/#services",
+      "destination": "/areas/tickton/#place-routh",
       "permanent": true
     },
     {
@@ -3594,11 +3594,6 @@
     {
       "source": "/areas/ruston-parva/loft-conversions/",
       "destination": "/areas/ruston-parva/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/scawby-brook/bathroom-fitting/",
-      "destination": "/areas/scawby-brook/#services",
       "permanent": true
     },
     {
@@ -3632,17 +3627,17 @@
       "permanent": true
     },
     {
+      "source": "/areas/seaton/bathroom-fitting/",
+      "destination": "/areas/seaton/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/seaton/damp-proofing/",
       "destination": "/areas/seaton/#services",
       "permanent": true
     },
     {
       "source": "/areas/seaton/house-renovations/",
-      "destination": "/areas/seaton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/seaton/kitchen-fitting/",
       "destination": "/areas/seaton/#services",
       "permanent": true
     },
@@ -3662,7 +3657,17 @@
       "permanent": true
     },
     {
+      "source": "/areas/skelton/damp-proofing/",
+      "destination": "/areas/skelton/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/skelton/garage-conversions/",
+      "destination": "/areas/skelton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/skelton/garden-rooms/",
       "destination": "/areas/skelton/#services",
       "permanent": true
     },
@@ -3717,7 +3722,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/snaith/house-renovations/",
+      "source": "/areas/snaith/damp-proofing/",
       "destination": "/areas/snaith/#services",
       "permanent": true
     },
@@ -3732,17 +3737,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/south-cave/conservatory-transformations/",
-      "destination": "/south-cave.html#local-detail",
-      "permanent": true
-    },
-    {
       "source": "/areas/south-cave/damp-proofing/",
-      "destination": "/south-cave.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/south-cave/garage-conversions/",
       "destination": "/south-cave.html#local-detail",
       "permanent": true
     },
@@ -3752,12 +3747,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/south-cave/loft-conversions/",
+      "source": "/areas/south-cave/house-renovations/",
       "destination": "/south-cave.html#local-detail",
       "permanent": true
     },
     {
-      "source": "/areas/south-cave/orangeries/",
+      "source": "/areas/south-cave/loft-conversions/",
       "destination": "/south-cave.html#local-detail",
       "permanent": true
     },
@@ -3778,6 +3773,21 @@
     },
     {
       "source": "/areas/south-dalton/garage-conversions/",
+      "destination": "/areas/south-dalton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-dalton/house-renovations/",
+      "destination": "/areas/south-dalton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-dalton/kitchen-fitting/",
+      "destination": "/areas/south-dalton/#services",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-dalton/orangeries/",
       "destination": "/areas/south-dalton/#services",
       "permanent": true
     },
@@ -3807,28 +3817,18 @@
       "permanent": true
     },
     {
-      "source": "/areas/swanland/plastering/",
-      "destination": "/swanland.html#local-detail",
-      "permanent": true
-    },
-    {
-      "source": "/areas/swanland/water-softeners/",
-      "destination": "/swanland.html#local-detail",
-      "permanent": true
-    },
-    {
       "source": "/areas/swinefleet/house-renovations/",
       "destination": "/areas/swinefleet/#services",
       "permanent": true
     },
     {
-      "source": "/areas/thealby/damp-proofing/",
+      "source": "/areas/thealby/bathroom-fitting/",
       "destination": "/areas/thealby/#services",
       "permanent": true
     },
     {
-      "source": "/areas/thorngumbald/bathroom-fitting/",
-      "destination": "/areas/thorngumbald/#services",
+      "source": "/areas/thealby/damp-proofing/",
+      "destination": "/areas/thealby/#services",
       "permanent": true
     },
     {
@@ -3842,22 +3842,17 @@
       "permanent": true
     },
     {
-      "source": "/areas/tibthorpe/",
-      "destination": "/areas/garton-on-the-wolds/#place-tibthorpe",
+      "source": "/areas/tibthorpe/house-renovations/",
+      "destination": "/areas/tibthorpe/#services",
       "permanent": true
     },
     {
       "source": "/areas/tibthorpe/kitchen-fitting/",
-      "destination": "/areas/garton-on-the-wolds/#place-tibthorpe",
+      "destination": "/areas/tibthorpe/#services",
       "permanent": true
     },
     {
       "source": "/areas/tickton/bathroom-fitting/",
-      "destination": "/areas/tickton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/tickton/conservatory-transformations/",
       "destination": "/areas/tickton/#services",
       "permanent": true
     },
@@ -3873,11 +3868,6 @@
     },
     {
       "source": "/areas/tickton/garden-rooms/",
-      "destination": "/areas/tickton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/tickton/house-renovations/",
       "destination": "/areas/tickton/#services",
       "permanent": true
     },
@@ -3942,11 +3932,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/waltham/bathroom-fitting/",
-      "destination": "/areas/waltham/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/waltham/damp-proofing/",
       "destination": "/areas/waltham/#services",
       "permanent": true
@@ -3957,17 +3942,7 @@
       "permanent": true
     },
     {
-      "source": "/areas/watton/bathroom-fitting/",
-      "destination": "/areas/watton/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/watton/conservatory-transformations/",
-      "destination": "/areas/watton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/watton/damp-proofing/",
       "destination": "/areas/watton/#services",
       "permanent": true
     },
@@ -3997,28 +3972,28 @@
       "permanent": true
     },
     {
+      "source": "/areas/wawne/garden-rooms/",
+      "destination": "/areas/wawne/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/wawne/house-renovations/",
       "destination": "/areas/wawne/#services",
       "permanent": true
     },
     {
-      "source": "/areas/welton/conservatory-transformations/",
-      "destination": "/areas/welton/#services",
+      "source": "/areas/wawne/loft-conversions/",
+      "destination": "/areas/wawne/#services",
       "permanent": true
     },
     {
-      "source": "/areas/welton/damp-proofing/",
-      "destination": "/areas/welton/#services",
+      "source": "/areas/wawne/orangeries/",
+      "destination": "/areas/wawne/#services",
       "permanent": true
     },
     {
-      "source": "/areas/welton/garage-conversions/",
-      "destination": "/areas/welton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/welton/house-renovations/",
-      "destination": "/areas/welton/#services",
+      "source": "/areas/wawne/water-softeners/",
+      "destination": "/areas/wawne/#services",
       "permanent": true
     },
     {
@@ -4047,17 +4022,17 @@
       "permanent": true
     },
     {
+      "source": "/areas/welwick/house-renovations/",
+      "destination": "/areas/welwick/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/west-butterwick/damp-proofing/",
       "destination": "/areas/west-butterwick/#services",
       "permanent": true
     },
     {
       "source": "/areas/west-ella/bathroom-fitting/",
-      "destination": "/areas/west-ella/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/west-ella/conservatory-transformations/",
       "destination": "/areas/west-ella/#services",
       "permanent": true
     },
@@ -4088,11 +4063,6 @@
     },
     {
       "source": "/areas/west-ella/loft-conversions/",
-      "destination": "/areas/west-ella/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/west-ella/orangeries/",
       "destination": "/areas/west-ella/#services",
       "permanent": true
     },
@@ -4157,11 +4127,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/willerby/orangeries/",
-      "destination": "/willerby.html#local-detail",
-      "permanent": true
-    },
-    {
       "source": "/areas/willerby/plastering/",
       "destination": "/willerby.html#local-detail",
       "permanent": true
@@ -4173,11 +4138,6 @@
     },
     {
       "source": "/areas/winterton/damp-proofing/",
-      "destination": "/areas/winterton/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/winterton/house-renovations/",
       "destination": "/areas/winterton/#services",
       "permanent": true
     },
@@ -4207,23 +4167,13 @@
       "permanent": true
     },
     {
+      "source": "/areas/withernsea/garden-rooms/",
+      "destination": "/areas/withernsea/#services",
+      "permanent": true
+    },
+    {
       "source": "/areas/withernsea/loft-conversions/",
       "destination": "/areas/withernsea/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/withernsea/orangeries/",
-      "destination": "/areas/withernsea/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/withernsea/plastering/",
-      "destination": "/areas/withernsea/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/withernwick/house-renovations/",
-      "destination": "/areas/withernwick/#services",
       "permanent": true
     },
     {
@@ -4232,32 +4182,12 @@
       "permanent": true
     },
     {
-      "source": "/areas/woodmansey/conservatory-transformations/",
-      "destination": "/areas/woodmansey/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/woodmansey/damp-proofing/",
-      "destination": "/areas/woodmansey/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/woodmansey/garage-conversions/",
       "destination": "/areas/woodmansey/#services",
       "permanent": true
     },
     {
-      "source": "/areas/woodmansey/garden-rooms/",
-      "destination": "/areas/woodmansey/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/woodmansey/kitchen-fitting/",
-      "destination": "/areas/woodmansey/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/woodmansey/orangeries/",
       "destination": "/areas/woodmansey/#services",
       "permanent": true
     },

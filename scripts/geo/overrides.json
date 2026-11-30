@@ -163,6 +163,12 @@
       "url": "https://www.nomisweb.co.uk/sources/census_2021",
       "licence": "Open Government Licence v3.0",
       "used_for": "household tenure, heating fuel, share aged 65+, and bedroom occupancy for each place's statistical areas"
+    },
+    {
+      "name": "British Geological Survey, BGS Geology 1:50,000 (superficial deposits and bedrock), via the BGS Detailed Geology WMS",
+      "url": "https://www.bgs.ac.uk/datasets/bgs-geology-50k-digmapgb/",
+      "licence": "Contains British Geological Survey materials (c) UKRI",
+      "used_for": "nine-point sample of the ground under each place: superficial deposits and bedrock"
     }
   ]
 }

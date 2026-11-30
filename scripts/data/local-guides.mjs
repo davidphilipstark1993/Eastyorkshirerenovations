@@ -124,7 +124,7 @@ export const GUIDES = {
       p: () => `With a combi boiler, shower performance depends on your mains flow and the boiler's output. We measure the flow before you pick a large rainfall head or body jets, and suggest a fitting that works with your supply.` },
     shared.flats("Bathroom leaks in flats affect the home below, so tanking and pressure testing matter even more. Check the lease before moving the toilet or any waste."),
     shared.privateLets("For lettings, a sealed shower area, a ducted extractor on an overrun timer and wipe-clean surfaces cut condensation complaints and repairs. We can time the work between tenancies."),
-    { id: "limescale", when: (L) => L.flags.hard, score: () => 12,
+    { id: "limescale", dupOf: ["chalk-bathroom"], when: (L) => L.flags.hard, score: () => 12,
       h: "Limescale",
       p: () => `Hull and the East Riding are supplied by Yorkshire Water, and limescale on glass, taps and shower heads is a common complaint here. Easy-clean glass coatings and good-quality cartridges help; some customers fit a water softener at the same time.` },
   ],
@@ -446,7 +446,7 @@ function homesModules(svc, L) {
   if (!svc.homes || !L.housing) return [];
   const all = svc.homes({ ...L, __allHomes: true });
   return Object.entries(all).filter(([k]) => L.flags[k]).map(([k, text]) => ({
-    id: `homes-${k}`, dupOf: HOMES_DUP[k] || [], h: `${HOMES_H[k]} and your ${svc.noun}`,
+    id: `homes-${k}`, dupOf: HOMES_DUP[k] || [], h: `${HOMES_H[k]} and ${{ damp: "damp", plastering: "plastering", renovation: "renovation" }[svc.noun] || `your ${svc.noun}`}`,
     p: () => text,
     score: (LL) => HOMES_SCORE[k](LL) - 5,
   }));
@@ -462,8 +462,93 @@ function localModules(svc, L) {
   return out;
 }
 
+// ---------------------------------------------------------------------------
+// Ground and exposure (BGS Geology 50k sample; approximate distance to the
+// North Sea coast and the Humber). Each module only for the services it
+// affects.
+// ---------------------------------------------------------------------------
+export function groundClass(L) {
+  const g = L.l.geology;
+  if (!g) return null;
+  const cat = (k) => {
+    if (k === "None") return "surface";
+    if (/peat/i.test(k)) return "peat";
+    if (/blown sand|aeolian/i.test(k)) return "blownSand";
+    if (/tidal|estuar|alluvi|marine|lacustrine|lake/i.test(k)) return "soft";
+    if (/till|diamicton/i.test(k)) return "till";
+    if (/sand and gravel|glaciofluvial|terrace|gravel|sand\b/i.test(k)) return "granular";
+    if (/head/i.test(k)) return "head";
+    return "other";
+  };
+  const counts = {};
+  for (const [k, n] of Object.entries(g.superficial)) counts[cat(k)] = (counts[cat(k)] || 0) + n;
+  const [main, n] = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+  const bed = Object.entries(g.bedrock).sort((a, b) => b[1] - a[1])[0][0];
+  const form = Object.entries(g.bedrock_formation).sort((a, b) => b[1] - a[1])[0][0];
+  return { main, n, points: g.points, counts, bed, form, soft: (counts.soft || 0) + (counts.peat || 0) };
+}
+const GROUND_NAME = { till: "glacial till (boulder clay)", soft: "soft alluvial or tidal-flat silts and clays", peat: "peat", granular: "sand and gravel", blownSand: "wind-blown sand", head: "head (mixed slope deposits)", surface: "no mapped superficial deposits, with bedrock at or near the surface" };
+const groundLead = (L, G) => `British Geological Survey mapping shows ${GROUND_NAME[G.main] || "mixed deposits"} at ${G.n} of the ${G.points} points we sampled across ${L.name}${G.main === "surface" ? ` (${G.bed.toLowerCase()} of the ${G.form})` : `, over ${G.bed.toLowerCase()} bedrock`}. Ground varies over short distances, so trial holes or the building control inspection confirm what is under your house.`;
+const FOUND = {
+  till: "Clay-rich till can shrink in dry summers and swell when wet, especially near trees and hedges, so foundation depth is set by the soil and the distance to trees (NHBC Standards chapter 4.2 is the usual reference), and building control may ask for deeper foundations near trees.",
+  soft: "Soft, compressible ground with water near the surface often needs deeper trench-fill foundations, a reinforced raft or piles, decided by an engineer after trial holes; water in the trenches is common.",
+  peat: "Peat is highly compressible and usually means specialist foundations, often piles, designed by an engineer.",
+  granular: "Sand and gravel generally gives good support and drains well, though trench sides can be unstable and need support while they are open.",
+  blownSand: "Loose wind-blown sand drains well but trench sides collapse easily, and foundations are taken down to firmer ground.",
+  head: "Head deposits are mixed and variable, so trial holes come first and foundation depth follows what they show.",
+  surface: "Bedrock close to the surface usually gives firm support; where it is chalk, occasional soft pockets from dissolution show up when the trenches are dug.",
+};
+const SOAK = {
+  till: "Clay ground drains slowly, so a soakaway may not work; rainwater from the new roof often has to go to the existing drains instead.",
+  soft: "With water close to the surface, soakaways rarely work here, and rainwater usually goes to the existing drains.",
+  peat: "Soakaways are unsuitable in peat; rainwater goes to the existing drains.",
+  granular: "Sand and gravel usually drains well, so a soakaway is often possible.",
+  blownSand: "Sandy ground usually drains well, so a soakaway is often possible.",
+  head: "Drainage varies with the mix of the deposits, so the percolation test decides.",
+  surface: "Chalk and other permeable rock usually drain well, so a soakaway is often possible.",
+};
+const GDAMP = {
+  till: "Clay ground holds water, so after heavy rain it can sit against the base of walls. Keeping ground levels at least 150 mm below the damp-proof course and making sure gullies and drains run freely matters more here.",
+  soft: "Where the water table is close to the surface, ground floors and any cellar are more exposed to ground moisture, and an intact damp-proof membrane and damp-proof course matter more.",
+  peat: "Peaty ground stays wet, so ground floors and the base of walls are more exposed to moisture.",
+  granular: "Free-draining ground means damp low on the walls is more often a bridged damp-proof course, a leak or condensation than ground water.",
+  blownSand: "Free-draining sandy ground means damp low on the walls is more often a bridged damp-proof course or a leak than ground water.",
+  head: "Mixed ground drains unevenly, so the survey checks levels and drainage around the whole house.",
+  surface: "Free-draining chalk or rock means damp low on the walls is more often a bridged damp-proof course, a leak or condensation than ground water.",
+};
+function groundModules(svcKey, L) {
+  const G = groundClass(L);
+  const out = [];
+  const ext = ["orangeries", "garden-rooms", "garage-conversions", "conservatory-transformations", "house-renovations"];
+  if (G && FOUND[G.main] && ext.includes(svcKey))
+    out.push({ id: "ground", h: "The ground under " + L.name, score: () => 34 + G.n * 2 + (G.main === "soft" || G.main === "peat" ? 20 : 0), p: () => `${groundLead(L, G)} ${FOUND[G.main]}` });
+  if (G && SOAK[G.main] && ["orangeries", "garden-rooms", "conservatory-transformations", "house-renovations"].includes(svcKey))
+    out.push({ id: "soakaway", h: "Rainwater and soakaways", score: () => 22 + G.n, p: () => `Rainwater from a new roof goes to a soakaway or the existing drains. A soakaway needs a percolation test first under Approved Document H, and is normally kept at least 5 metres from a building. ${SOAK[G.main]}` });
+  if (G && GDAMP[G.main] && svcKey === "damp-proofing")
+    out.push({ id: "ground-damp", h: "The ground and damp", score: () => 36 + G.n * 2, p: () => `${groundLead(L, G)} ${GDAMP[G.main]}` });
+  if (G && svcKey === "water-softeners" && /chalk/i.test(G.bed))
+    out.push({ id: "chalk-water", h: "Chalk and hard water", score: () => 40, p: () => `${L.name} sits on ${G.form} (chalk), according to British Geological Survey mapping. Groundwater from chalk is typically hard, and chalk aquifers supply much of the East Riding's water, which is why limescale is such a common complaint here.` });
+  if (G && /chalk/i.test(G.bed) && svcKey === "kitchen-fitting")
+    out.push({ id: "chalk-kitchen", h: "Hard water in the kitchen", score: () => 24 + G.n, p: () => `${L.name} sits on ${G.form} (chalk), according to British Geological Survey mapping, and water from chalk is typically hard. In a new kitchen that matters for taps, dishwashers and boiling-water taps: most boiling-water taps need a scale filter, and the dishwasher's built-in softener should be set for your water.` });
+  if (G && /chalk/i.test(G.bed) && svcKey === "bathroom-fitting")
+    out.push({ id: "chalk-bathroom", h: "Hard water in the bathroom", score: () => 24 + G.n, p: () => `${L.name} sits on ${G.form} (chalk), according to British Geological Survey mapping, and water from chalk is typically hard. Limescale builds quickly on glass screens, shower heads and thermostatic valves here, so easy-clean glass coatings, shower heads with rub-clean nozzles and access to the valve cartridges are worth choosing.` });
+  const coast = L.l.coast_km, humber = L.l.humber_km;
+  const exposed = coast != null && coast <= 6 ? `about ${coast < 1 ? "1" : Math.round(coast)} km from the North Sea coast` : humber != null && humber <= 2.5 ? `about ${humber < 1 ? "1" : Math.round(humber)} km from the Humber estuary` : null;
+  const EXPO = {
+    "damp-proofing": "Walls facing the prevailing weather take more wind-driven rain, so penetrating damp through pointing, render cracks, sills and window joints is more common here than inland.",
+    "house-renovations": "Renders, pointing, window seals and external timber take more weather here, so a renovation is a good time to check the outside of the house as well as the inside.",
+    orangeries: "Glazing seals, lantern flashings and external joinery need to be specified for the exposure, and stainless or suitably coated fixings last longer.",
+    "conservatory-transformations": "The new roof's flashings and the junction with the house take more wind-driven rain here, so they are detailed for the exposure.",
+    "garden-rooms": "Cladding, fixings and door seals take more weather here; stainless or suitably coated fixings and a well-sealed door make a difference.",
+    "loft-conversions": "Rooflight and dormer flashings and roof coverings take more wind-driven rain here, so they are detailed for the exposure.",
+  };
+  if (exposed && EXPO[svcKey])
+    out.push({ id: "exposure", h: "Wind and weather", score: () => 38 - Math.min(coast, humber) * 3, p: () => `${L.name} is ${exposed}, which means ${coast <= 6 ? "more wind-driven rain and salt in the air" : "more wind and wind-driven rain off the water"}. ${EXPO[svcKey]}` });
+  return out;
+}
+
 export function pickGuide(svcKey, L, extra = 5, coreMax = 2, svc = null) {
-  const mods = (GUIDES[svcKey] || []).concat(svc ? homesModules(svc, L).concat(localModules(svc, L)) : []);
+  const mods = (GUIDES[svcKey] || []).concat(svc ? homesModules(svc, L).concat(localModules(svc, L)) : []).concat(groundModules(svcKey, L));
   // The first core modules only; the rest of the general guide lives on the
   // main service page, so local pages lead with what applies locally.
   const core = mods.filter((m) => m.core).slice(0, coreMax);
