@@ -566,10 +566,10 @@ writePage({
 servicePage({
   slug: "damp-surveys",
   kicker: "Damp surveys",
-  title: "Damp Surveys Hull & East Yorkshire | EYR",
-  description: "Damp surveys in Hull and East Yorkshire. Moisture readings, a clear diagnosis of rising damp, penetrating damp or condensation, and a written report.",
+  title: "Damp Surveys Hull | £119 Survey — East Yorkshire",
+  description: "Damp surveys in Hull &amp; East Yorkshire — £119, deducted from treatment. Moisture readings, a clear diagnosis &amp; written report. Book a survey.",
   h1: "Damp surveys in Hull &amp; East Yorkshire.",
-  intro: "A proper damp survey tells you what&rsquo;s causing the damp, not just that it&rsquo;s there. We take readings, look at the building inside and out, and put our findings in a written report.",
+  intro: "A proper damp survey tells you what&rsquo;s causing the damp, not just that it&rsquo;s there &mdash; for &pound;119, deducted from treatment if you go ahead. We take readings, look at the building inside and out, and put our findings in a written report.",
   sections: [
     {
       kicker: "What the survey involves",
