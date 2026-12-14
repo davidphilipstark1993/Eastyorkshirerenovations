@@ -46,7 +46,7 @@ export const SERVICES = [
     related: ["bathroom-fitting", "plastering", "house-renovations"],
     cta: { label: "Request a free kitchen quote", kind: "quote" },
     titleTail: "Kitchen Fitters",
-    desc: (L) => `Kitchen fitting in ${L.name}: design, removal, plumbing, electrics, tiling and finishing by one ${L.baseShort} team${L.driveText ? `, ${L.driveText}` : ""}. Free quote and site visit.`,
+    desc: (L) => `Kitchen fitters in ${L.name}: units, worktops, plumbing, electrics and tiling by one team. Average supply and fit around £8,500. Free quote.`,
     intro: (L) => `We fit and renovate kitchens in ${L.name}${L.parentText}: taking out the old one, any plumbing, electrical and plastering changes, fitting the units and worktops, tiling and the final finish, handled by one team. ${L.drivePara}`,
     included: (L) => [
       "Measured survey and layout planning, including where services can and can't move",
@@ -109,7 +109,7 @@ export const SERVICES = [
     related: ["kitchen-fitting", "plastering", "damp-proofing"],
     cta: { label: "Request a free bathroom quote", kind: "quote" },
     titleTail: "Bathroom Fitters",
-    desc: (L) => `Bathroom fitting in ${L.name}: bathrooms, en-suites, shower rooms and wet rooms, stripped out, waterproofed, tiled and finished by one team. Free quote.`,
+    desc: (L) => `Bathroom fitters in ${L.name}: bathrooms, showers and wet rooms, properly waterproofed and tiled. Typical bathroom around £6,000. Free quote.`,
     intro: (L) => `We renovate bathrooms, en-suites, shower rooms and wet rooms in ${L.name}${L.parentText}: strip-out, plumbing and electrics, waterproofing, tiling and the finished room, with one team responsible for the lot. ${L.drivePara}`,
     included: (L) => [
       "Strip-out of the old suite, tiles and boxing, and disposal",
@@ -296,7 +296,7 @@ export const SERVICES = [
     related: ["loft-conversions", "garden-rooms", "house-renovations"],
     cta: { label: "Request a garage conversion quote", kind: "quote" },
     titleTail: "Conversion Builders",
-    desc: (L) => `Garage conversions in ${L.name}: the garage door replaced with a wall and window, then insulation, electrics, plastering and flooring. Building regs handled. Free quote.`,
+    desc: (L) => `Garage conversions in ${L.name}: new front wall and window, insulation, electrics, plastering and flooring. Building regs handled. Free quote.`,
     intro: (L) => `We convert garages in ${L.name}${L.parentText} into bedrooms, offices, playrooms and gyms: a new front wall and window where the door was, insulated floor, walls and ceiling, electrics and heating, plastering and flooring, with building regulations approval handled. ${L.drivePara}`,
     included: () => [
       "Removal of the garage door and a new insulated wall with window, built on suitable foundations",
@@ -357,7 +357,7 @@ export const SERVICES = [
     related: ["house-renovations", "plastering", "bathroom-fitting"],
     cta: { label: "Request a loft conversion visit", kind: "visit" },
     titleTail: "Loft Conversion Builders",
-    desc: (L) => `Loft conversions in ${L.name}: rooflight and dormer lofts, stairs, insulation, electrics and finishing, with building regulations approval arranged. Free site visit.`,
+    desc: (L) => `Loft conversions in ${L.name}: rooflight and dormer lofts, stairs, insulation and finishing, with building regulations arranged. Free visit and quote.`,
     intro: (L) => `We carry out loft conversions in ${L.name}${L.parentText}, from rooflight conversions within the existing roof to dormer lofts that add headroom, along with the stairs, floor, insulation, electrics, plastering and finishing. ${L.drivePara}`,
     included: () => [
       "A feasibility check of headroom, roof structure and where the stairs can go",
@@ -476,7 +476,7 @@ export const SERVICES = [
     related: ["orangeries", "garden-rooms", "plastering"],
     cta: { label: "Request a conservatory quote", kind: "quote" },
     titleTail: "Conservatory Conversions",
-    desc: (L) => `Conservatory transformations in ${L.name}: solid insulated roofs, insulated walls and ceilings, plastering and electrics, so the room works all year. Free quote.`,
+    desc: (L) => `Conservatory transformations in ${L.name}: insulated roofs, walls and ceilings, plastering and electrics for a room you can use all year. Free quote.`,
     intro: (L) => `We transform conservatories in ${L.name}${L.parentText} that are too hot in summer and too cold in winter: replacing glass or polycarbonate roofs with insulated solid roofs, insulating and lining the inside, and finishing the room so it feels like part of the house. ${L.drivePara}`,
     included: () => [
       "A structural check of the base, dwarf walls and frames",

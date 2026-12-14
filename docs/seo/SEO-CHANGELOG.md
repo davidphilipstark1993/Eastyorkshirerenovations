@@ -122,3 +122,14 @@ Earlier work (Oct–Nov 2026, PRs #11–#20) is recorded in `docs/seo-audit-2026
 | The owner supplied an average kitchen figure: **"on average, a kitchen we supply and fit comes to around £8,500"**. It now appears in the kitchen page's price guide, its cost intro and FAQ (schema synced), the meta, OG and Twitter descriptions, a new homepage FAQ "What does a new kitchen cost?", the cost guide's kitchen section and its local block | `kitchen-installs.html`, `index.html`, `scripts/data/legacy-guides.json`, `scripts/data/guide-local.mjs` |
 | `draft: true` support for projects: draft entries are never built, listed, linked or added to the sitemap | `scripts/build-projects.mjs` |
 | 5 draft case study templates (Beverley, Hull, Hessle, Swanland, North Ferriby), ready to fill in from real jobs | `scripts/data/projects.mjs` |
+
+## 14 December 2026: performance recovery
+
+- Reopened four local pages that had been redirected on 30 November and have search demand: Beverley garage conversions, and loft conversions in Scunthorpe, Brigg and Pocklington. Each has its own local section and passes the unchanged quality gate.
+- Added local sections to Grimsby loft conversions, Goole orangeries and Anlaby plastering.
+- Orangery roles separated: `/orangeries/` covers Hull and the East Riding, `/orangeries/beverley/` covers Beverley, and `/orangeries/hull/` covers Hull house types.
+- Linked the published case studies from the garage, conservatory, bathroom, full renovation and Hull damp pages. Two of those pages still said no projects had been published.
+- Corrected 27 loft pages that gave a false distance to the finished loft room.
+- Shorter, clearer descriptions on area hubs and on kitchen, bathroom, garage, loft and conservatory local pages.
+- Stable publication and accurate sitemap dates: see `hyperlocal/MAINTENANCE.md`.
+- Search Console figures and the keyword baseline are kept outside this public repo.

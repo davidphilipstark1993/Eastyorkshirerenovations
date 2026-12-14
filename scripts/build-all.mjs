@@ -25,6 +25,7 @@ const steps = [
   "fix-image-sizes.mjs", // true width/height on every <img>
   "responsive-images.mjs", // resized JPEGs + srcset for phones
   "set-share-images.mjs", // og:image on pages without a generator
+  "restore-date-only-changes.mjs", // undo rewrites where only the date moved
   "build-sitemap.mjs", // last, so lastmod reflects everything above
 ];
 

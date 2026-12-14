@@ -149,3 +149,10 @@ with `<lastmod>` from each file's last commit.
 - `scripts/data/local-retired.json` lists every /areas/ URL that was published and no longer is, with its redirect target. The build writes these into `vercel.json` ahead of the /areas/ pattern rules. The list only grows.
 - `node scripts/local-audit.mjs` regenerates `AUDIT.md` with exact figures.
 - The gate's final check re-renders published service pages with their final links and re-tests them, repeating until stable.
+
+## Stable publication (14 December 2026)
+
+- A page that is live stays live unless it is more than 4 percentage points over a similarity limit. Small template edits no longer swap pages in and out.
+- A page that is not live is only opened when it has an entry in `scripts/data/local-priority.mjs`: evidence of search demand, plus real local content. It must still meet the strict limits. Pages that pass without an entry are listed in the manifest as "not opened".
+- `scripts/restore-date-only-changes.mjs` runs before the sitemap step and puts back files where only the date moved, so `<lastmod>` and `dateModified` stay true. Always commit the sitemaps with the pages.
+- The finished loft room has no town on record. Pages must say the job was elsewhere in our area and never give a distance.
