@@ -382,7 +382,7 @@ ${REGIONS.map(([href, name]) => `<li><a href="${href}">${name}</a></li>`).join("
 // the East Yorkshire page for that service (or the service hub).
 const LOCAL_PAGES = {
   hull: { orangeries: "/orangeries/hull/", conservatory: "/conservatory-transformations/hull/", gardenRooms: "/garden-rooms/hull/", garage: "/garage-conversions/hull/", outdoorKitchens: "/outdoor-kitchens/hull/", damp: "/damp-proofing/hull/" },
-  beverley: { orangeries: "/orangeries/beverley/", damp: "/damp-proofing/beverley/" },
+  beverley: { orangeries: "/orangeries/beverley/", damp: "/damp-proofing/beverley/", garage: "/areas/beverley/garage-conversions/" },
 };
 
 export function townServices(ctx) {

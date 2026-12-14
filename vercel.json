@@ -1862,11 +1862,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/beverley/garage-conversions/",
-      "destination": "/beverley.html#local-detail",
-      "permanent": true
-    },
-    {
       "source": "/areas/beverley/garden-rooms/",
       "destination": "/beverley.html#local-detail",
       "permanent": true
@@ -1978,11 +1973,6 @@
     },
     {
       "source": "/areas/brigg/kitchen-fitting/",
-      "destination": "/areas/brigg/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/brigg/loft-conversions/",
       "destination": "/areas/brigg/#services",
       "permanent": true
     },
@@ -3472,11 +3462,6 @@
       "permanent": true
     },
     {
-      "source": "/areas/pocklington/loft-conversions/",
-      "destination": "/areas/pocklington/#services",
-      "permanent": true
-    },
-    {
       "source": "/areas/pocklington/plastering/",
       "destination": "/areas/pocklington/#services",
       "permanent": true
@@ -3608,11 +3593,6 @@
     },
     {
       "source": "/areas/scunthorpe/kitchen-fitting/",
-      "destination": "/areas/scunthorpe/#services",
-      "permanent": true
-    },
-    {
-      "source": "/areas/scunthorpe/loft-conversions/",
       "destination": "/areas/scunthorpe/#services",
       "permanent": true
     },

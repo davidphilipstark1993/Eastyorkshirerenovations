@@ -1106,7 +1106,18 @@ const TOWNS = [
     housing: [
       "Scunthorpe grew quickly from the late nineteenth century with the iron and steel industry, and areas such as Crosby and Frodingham still have long streets of terraced houses built for the workforce. Like terraces elsewhere, they have solid brick walls, so failed pointing, leaking gutters and raised yards are common causes of damp.",
       "Much of the rest of the town is inter-war and post-war housing, including large council-built estates. In these homes we most often find condensation and black mould, made worse by replacement windows without trickle vents and weak extraction in kitchens and bathrooms.",
+      "The mix matters when you are choosing a treatment. About 11% of Scunthorpe&rsquo;s homes were built before 1919, 24% between the wars and 26% from 1945 to 1972. The oldest have solid walls with no cavity, inter-war houses can have either type, and most post-war ones have a cavity. A damp patch on a cavity wall often means something is bridging it, such as mortar droppings or badly fitted insulation, and injecting a new damp-proof course won&rsquo;t cure that.",
     ],
+    checks: {
+      h2: "Damp in a Scunthorpe house: what to look at before you ring anyone.",
+      items: [
+        ["When does it show?", "Patches that grow after rain point to water getting in from outside. Mould that builds up through winter and eases in spring is usually condensation."],
+        ["How high does it go?", "Rising damp fades out about a metre up the wall and often leaves a tide mark. Damp near the ceiling, or around a chimney breast, has come from somewhere else."],
+        ["What is against the wall outside?", "Look for paving, soil or decking higher than the damp-proof course, and for gutters or downpipes that stain the brickwork."],
+        ["Is it one room or all of them?", "One cold corner behind a wardrobe is a ventilation problem. The same height of damp along several ground-floor walls needs a proper survey."],
+      ],
+      after: "Photos taken on a wet day and a note of when the patch first appeared both help. Our guides explain <a href=\"/guides/how-to-tell-if-its-rising-damp/\">how to tell if it&rsquo;s rising damp</a> and <a href=\"/guides/damp-or-condensation/\">damp or condensation</a> in more detail.",
+    },
     problems: [
       ["Penetrating damp", "Eroded pointing, leaking rainwater goods and cracked render on older terraces.", "/damp-proofing/penetrating-damp/"],
       ["Bridged damp-proof courses", "Yards, paths and patios raised against the walls over the years.", "/damp-proofing/rising-damp-treatment/"],
@@ -1241,6 +1252,28 @@ ${t.problems.map(([h, p, href]) => `          <article class="card">
       </div>
     </section>
 `,
+    t.checks ? `    <section class="section">
+      <div class="container">
+        <p class="kicker">Check it yourself first</p>
+        <h2 class="section-title">${t.checks.h2}</h2>
+${t.checks.items.map(([h, p]) => `        <h3>${h}</h3>\n        <p>${p}</p>`).join("\n")}
+        <p>${t.checks.after}</p>
+      </div>
+    </section>
+` : "",
+    t.slug === "hull" ? `    <section class="section">
+      <div class="container">
+        <p class="kicker">A damp job we finished in Hull</p>
+        <h2 class="section-title">Damp that kept coming back after redecorating.</h2>
+        <article class="card case-study">
+          <h3><a href="/projects/damp-proofing/hull-damp-investigation-and-replastering/">Hull damp investigation and replastering</a></h3>
+          <p>Patches, crumbling plaster and staining returned each time the walls were painted. We took moisture readings, opened up the plaster, put right the cause, then treated and replastered the walls ready for decorating.</p>
+          <p><strong>Price band: £1,500&ndash;£3,000 &middot; Time on site: 5 working days</strong></p>
+          <p><a href="/projects/damp-proofing/hull-damp-investigation-and-replastering/">Read the case study</a></p>
+        </article>
+      </div>
+    </section>
+` : "",
     `    <section class="section">
       <div class="container split">
         <div>
@@ -1256,7 +1289,7 @@ ${bookingCallout({ body: `Damp surveys in ${t.town} cost ${SURVEY_PRICE}, ${SURV
 `,
     wrap("reviews", reviews()),
     faqSection(`Damp in ${t.town}: FAQs.`, t.faqs),
-  ].join("\n");
+  ].filter(Boolean).join("\n");
   writePage({
     path,
     title: t.title,
