@@ -20,6 +20,16 @@ export const WHATSAPP = "https://wa.me/447498951487";
 export const GOOGLE_PROFILE = "https://g.page/r/CTjuKFcYU2taECE";
 export const GOOGLE_REVIEW_LINK = "https://g.page/r/CTjuKFcYU2taECE/review";
 
+// Daveo's other sites, linked from the footer (24 Dec 2026).
+export const SISTER_SITES = [
+  ["Listen True Crime", "https://listentruecrime.com"],
+  ["Soft Play Near Me", "https://softplaynearme.co.uk"],
+  ["Hull Trades", "https://hulltrades.co.uk"],
+  ["Cleaners Hull", "https://cleanershull.co.uk"],
+  ["AI Founder Files", "https://aifounderfiles.com"],
+  ["The Sova Studio", "https://thesovastudio.com"],
+];
+
 export const SOCIAL_PROFILES = [
   "https://www.facebook.com/profile.php?id=61594987884780",
   "https://www.instagram.com/east_yorkshire_renovation/",
