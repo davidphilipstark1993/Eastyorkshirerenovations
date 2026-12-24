@@ -17,8 +17,8 @@ export const WHATSAPP = "https://wa.me/447498951487";
 // Google Business Profile. GOOGLE_PROFILE opens the profile (used for
 // "reviews on Google" links and the JSON-LD sameAs list); GOOGLE_REVIEW_LINK
 // opens the "write a review" box.
-export const GOOGLE_PROFILE = "https://g.page/r/CaA4QBPRUpb2EBM";
-export const GOOGLE_REVIEW_LINK = "https://g.page/r/CaA4QBPRUpb2EBM/review";
+export const GOOGLE_PROFILE = "https://g.page/r/CTjuKFcYU2taECE";
+export const GOOGLE_REVIEW_LINK = "https://g.page/r/CTjuKFcYU2taECE/review";
 
 export const SOCIAL_PROFILES = [
   "https://www.facebook.com/profile.php?id=61594987884780",
