@@ -8,7 +8,7 @@
 // To change any of these site-wide: edit this file, then
 // run `node scripts/sync-layout.mjs`.
 import { SITE, BUSINESS_NAME, BUSINESS_ID, EMAIL, ADDRESS_LINE, LOGO_PATH, LOGO_DISPLAY_PATH, AREA_SERVED } from "./constants.mjs";
-import { PHONE, WHATSAPP, REPLY_TIME, GOOGLE_PROFILE, GOOGLE_REVIEW_LINK, SOCIAL_PROFILES, PUBLIC_LIABILITY, CREDENTIALS, COMPANY, REVIEWS, sameAs } from "../data/business.mjs";
+import { PHONE, WHATSAPP, REPLY_TIME, GOOGLE_PROFILE, GOOGLE_REVIEW_LINK, SOCIAL_PROFILES, SISTER_SITES, PUBLIC_LIABILITY, CREDENTIALS, COMPANY, REVIEWS, sameAs } from "../data/business.mjs";
 
 export const BLOCKS = ["head", "header", "footer", "business"];
 // Blocks that only some pages carry: replaced where their markers exist.
@@ -215,6 +215,10 @@ ${credentialsColumn()}
         <p><a href="/contact.html#quote-form">Request a quote</a></p>
         <p><a href="/privacy.html">Privacy policy</a></p>
         <p><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></p>
+      </div>
+      <div>
+        <h4>Our other sites</h4>
+${SISTER_SITES.map(([name, url]) => `        <p><a href="${url}" rel="noopener">${name}</a></p>`).join("\n")}
       </div>
     </div>
   </footer>`;
