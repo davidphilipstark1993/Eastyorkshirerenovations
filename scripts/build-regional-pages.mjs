@@ -214,7 +214,7 @@ function regionLd({ canonical, title, description, region, serviceName, areaServ
 
 // Real photos of completed work (see scripts/data/projects.mjs).
 const PHOTOS = {
-  hullBathroom: { src: "/assets/img/project/bathroom-finished-hull.jpg", width: 1600, height: 2133, alt: "Bathroom we renovated in Hull, retiled with a dark vanity unit and glass shower screen" },
+  hullBathroom: { src: "/assets/img/project/bathroom-hull-marble-tiles.jpg", width: 1200, height: 1600, alt: "Bathroom we renovated in Hull, retiled with a dark vanity unit and glass shower screen" },
   hullPlaster: { src: "/assets/img/project/plastering-finished-hull.jpg", width: 1600, height: 2133, alt: "Freshly plastered room in Hull, ready for decorating" },
   howdenBathroom: { src: "/assets/img/project/bathroom-finished-howden.jpg", width: 1368, height: 1824, alt: "Bathroom we renovated in Howden, East Yorkshire" },
   cherryBurton: { src: "/assets/img/project/ensuite-cherry-burton.jpg", width: 1170, height: 1458, alt: "Ensuite we renovated in Cherry Burton, near Beverley" },
