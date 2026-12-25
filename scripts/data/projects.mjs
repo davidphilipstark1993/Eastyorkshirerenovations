@@ -87,7 +87,7 @@ export const projects = [
     images: {
       before: [{ src: "/assets/img/project/bathroom-before-hull", alt: "Bathroom strip-out before renovation, Hull" }],
       during: [],
-      after: [{ src: "/assets/img/project/bathroom-finished-hull", alt: "Finished bathroom renovation in Hull" }],
+      after: [{ src: "/assets/img/project/bathroom-hull-marble-tiles", alt: "Finished bathroom renovation in Hull" }],
     },
     summary: "A dated bathroom rebuilt into a modern space with a dark vanity unit and glass shower screen.",
     workCompleted: "Complete strip-out to bare floorboards, followed by a full retile and refit.",
