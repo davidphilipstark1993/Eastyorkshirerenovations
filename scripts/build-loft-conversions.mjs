@@ -48,6 +48,26 @@ const body = `    <section class="hero">
       </div>
     </section>
 
+    <section class="section" id="gallery">
+      <div class="container">
+        <p class="kicker">Gallery</p>
+        <h2 class="section-title">Loft and dormer work we've done.</h2>
+        <div class="gallery gallery-large">
+          <figure class="photo-slot">
+            <picture class="pic"><source type="image/webp" srcset="/assets/img/project/loft-rear-dormer-tiled.webp"><img src="/assets/img/project/loft-rear-dormer-tiled.jpg" width="850" height="1062" alt="Rear dormer clad in red tiles on a terraced house with a pantile roof" loading="lazy"></picture>
+            <figcaption>Rear dormer clad in red tiles</figcaption>
+          </figure>
+          <figure class="photo-slot">
+            <picture class="pic"><source type="image/webp" srcset="/assets/img/project/loft-roof-windows-800.webp 800w, /assets/img/project/loft-roof-windows.webp 1200w" sizes="(max-width: 767px) 100vw, 370px"><img src="/assets/img/project/loft-roof-windows.jpg" srcset="/assets/img/project/loft-roof-windows-800.jpg 800w, /assets/img/project/loft-roof-windows.jpg 1200w" sizes="(max-width: 767px) 100vw, 370px" width="1200" height="1600" alt="Two roof windows fitted in a dark tiled roof on a brick house" loading="lazy"></picture>
+            <figcaption>Roof windows in a tiled roof</figcaption>
+          </figure>
+          <figure class="photo-slot">
+            <picture class="pic"><source type="image/webp" srcset="/assets/img/project/loft-shower-room-plastered-800.webp 800w, /assets/img/project/loft-shower-room-plastered.webp 1200w" sizes="(max-width: 767px) 100vw, 370px"><img src="/assets/img/project/loft-shower-room-plastered.jpg" srcset="/assets/img/project/loft-shower-room-plastered-800.jpg 800w, /assets/img/project/loft-shower-room-plastered.jpg 1200w" sizes="(max-width: 767px) 100vw, 370px" width="1200" height="1600" alt="Loft shower room at the plastered stage with a roof window and shower tray" loading="lazy"></picture>
+            <figcaption>Loft shower room, plastered and ready to fit out</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
     <section class="section">
       <div class="container split">
         <div>
