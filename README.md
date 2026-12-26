@@ -34,3 +34,9 @@ by `scripts/build-local-pages.mjs` from the location registry
 it is written. See `docs/seo/hyperlocal/MAINTENANCE.md` for how to add
 places, services and case studies, and `docs/seo/hyperlocal/STATS.md` for
 the current numbers.
+
+## Enquiries, dashboard and handover
+
+`docs/GROK-HANDOVER.md` explains the enquiry forms, the private dashboard at
+`/admin/`, what each figure means, publishing rules and how to undo a
+release. Run `npm test` after touching `api/` or `admin/`.

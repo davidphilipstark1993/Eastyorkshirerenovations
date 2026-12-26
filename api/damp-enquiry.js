@@ -1,87 +1,48 @@
-import sgMail from "@sendgrid/mail";
-import { readBody, line, text, validEmail, isBot, attributionLines } from "./_lib/form.js";
+import { line, text } from "./_lib/form.js";
+import { handleForm } from "./_lib/submit.js";
 
 // Values match the <select name="service"> options on /damp-proofing/book-a-survey/.
-const SERVICES = {
-  "damp-surveys": "Damp survey",
-  "pre-purchase-damp-survey": "Pre-purchase damp survey",
-  "landlord-damp-mould-reports": "Landlord damp & mould report",
-  "rising-damp-treatment": "Rising damp treatment",
-  "penetrating-damp": "Penetrating damp repairs",
-  "condensation-control": "Condensation control",
-  "mould-treatment": "Mould treatment",
-  "cellar-tanking": "Cellar tanking",
-  "not-sure": "Not sure - needs advice",
+const DAMP = {
+  "damp-surveys": ["Damp survey", "damp-survey"],
+  "pre-purchase-damp-survey": ["Pre-purchase damp survey", "pre-purchase-damp-survey"],
+  "landlord-damp-mould-reports": ["Landlord damp & mould report", "landlord-damp-report"],
+  "rising-damp-treatment": ["Rising damp treatment", "damp-proofing"],
+  "penetrating-damp": ["Penetrating damp repairs", "damp-proofing"],
+  "condensation-control": ["Condensation control", "damp-proofing"],
+  "mould-treatment": ["Mould treatment", "damp-proofing"],
+  "cellar-tanking": ["Cellar tanking", "damp-proofing"],
+  "not-sure": ["Not sure - needs advice", "damp-proofing"],
 };
+const SLOTS = ["Morning", "Afternoon", "Either"];
 
-export default async function handler(req, res) {
-  if (req.method !== "POST") {
-    res.status(405).json({ error: "Method not allowed" });
-    return;
-  }
-
-  try {
-    const body = await readBody(req);
-
-    if (isBot(body)) {
-      // Pretend it worked so the bot moves on; nothing is sent.
-      res.status(303).setHeader("Location", "/damp-proofing/book-a-survey/?submitted=1#damp-enquiry-form");
-      res.end();
-      return;
-    }
-
-    const name = line(body.name, 100);
-    const phone = line(body.phone, 30);
-    const email = line(body.email, 254);
-    const postcode = line(body.postcode, 12);
-    const customerType = line(body.customerType, 60);
-    const message = text(body.message);
-    const serviceLabel = Object.hasOwn(SERVICES, body.service) ? SERVICES[body.service] : undefined;
-
-    if (!name || !phone || !validEmail(email) || !postcode || !serviceLabel) {
-      res.status(400).json({ error: "Missing required fields" });
-      return;
-    }
-
-    const apiKey = process.env.SENDGRID_API_KEY;
-    const toEmail = process.env.TO_EMAIL;
-    const fromEmail = process.env.FROM_EMAIL;
-
-    if (!apiKey || !toEmail || !fromEmail) {
-      res.status(500).json({ error: "Email service not configured" });
-      return;
-    }
-
-    sgMail.setApiKey(apiKey);
-
-    const msg = {
-      to: toEmail,
-      from: fromEmail,
-      subject: `New damp enquiry (${serviceLabel}) from ${name}`,
-      replyTo: email,
-      text: [
-        "NEW DAMP ENQUIRY",
-        "",
-        `Quote for: ${serviceLabel}`,
-        `Customer: ${customerType || "Not provided"}`,
-        "",
-        `Name: ${name}`,
-        `Phone: ${phone}`,
-        `Email: ${email}`,
-        `Postcode: ${postcode}`,
-        "",
-        "Message:",
-        message || "(none provided)",
-        "",
-        ...attributionLines(body),
-      ].join("\n"),
-    };
-
-    await sgMail.send(msg);
-
-    res.status(303).setHeader("Location", "/damp-proofing/book-a-survey/?submitted=1#damp-enquiry-form");
-    res.end();
-  } catch (error) {
-    res.status(500).json({ error: "Unable to send message" });
-  }
-}
+export default (req, res) =>
+  handleForm(req, res, {
+    form: "damp",
+    page: "/damp-proofing/book-a-survey/",
+    hash: "#damp-enquiry-form",
+    read(body) {
+      const [label, service] = Object.hasOwn(DAMP, body.service) ? DAMP[body.service] : [];
+      const input = {
+        name: line(body.name, 100),
+        phone: line(body.phone, 30),
+        email: line(body.email, 254),
+        postcode: line(body.postcode, 12),
+        message: text(body.message),
+        area: line(body.pageArea, 80),
+        service,
+      };
+      if (!input.name || !input.phone || !input.email || !input.postcode || !service) return { error: "Please fill in your details and choose a service." };
+      const date = /^\d{4}-\d{2}-\d{2}$/.test(body.preferredDate || "") ? body.preferredDate : "";
+      return {
+        ...input,
+        subject: label,
+        appointmentRequested: service !== "damp-proofing",
+        details: {
+          "Asked for": label,
+          Customer: line(body.customerType, 60),
+          "Preferred day": date,
+          "Preferred time": SLOTS.includes(body.preferredTime) ? body.preferredTime : "",
+        },
+      };
+    },
+  });

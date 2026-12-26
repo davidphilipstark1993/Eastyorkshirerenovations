@@ -1,17 +1,34 @@
 import { parse as parseQS } from "querystring";
 
-// Shared by the three enquiry handlers (contact, damp-enquiry, water-assessment).
+// Shared by the enquiry handlers (contact, damp-enquiry, water-assessment, estimate).
 // Files starting with an underscore are not exposed as routes by Vercel.
 
+const MAX_BODY = 100 * 1024;
+
+// Vercel may hand over the body already read (as a Buffer, string or parsed
+// object on req.body) or leave it on the stream, depending on its type.
+export async function readRaw(req, max) {
+  const given = req.body;
+  if (Buffer.isBuffer(given) || typeof given === "string") {
+    const buf = Buffer.from(given);
+    return buf.length <= max ? buf : null;
+  }
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of req) {
+    size += chunk.length;
+    if (size <= max) chunks.push(chunk); // read on past the limit so a proper answer can be sent (Vercel stops at 4.5MB)
+  }
+  return size <= max ? Buffer.concat(chunks) : null;
+}
+
 export async function readBody(req) {
-  const contentType = req.headers["content-type"] || "";
-  if (contentType.includes("application/json")) return req.body || {};
-  const raw = await new Promise((resolve) => {
-    let data = "";
-    req.on("data", (chunk) => (data += chunk));
-    req.on("end", () => resolve(data));
-  });
-  return parseQS(raw);
+  const given = req.body;
+  if (given && typeof given === "object" && !Buffer.isBuffer(given)) return given;
+  const raw = (await readRaw(req, MAX_BODY))?.toString("utf8") || "";
+  if (!(req.headers["content-type"] || "").includes("application/json")) return parseQS(raw);
+  const body = JSON.parse(raw || "{}");
+  return body && typeof body === "object" ? body : {};
 }
 
 // Single-line values: strings only, control characters and line breaks removed
@@ -50,3 +67,13 @@ export function attributionLines(body) {
     `Page area: ${line(body.pageArea, 80) || "-"}`,
   ];
 }
+
+export const sourceOf = (body) => ({
+  utmSource: line(body.utmSource, 100),
+  utmMedium: line(body.utmMedium, 100),
+  utmCampaign: line(body.utmCampaign, 150),
+  landingPage: line(body.landingPage, 200),
+  referrer: line(body.referrer, 100),
+  pageService: line(body.pageService, 80),
+  pageArea: line(body.pageArea, 80),
+});

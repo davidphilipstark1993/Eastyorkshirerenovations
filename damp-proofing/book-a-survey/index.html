@@ -84,11 +84,18 @@
             <a href="/guides/">Guides and advice</a>
           </div>
         </div>
-        <a href="/contact.html">Contact</a>
+        <div class="nav-dropdown">
+          <a href="/contact.html" class="nav-dropdown-toggle">Contact</a>
+          <div class="nav-dropdown-menu">
+            <a href="/contact.html">Contact us</a>
+            <a href="/free-estimate/">Free estimate from photos</a>
+            <a href="/damp-proofing/book-a-survey/">Book a damp survey</a>
+          </div>
+        </div>
       </nav>
       <div class="navbar-actions">
         <a class="nav-phone" href="tel:+447498951487" data-contact="phone"><span class="nav-phone-label">Call</span>07498 951487</a>
-        <a href="/damp-proofing/book-a-survey/" class="nav-cta">Book a damp survey</a>
+        <a href="#damp-enquiry-form" class="nav-cta">Book a damp survey</a>
         <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation"><span class="nav-toggle-icon"></span>Menu</button>
       </div>
     </div>
@@ -117,7 +124,7 @@
 <!-- /site:reply-time -->
       <form id="damp-enquiry-form" action="/api/damp-enquiry" method="post">
         <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div id="form-success" class="card" style="display:none; margin-bottom: 1rem;">Thank you. Your damp enquiry has been sent and we will be in touch shortly.</div>
+        <div id="form-success" class="form-message form-good" role="status" tabindex="-1" hidden>Thank you. Your damp enquiry has been sent and we&rsquo;ll be in touch to agree a day.</div>
         <label>
           What would you like a quote for?
           <select name="service" required>
@@ -161,6 +168,21 @@
             <option value="Other">Other</option>
           </select>
         </label>
+        <div class="form-grid">
+          <label>
+            Preferred day (Monday to Friday)
+            <input type="date" name="preferredDate">
+          </label>
+          <label>
+            Preferred time
+            <select name="preferredTime">
+              <option value="">No preference</option>
+              <option value="Morning">Morning</option>
+              <option value="Afternoon">Afternoon</option>
+            </select>
+          </label>
+        </div>
+        <p class="form-note">This is a request, not a confirmed booking. We&rsquo;ll contact you to agree the day. You don&rsquo;t pay anything on this website, and if you need to move or cancel the visit, call or message us as early as you can.</p>
         <label>
           Where is the damp, and what have you noticed?
           <textarea name="message"></textarea>
@@ -173,6 +195,16 @@
         </div>
       </div>
     </section>
+<!-- site:trust -->
+    <aside class="trust-strip" aria-label="Insurance, reviews and reply times">
+      <ul class="container">
+        <li><strong>&pound;2,000,000</strong> public liability insurance</li>
+        <li>Written guarantees <strong>up to 30 years</strong> on damp work. <a href="/damp-proofing/#guarantee">Terms</a></li>
+        <li><a href="https://g.page/r/CTjuKFcYU2taECE" rel="noopener">Read our reviews on Google</a></li>
+        <li>Replies <strong>within 3 hours</strong>, Mon&ndash;Fri 8am to 4:30pm</li>
+      </ul>
+    </aside>
+<!-- /site:trust -->
 
     <section class="section">
       <div class="container split">
@@ -213,7 +245,19 @@
       </div>
     </section>
 <!-- site:reviews -->
-<!-- TODO(owner): a reviews block appears here once real reviews are added to REVIEWS in scripts/data/business.mjs. -->
+    <section class="section reviews">
+      <div class="container">
+        <p class="kicker">Reviews</p>
+        <h2 class="section-title">What customers say.</h2>
+        <div class="cards">
+          <figure class="review card">
+            <blockquote>Very reliable and professional. Did the work to a high standard. Will definitely use again</blockquote>
+            <figcaption>Abby B. &middot; Google review, December 2026</figcaption>
+          </figure>
+        </div>
+        <p><a href="https://g.page/r/CTjuKFcYU2taECE" rel="noopener">Read our reviews on Google</a></p>
+      </div>
+    </section>
 <!-- /site:reviews -->
 
     <section class="section">
@@ -222,7 +266,7 @@
           <p class="kicker">Book now</p>
           <h2 class="section-title">Find out what&rsquo;s causing your damp.</h2>
           <p>A damp survey costs &pound;119, deducted from the cost of any treatment if you accept our quote. Buying a house? Pre-purchase survey reports are with you within 3 days. Landlords: damp and mould reports cost &pound;99, and we aim to inspect within 5 days.</p>
-          <p>Not a damp problem? Use our <a href="/contact.html#quote-form">general quote form</a>, or see <a href="/damp-proofing/">all our damp proofing services</a>.</p>
+          <p>Not a damp problem? Use our <a href="/free-estimate/#estimate-form?service=damp-proofing">general quote form</a>, or see <a href="/damp-proofing/">all our damp proofing services</a>.</p>
         </div>
         <div class="callout">
           <h3>Book your &pound;119 damp survey</h3>
@@ -271,18 +315,15 @@
         <p><a href="/east-riding.html">East Yorkshire</a></p>
         <p><a href="/areas/north-lincolnshire/">North Lincolnshire</a></p>
         <p><a href="/work.html">Recent work</a></p>
-        <p><a href="/contact.html#quote-form">Request a quote</a></p>
+        <p><a href="/free-estimate/">Free estimate</a></p>
+        <p><a href="/contact.html">Contact us</a></p>
         <p><a href="/privacy.html">Privacy policy</a></p>
         <p><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></p>
       </div>
       <div>
-        <h4>Our other sites</h4>
-        <p><a href="https://listentruecrime.com" rel="noopener">Listen True Crime</a></p>
-        <p><a href="https://softplaynearme.co.uk" rel="noopener">Soft Play Near Me</a></p>
-        <p><a href="https://hulltrades.co.uk" rel="noopener">Hull Trades</a></p>
-        <p><a href="https://cleanershull.co.uk" rel="noopener">Cleaners Hull</a></p>
-        <p><a href="https://aifounderfiles.com" rel="noopener">AI Founder Files</a></p>
-        <p><a href="https://thesovastudio.com" rel="noopener">The Sova Studio</a></p>
+        <h4>Also run by David</h4>
+        <p><a href="https://hulltrades.co.uk" rel="noopener">Hull Trades: local tradespeople directory</a></p>
+        <p><a href="https://cleanershull.co.uk" rel="noopener">Cleaners Hull: end of tenancy and commercial cleaning</a></p>
       </div>
     </div>
   </footer>

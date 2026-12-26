@@ -1321,7 +1321,7 @@ const SERVICE_OPTIONS = [
 const dampForm = `${wrap("reply-time", replyTime())}
       <form id="damp-enquiry-form" action="/api/damp-enquiry" method="post">
         <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div id="form-success" class="card" style="display:none; margin-bottom: 1rem;">Thank you. Your damp enquiry has been sent and we will be in touch shortly.</div>
+        <div id="form-success" class="form-message form-good" role="status" tabindex="-1" hidden>Thank you. Your damp enquiry has been sent and we&rsquo;ll be in touch to agree a day.</div>
         <label>
           What would you like a quote for?
           <select name="service" required>
@@ -1357,6 +1357,21 @@ ${SERVICE_OPTIONS.map((o) => `                <option value="${o.value}">${o.lab
             <option value="Other">Other</option>
           </select>
         </label>
+        <div class="form-grid">
+          <label>
+            Preferred day (Monday to Friday)
+            <input type="date" name="preferredDate">
+          </label>
+          <label>
+            Preferred time
+            <select name="preferredTime">
+              <option value="">No preference</option>
+              <option value="Morning">Morning</option>
+              <option value="Afternoon">Afternoon</option>
+            </select>
+          </label>
+        </div>
+        <p class="form-note">This is a request, not a confirmed booking. We&rsquo;ll contact you to agree the day. You don&rsquo;t pay anything on this website, and if you need to move or cancel the visit, call or message us as early as you can.</p>
         <label>
           Where is the damp, and what have you noticed?
           <textarea name="message"></textarea>

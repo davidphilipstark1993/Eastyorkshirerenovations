@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enquiries | East Yorkshire Renovation</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/admin/admin.js" type="module"></script>
+</head>
+<body>
+  <header class="bar">
+    <h1>Enquiries</h1>
+    <nav id="tools" hidden>
+      <button type="button" id="add">Add an enquiry</button>
+      <button type="button" id="refresh" class="quiet">Refresh</button>
+      <a href="/api/admin?action=csv" class="quiet">Download CSV</a>
+      <button type="button" id="signout" class="quiet">Sign out</button>
+    </nav>
+  </header>
+  <p id="message" role="status" hidden></p>
+  <main id="app"><noscript>This page needs JavaScript.</noscript></main>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+</body>
+</html>

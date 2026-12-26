@@ -9,7 +9,7 @@
 // wrapped, so the first run converts the page and later runs just replace.
 import { readFileSync, writeFileSync, readdirSync, statSync } from "fs";
 import { join } from "path";
-import { BLOCKS, OPTIONAL_BLOCKS, blocksFor } from "./lib/site.mjs";
+import { BLOCKS, OPTIONAL_BLOCKS, blocksFor, pageContext, hasTrust, hasOffer, enquiryLinks } from "./lib/site.mjs";
 
 const LEGACY = {
   // Older pages: the inline GA4 + Pixel snippet, or the earlier "tracking" block.
@@ -26,7 +26,7 @@ const markerRe = (name) => new RegExp(`<!-- site:${name} -->[\\s\\S]*?<!-- /site
 export function htmlFiles(dir = ".") {
   const out = [];
   for (const name of readdirSync(dir)) {
-    if (name.startsWith(".") || name === "node_modules" || name === "scripts") continue;
+    if (name.startsWith(".") || ["node_modules", "scripts", "tests", "admin"].includes(name)) continue;
     const path = join(dir, name);
     if (statSync(path).isDirectory()) out.push(...htmlFiles(path));
     else if (name.endsWith(".html")) out.push(path);
@@ -34,7 +34,22 @@ export function htmlFiles(dir = ".") {
   return out.sort();
 }
 
+// Puts empty markers after the nth section of <main>, once, for blocks that
+// belong on a page but aren't there yet.
+function place(html, name, after) {
+  if (html.includes(`<!-- site:${name} -->`)) return html;
+  let at = html.indexOf("<main");
+  for (let i = 0; i < after && at !== -1; i++) at = html.indexOf("</section>", at + 1);
+  if (at === -1) return html;
+  at += "</section>".length;
+  return `${html.slice(0, at)}\n<!-- site:${name} -->\n<!-- /site:${name} -->${html.slice(at)}`;
+}
+
 export function syncPage(path, html) {
+  const ctx = pageContext(path);
+  if (hasOffer(ctx)) html = place(html, "offer", 3);
+  if (hasTrust(ctx)) html = place(html, "trust", 1);
+  html = enquiryLinks(html, ctx);
   const canonical = (html.match(/<link rel="canonical" href="([^"]+)"/) || [])[1];
   if (!canonical) throw new Error(`${path}: no canonical link`);
   const blocks = blocksFor(path, canonical);

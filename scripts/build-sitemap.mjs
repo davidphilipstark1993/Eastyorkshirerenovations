@@ -37,7 +37,7 @@ const lastCommit = new Map();
 const lastmod = (file) => (dirty.has(file) ? today : lastCommit.get(file) || today);
 
 const places = new Set(JSON.parse(readFileSync("scripts/data/locations.json", "utf8")).locations.map((l) => l.slug).concat(["east-yorkshire", "east-riding"]));
-const SERVICE_ROOT = new Set(["services.html", "kitchen-installs.html", "bathroom-installs.html", "full-house-renovations.html", "plastering.html", "electrical.html", "joinery.html", "decorating.html", "water-treatment.html"]);
+const SERVICE_ROOT = new Set(["free-estimate/", "services.html", "kitchen-installs.html", "bathroom-installs.html", "full-house-renovations.html", "plastering.html", "electrical.html", "joinery.html", "decorating.html", "water-treatment.html"]);
 const MAIN = new Set(["", "about.html", "contact.html", "work.html", "privacy.html", "areas.html"]);
 
 function group(path) {
