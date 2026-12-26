@@ -215,12 +215,18 @@ export const projects = [
     images: {
       before: [{ src: "/assets/img/project/green-lane-arched-room-before", alt: "Long stripped-out room with arched windows, exposed ceiling timbers and bare floorboards", caption: "The arched-window room at the start" }],
       during: [
+        { src: "/assets/img/project/green-lane-outside", alt: "Red brick upper floor of the Green Lane building with a row of tall arched windows", caption: "The building from outside, partway through the job" },
         { src: "/assets/img/project/green-lane-stud-walls", alt: "Timber stud walls dividing a large room with arched windows", caption: "New stud walls dividing the space" },
+        { src: "/assets/img/project/green-lane-arched-window-first-studs", alt: "Tall arched window beside the first timber studs fixed to an old plastered wall", caption: "First studs going up beside an arched window" },
+        { src: "/assets/img/project/green-lane-tall-stud-walls", alt: "Full-height timber stud walls under exposed ceiling timbers", caption: "Full-height walls framed for the new rooms" },
+        { src: "/assets/img/project/green-lane-walls-insulated", alt: "Timber stud walls filled with insulation, with two door openings", caption: "Stud walls packed with insulation" },
         { src: "/assets/img/project/green-lane-arched-windows-boarded", alt: "Two tall arched windows in a newly plasterboarded room", caption: "Walls and ceiling boarded around the arched windows" },
         { src: "/assets/img/project/green-lane-attic-before", alt: "Attic room with two dormer windows and patched, stripped-back walls", caption: "The attic at the start" },
         { src: "/assets/img/project/green-lane-attic-insulated", alt: "Attic walls packed with insulation between studs around two dormer windows", caption: "Attic walls insulated" },
         { src: "/assets/img/project/green-lane-attic-boarded", alt: "Attic room lined with new plasterboard, with two dormer windows", caption: "Attic boarded" },
         { src: "/assets/img/project/green-lane-attic-plastered", alt: "Freshly plastered attic room with dormer windows", caption: "Attic plastered" },
+        { src: "/assets/img/project/green-lane-round-window-plastered", alt: "Freshly plastered attic room with a small round window in the sloping ceiling", caption: "Plastered around the round window" },
+        { src: "/assets/img/project/green-lane-attic-kitchen-units", alt: "Large plastered attic room with the first white kitchen units along one wall", caption: "First kitchen units in the attic" },
       ],
       after: [
         { src: "/assets/img/project/green-lane-attic-painted", alt: "Attic room painted white with two dormer windows and bare floorboards", caption: "Attic painted" },
@@ -229,7 +235,7 @@ export const projects = [
     },
     summary: "A large Hull building with tall arched windows, divided into new rooms, insulated, boarded and plastered from the bare shell up to the attic.",
     metaDescription: "Renovation at Green Lane, Hull: a large building with arched windows given new stud walls, insulation, plasterboard and plaster. Photos of each stage.",
-    workCompleted: "We divided the large open rooms with timber and metal stud walls, then packed the walls and ceilings with insulation. The rooms were boarded and plastered, working around the tall arched windows and the sloping attic ceilings. In the attic, doors and skirting were fitted and the walls and ceilings painted.",
+    workCompleted: "We divided the large open rooms with timber and metal stud walls, then packed the walls and ceilings with insulation. The rooms were boarded and plastered, working around the tall arched windows and the sloping attic ceilings. In the attic, the first kitchen units went in, doors and skirting were fitted and the walls and ceilings painted.",
     outcome: "The attic has gone from stripped-out space to bright, painted rooms, with its dormer windows and small round window as the main features. Our photos follow the job up to August 2025.",
     materials: ["Timber and metal stud walls", "Wall and ceiling insulation", "Plasterboard and plaster", "Doors, frames and skirting", "Painted walls and ceilings"],
     heading: "A Hull building with arched windows, renovated from the shell",
