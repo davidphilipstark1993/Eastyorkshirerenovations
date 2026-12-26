@@ -200,8 +200,8 @@ export const projects = [
     faqs: null,
   },
   // Photos: the owner's "Dormer" folder, Dec 2024 to Feb 2025 (supplied 26 Dec
-  // 2026). They stop at the plastered stage, so nothing here says it is finished
-  // or decorated. The red-tiled dormer in the same folder is a different house.
+  // 2026), plus the fitted shower room from his "bathroom" folder. The walls are
+  // still bare plaster in all of them, so nothing here says it is decorated. The red-tiled dormer in the same folder is a different house.
   {
     slug: "loft-room-renovation",
     category: "full-house-renovations",
@@ -210,7 +210,7 @@ export const projects = [
     locationLink: { label: "East Yorkshire", href: "/east-riding.html" },
     service: { label: "Loft Conversions", href: "/loft-conversions/" },
     heroImage: { src: "/assets/img/project/loft-conversion-wide", alt: "Loft with sloping ceilings, two roof windows and a newly boarded floor during conversion" },
-    photosHeading: "From open joists to plastered rooms.",
+    photosHeading: "From open joists to a fitted shower room.",
     images: {
       before: [{ src: "/assets/img/project/loft-shower-bare-joists", alt: "Open loft with the floor joists and insulation exposed and two roof windows", caption: "The start: open joists and insulation" }],
       during: [
@@ -221,13 +221,14 @@ export const projects = [
       after: [
         { src: "/assets/img/project/loft-shower-room-door-hung", alt: "Plastered loft room with a roof window, new skirting and a boarded oak-style door", caption: "Plastered room with skirting fitted and the door hung" },
         { src: "/assets/img/project/loft-shower-room-plastered", alt: "Loft shower room at the plastered stage with a roof window and shower tray", caption: "Shower room plastered, with the tray in place" },
+        { src: "/assets/img/project/loft-shower-room-fitted", alt: "Loft shower room with a black and white checked floor, glass shower enclosure, toilet, small basin and chrome towel rail under a roof window", caption: "The same shower room fitted out" },
       ],
     },
     summary: "One open loft divided into two rooms with a shower room between them, each lit by a roof window.",
     metaDescription: "Loft conversion in East Yorkshire: an open loft divided into two rooms and a shower room, with new floors, stud walls and plastering. Photos of each stage.",
-    workCompleted: "We insulated and boarded the floor, ran the pipework for a shower room, then built stud walls to divide the loft around a small landing at the top of the stairs. The new walls were boarded and plastered, and the skirting, door frames and doors followed.",
-    outcome: "Two separate rooms and a shower room in what had been a single open space. Our photos stop at the plastered stage, before decorating.",
-    materials: ["Insulated and boarded floor", "Timber stud walls, plasterboarded and plastered", "Roof windows", "Shower tray, toilet and pipework", "Skirting, door frames and boarded doors"],
+    workCompleted: "We insulated and boarded the floor, ran the pipework for a shower room, then built stud walls to divide the loft around a small landing at the top of the stairs. The new walls were boarded and plastered, and the skirting, door frames and doors followed. In the shower room we fitted a glass enclosure, a toilet, a small basin, a chrome towel rail and a black and white checked floor.",
+    outcome: "Two separate rooms and a shower room in what had been a single open space. Our photos show the shower room fitted out, with the walls plastered and ready to decorate.",
+    materials: ["Insulated and boarded floor", "Timber stud walls, plasterboarded and plastered", "Roof windows", "Glass shower enclosure, toilet, basin and chrome towel rail", "Black and white checked floor", "Skirting, door frames and boarded doors"],
     heading: "An open loft turned into two rooms and a shower room",
     seoTitle: "Loft Conversion with Shower Room, East Yorkshire | EYR",
     // TODO(owner): the town, the customer's problem, what we found, time on
