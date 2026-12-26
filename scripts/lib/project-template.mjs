@@ -32,7 +32,7 @@ export function projectPage(project) {
 `;
 
   const facts = [
-    ["Location", project.locationLink ? `<a href="${project.locationLink.href}">${project.locationLink.label}</a>` : project.location],
+    project.location ? ["Location", project.locationLink ? `<a href="${project.locationLink.href}">${project.locationLink.label}</a>` : project.location] : null,
     project.duration ? ["Time on site", project.duration] : null,
     project.priceBand ? ["Price band", project.priceBand] : null,
     ["Service", `<a href="${project.service.href}">${project.service.label}</a>`],
@@ -90,7 +90,7 @@ ${[["Before", project.images.before], ["During", project.images.during], ["After
       <div class="container">
         <figure class="review card project-quote">
           <blockquote>${project.quote.text}</blockquote>
-          <figcaption>${project.quote.name}, ${project.location}</figcaption>
+          <figcaption>${[project.quote.name, project.location].filter(Boolean).join(", ")}</figcaption>
         </figure>
       </div>
     </section>

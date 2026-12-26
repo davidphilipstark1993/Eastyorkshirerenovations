@@ -388,7 +388,7 @@ PAGES.push({
       h2: "Bathrooms in Howden, Cherry Burton and Hessle.",
       paras: [
         "We renovated a <a href=\"/projects/bathrooms/howden-bathroom-renovation/\">bathroom in Howden</a>, shown at the top of this page. Near Beverley, we renovated the <a href=\"/projects/bathrooms/cherry-burton-ensuite-renovation/\">ensuite in Cherry Burton</a> shown here, and in Hessle we fitted a <a href=\"/projects/bathrooms/hessle-bathroom-renovation/\">bathroom with a walk-in shower</a>.",
-        "We also fitted a <a href=\"/projects/kitchens/cottingham-kitchen-renovation/\">shaker-style kitchen in Cottingham</a> and divided an open loft into two rooms and a shower room on a <a href=\"/projects/full-house-renovations/loft-room-renovation/\">loft conversion</a>.",
+        "We also fitted a <a href=\"/projects/kitchens/cottingham-kitchen-renovation/\">shaker-style kitchen in Cottingham</a> and refurbished a <a href=\"/projects/full-house-renovations/beverley-house-refurbishment/\">house in Beverley</a> with a new kitchen, bathroom and floors.",
       ],
       photo: PHOTOS.cherryBurton,
       caption: "An ensuite we renovated in Cherry Burton, near Beverley.",
