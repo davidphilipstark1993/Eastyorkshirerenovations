@@ -11,6 +11,10 @@ import { createHash } from "crypto";
 
 export class ConflictError extends Error {}
 
+// Blob compresses replies over about 1KB and marks their etag as weak
+// (W/"..."), but only accepts the plain form when writing.
+export const plainEtag = (etag) => (etag || "").replace(/^W\//, "");
+
 const etagOf = (buf) => createHash("sha256").update(buf).digest("hex");
 
 function folderStore(root) {
@@ -62,7 +66,7 @@ function blobStore() {
       const { get } = await lib;
       const r = await get(p, { access: "private", useCache: false });
       if (!r || r.statusCode !== 200) return null;
-      return { body: Buffer.from(await new Response(r.stream).arrayBuffer()), etag: r.blob.etag };
+      return { body: Buffer.from(await new Response(r.stream).arrayBuffer()), etag: plainEtag(r.blob.etag) };
     },
     async put(p, body, { etag, create, contentType = "application/json" } = {}) {
       const { put, head, BlobPreconditionFailedError, BlobNotFoundError } = await lib;
@@ -90,7 +94,7 @@ function blobStore() {
       let cursor;
       do {
         const page = await list({ prefix, cursor, limit: 1000 });
-        out.push(...page.blobs.map((b) => ({ pathname: b.pathname, etag: b.etag })));
+        out.push(...page.blobs.map((b) => ({ pathname: b.pathname, etag: plainEtag(b.etag) })));
         cursor = page.hasMore ? page.cursor : null;
       } while (cursor);
       return out;

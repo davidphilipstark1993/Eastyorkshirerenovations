@@ -159,10 +159,12 @@ export async function saveLead(lead) {
       if (l.appointment.status === "none") l.appointment = lead.appointment;
       l.followUpOn = londonDay();
       return l;
-    });
+    }).catch((e) => { console.error("repeat not added, saving as new", e.message); return null; });
     if (updated) return { saved: true, repeat: true, lead: updated };
   }
-  if (match.related) lead.relatedTo = match.related.id;
+  // A repeat that couldn't be added is saved on its own, so it's never lost.
+  const linked = match.related || match.duplicate;
+  if (linked) lead.relatedTo = linked.id;
   for (let i = 0; i < 3; i++) {
     try {
       await writeJson(pathOf(lead.id), lead, { create: true });
