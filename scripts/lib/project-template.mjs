@@ -20,7 +20,7 @@ export function projectPage(project) {
 
   const canonical = `${SITE}/projects/${project.category}/${project.slug}/`;
   const hasPhotos = ["before", "during", "after"].some((k) => project.images[k].length);
-  const heroImage = project.images.after[0] || project.images.during[0] || project.images.before[0] || null;
+  const heroImage = project.heroImage || project.images.after[0] || project.images.during[0] || project.images.before[0] || null;
   const todo = (what) => `<!-- TODO(owner): ${what} for this project, if known - add it in scripts/data/projects.mjs -->`;
   const block = (kicker, h2, html) => `    <section class="section">
       <div class="container">
@@ -73,12 +73,12 @@ ${hasPhotos ? `
     <section class="section">
       <div class="container">
         <p class="kicker">Photos</p>
-        <h2 class="section-title">${project.images.before.length ? "Before and after." : "The finished job."}</h2>
+        <h2 class="section-title">${project.photosHeading ? project.photosHeading : project.images.before.length ? "Before and after." : "The finished job."}</h2>
         <div class="gallery gallery-large">
 ${[["Before", project.images.before], ["During", project.images.during], ["After", project.images.after]]
   .flatMap(([stage, imgs]) => imgs.map((img) => `          <figure class="photo-slot">
             ${pictureTag(img)}
-            <figcaption>${stage}</figcaption>
+            <figcaption>${img.caption || stage}</figcaption>
           </figure>`))
   .join("\n")}
         </div>

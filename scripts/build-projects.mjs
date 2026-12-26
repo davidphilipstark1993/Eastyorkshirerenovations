@@ -98,7 +98,7 @@ const SHARE_IMAGES = {
 };
 
 function projectCard(p) {
-  const img = p.images.after[0] || p.images.during[0] || p.images.before[0];
+  const img = p.heroImage || p.images.after[0] || p.images.during[0] || p.images.before[0];
   const picture = img
     ? `<picture>${existsSync(`.${img.src}.webp`) ? `<source srcset="${img.src}.webp" type="image/webp">` : ""}<img src="${img.src}.jpg" width="600" height="400" alt="${img.alt}" loading="lazy"></picture>`
     : "";
@@ -251,7 +251,7 @@ ${recentCards}
     "projects/index.html",
     page({
       title: "Renovation Projects & Case Studies in East Yorkshire | EYR",
-      description: "Completed renovation projects in Hull and East Yorkshire, with our own photos: bathrooms in Hull, Hessle and Howden, a Cottingham kitchen and a loft room.",
+      description: "Completed renovation projects in Hull and East Yorkshire, with our own photos: bathrooms in Hull, Hessle and Howden, a Cottingham kitchen and a loft conversion.",
       canonical: `${SITE}/projects/`,
       ogImage: "/assets/img/og/work.jpg",
       body,
