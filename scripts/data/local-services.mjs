@@ -388,7 +388,7 @@ export const SERVICES = [
     ],
     cost: (L) => [
       `The cost of a loft conversion in ${L.name} depends mostly on the roof structure (traditional rafters or trussed), whether a dormer is needed for headroom, the stair position, and whether you want a bathroom in the loft. We give a fixed written quote once the design and structural calculations are done.`,
-      L.loftProject ? `You can see a finished example in our ${projectLink(L.loftProject)} case study.` : "",
+      L.loftProject ? `You can see an example in our ${projectLink(L.loftProject)} case study.` : "",
     ],
     tips: [
       { when: () => true, h: "Measure the headroom", p: "As a rough guide, you need about 2.2 metres or more from the top of the ceiling joists to the underside of the ridge for a comfortable room." },

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-26",
  "limits": {
   "fullJaccard": 0.48,
   "coreJaccard": 0.45,
@@ -86,7 +86,7 @@
    "priority": 1,
    "published": true,
    "reasons": [],
-   "words": 1092,
+   "words": 1098,
    "max_similarity_pct": 28,
    "most_similar": "/areas/hessle/garage-conversions/"
   },
@@ -241,11 +241,11 @@
    "priority": 1,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hessle/loft-conversions/ (48% shared 5-word phrases)",
+    "near-duplicate of /areas/hessle/loft-conversions/ (49% shared 5-word phrases)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1050,
-   "max_similarity_pct": 48,
+   "words": 1056,
+   "max_similarity_pct": 49,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
   {
@@ -411,10 +411,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hessle/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/hessle/loft-conversions/ once numbers and tables are ignored (53%)",
+    "wording too similar to /areas/hessle/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1073,
+   "words": 1079,
    "max_similarity_pct": 51,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
@@ -573,7 +573,7 @@
    "priority": 1,
    "published": true,
    "reasons": [],
-   "words": 1016,
+   "words": 1022,
    "max_similarity_pct": 36,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
@@ -734,7 +734,7 @@
    "priority": 1,
    "published": true,
    "reasons": [],
-   "words": 1105,
+   "words": 1111,
    "max_similarity_pct": 42,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
@@ -887,8 +887,8 @@
    "priority": 1,
    "published": true,
    "reasons": [],
-   "words": 1067,
-   "max_similarity_pct": 45,
+   "words": 1073,
+   "max_similarity_pct": 46,
    "most_similar": "/areas/kirk-ella/loft-conversions/"
   },
   {
@@ -1046,7 +1046,7 @@
    "priority": 1,
    "published": true,
    "reasons": [],
-   "words": 1162,
+   "words": 1168,
    "max_similarity_pct": 46,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -1205,9 +1205,9 @@
    "reasons": [
     "near-duplicate of /areas/swanland/loft-conversions/ (52% shared 5-word phrases)",
     "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (56%)",
-    "substantive content too similar to another page (51%)"
+    "substantive content too similar to another page (52%)"
    ],
-   "words": 1080,
+   "words": 1086,
    "max_similarity_pct": 52,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -1375,8 +1375,8 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1121,
-   "max_similarity_pct": 47,
+   "words": 1127,
+   "max_similarity_pct": 48,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
   {
@@ -1519,7 +1519,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 992,
+   "words": 998,
    "max_similarity_pct": 42,
    "most_similar": "/areas/kirk-ella/loft-conversions/"
   },
@@ -1679,7 +1679,7 @@
     "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1065,
+   "words": 1071,
    "max_similarity_pct": 52,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -1833,7 +1833,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 1041,
+   "words": 1047,
    "max_similarity_pct": 42,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -1981,7 +1981,7 @@
     "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1041,
+   "words": 1047,
    "max_similarity_pct": 49,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -2130,7 +2130,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 1114,
+   "words": 1120,
    "max_similarity_pct": 45,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -2276,7 +2276,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 962,
+   "words": 968,
    "max_similarity_pct": 44,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -2414,9 +2414,9 @@
    "priority": 2,
    "published": false,
    "reasons": [
-    "substantive content too similar to another page (45%)"
+    "substantive content too similar to another page (46%)"
    ],
-   "words": 1018,
+   "words": 1024,
    "max_similarity_pct": 47,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
@@ -2568,9 +2568,9 @@
    "reasons": [
     "near-duplicate of /areas/woodmansey/loft-conversions/ (60% shared 5-word phrases)",
     "wording too similar to /areas/woodmansey/loft-conversions/ once numbers and tables are ignored (66%)",
-    "substantive content too similar to another page (59%)"
+    "substantive content too similar to another page (60%)"
    ],
-   "words": 925,
+   "words": 931,
    "max_similarity_pct": 60,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
@@ -2716,7 +2716,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 1159,
+   "words": 1165,
    "max_similarity_pct": 47,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -2864,7 +2864,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1093,
+   "words": 1099,
    "max_similarity_pct": 48,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -3026,10 +3026,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/swanland/loft-conversions/ (50% shared 5-word phrases)",
-    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (51%)",
+    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1039,
+   "words": 1045,
    "max_similarity_pct": 50,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -3194,10 +3194,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (60% shared 5-word phrases)",
-    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (64%)",
-    "substantive content too similar to another page (59%)"
+    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (65%)",
+    "substantive content too similar to another page (60%)"
    ],
-   "words": 1116,
+   "words": 1122,
    "max_similarity_pct": 60,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -3360,12 +3360,12 @@
    "priority": 2,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (50% shared 5-word phrases)",
+    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1015,
-   "max_similarity_pct": 50,
+   "words": 1021,
+   "max_similarity_pct": 51,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
   {
@@ -3521,12 +3521,12 @@
    "priority": 2,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/woodmansey/loft-conversions/ (51% shared 5-word phrases)",
+    "near-duplicate of /areas/woodmansey/loft-conversions/ (52% shared 5-word phrases)",
     "wording too similar to /areas/woodmansey/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 928,
-   "max_similarity_pct": 51,
+   "words": 934,
+   "max_similarity_pct": 52,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
   {
@@ -3685,12 +3685,12 @@
    "priority": 2,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (60% shared 5-word phrases)",
+    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (61% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (65%)",
     "substantive content too similar to another page (60%)"
    ],
-   "words": 1109,
-   "max_similarity_pct": 60,
+   "words": 1115,
+   "max_similarity_pct": 61,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
   {
@@ -3857,9 +3857,9 @@
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (52% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (56%)",
-    "substantive content too similar to another page (50%)"
+    "substantive content too similar to another page (51%)"
    ],
-   "words": 1127,
+   "words": 1133,
    "max_similarity_pct": 52,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -4098,7 +4098,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 1031,
+   "words": 1037,
    "max_similarity_pct": 45,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
@@ -4115,7 +4115,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (64%)",
     "substantive content too similar to another page (61%)"
    ],
-   "words": 993,
+   "words": 999,
    "max_similarity_pct": 61,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -4328,10 +4328,11 @@
    "priority": 2,
    "published": false,
    "reasons": [
+    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (48% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (50%)",
-    "substantive content too similar to another page (46%)"
+    "substantive content too similar to another page (47%)"
    ],
-   "words": 1115,
+   "words": 1121,
    "max_similarity_pct": 48,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -4483,12 +4484,12 @@
    "priority": 2,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hull-bridge/loft-conversions/ (53% shared 5-word phrases)",
-    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (57%)",
-    "substantive content too similar to another page (52%)"
+    "near-duplicate of /areas/hull-bridge/loft-conversions/ (54% shared 5-word phrases)",
+    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (58%)",
+    "substantive content too similar to another page (53%)"
    ],
-   "words": 988,
-   "max_similarity_pct": 53,
+   "words": 994,
+   "max_similarity_pct": 54,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
   {
@@ -4644,7 +4645,7 @@
    "priority": 2,
    "published": true,
    "reasons": [],
-   "words": 1093,
+   "words": 1099,
    "max_similarity_pct": 42,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -4799,7 +4800,7 @@
     "near-duplicate of /areas/kirk-ella/loft-conversions/ (49% shared 5-word phrases)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1071,
+   "words": 1077,
    "max_similarity_pct": 49,
    "most_similar": "/areas/kirk-ella/loft-conversions/"
   },
@@ -4953,10 +4954,10 @@
    "priority": 3,
    "published": false,
    "reasons": [
-    "substantive content too similar to another page (46%)"
+    "substantive content too similar to another page (47%)"
    ],
-   "words": 1149,
-   "max_similarity_pct": 47,
+   "words": 1155,
+   "max_similarity_pct": 48,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
   {
@@ -5117,7 +5118,7 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1089,
+   "words": 1095,
    "max_similarity_pct": 47,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -5265,12 +5266,12 @@
    "priority": 3,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/beverley/loft-conversions/ (54% shared 5-word phrases)",
+    "near-duplicate of /areas/beverley/loft-conversions/ (55% shared 5-word phrases)",
     "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (58%)",
     "substantive content too similar to another page (54%)"
    ],
-   "words": 1078,
-   "max_similarity_pct": 54,
+   "words": 1084,
+   "max_similarity_pct": 55,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
   {
@@ -5424,8 +5425,8 @@
    "priority": 3,
    "published": true,
    "reasons": [],
-   "words": 1031,
-   "max_similarity_pct": 46,
+   "words": 1037,
+   "max_similarity_pct": 47,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
   {
@@ -5573,7 +5574,7 @@
    "priority": 3,
    "published": true,
    "reasons": [],
-   "words": 933,
+   "words": 939,
    "max_similarity_pct": 43,
    "most_similar": "/areas/gilberdyke/loft-conversions/"
   },
@@ -5717,9 +5718,9 @@
    "priority": 3,
    "published": false,
    "reasons": [
-    "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
+    "substantive content too similar to another page (45%)"
    ],
-   "words": 1083,
+   "words": 1089,
    "max_similarity_pct": 46,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -5874,12 +5875,12 @@
    "priority": 3,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/newport/loft-conversions/ (50% shared 5-word phrases)",
+    "near-duplicate of /areas/newport/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/newport/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 883,
-   "max_similarity_pct": 50,
+   "words": 889,
+   "max_similarity_pct": 51,
    "most_similar": "/areas/newport/loft-conversions/"
   },
   {
@@ -6035,10 +6036,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/swanland/loft-conversions/ (50% shared 5-word phrases)",
-    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (52%)",
+    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1082,
+   "words": 1088,
    "max_similarity_pct": 50,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -6199,10 +6200,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/swanland/loft-conversions/ (48% shared 5-word phrases)",
-    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (50%)",
+    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1139,
+   "words": 1145,
    "max_similarity_pct": 48,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -6351,9 +6352,9 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/newport/loft-conversions/ (48% shared 5-word phrases)",
-    "substantive content too similar to another page (46%)"
+    "substantive content too similar to another page (47%)"
    ],
-   "words": 918,
+   "words": 924,
    "max_similarity_pct": 48,
    "most_similar": "/areas/newport/loft-conversions/"
   },
@@ -6500,7 +6501,7 @@
    "priority": 3,
    "published": true,
    "reasons": [],
-   "words": 1069,
+   "words": 1075,
    "max_similarity_pct": 46,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -6658,7 +6659,7 @@
     "wording too similar to /areas/hessle/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1051,
+   "words": 1057,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
@@ -6820,7 +6821,7 @@
     "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1123,
+   "words": 1129,
    "max_similarity_pct": 49,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -6974,8 +6975,8 @@
    "priority": 3,
    "published": true,
    "reasons": [],
-   "words": 997,
-   "max_similarity_pct": 45,
+   "words": 1003,
+   "max_similarity_pct": 46,
    "most_similar": "/areas/newport/loft-conversions/"
   },
   {
@@ -7110,11 +7111,11 @@
    "priority": 3,
    "published": false,
    "reasons": [
-    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (51%)",
-    "substantive content too similar to another page (46%)"
+    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (52%)",
+    "substantive content too similar to another page (47%)"
    ],
-   "words": 1064,
-   "max_similarity_pct": 47,
+   "words": 1070,
+   "max_similarity_pct": 48,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
   {
@@ -7267,7 +7268,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1022,
+   "words": 1028,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -7435,7 +7436,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 994,
+   "words": 1000,
    "max_similarity_pct": 51,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -7591,7 +7592,7 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1096,
+   "words": 1102,
    "max_similarity_pct": 47,
    "most_similar": "/areas/kirk-ella/loft-conversions/"
   },
@@ -7733,11 +7734,12 @@
    "priority": 3,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/cherry-burton/loft-conversions/ (48% shared 5-word phrases)",
-    "substantive content too similar to another page (47%)"
+    "near-duplicate of /areas/cherry-burton/loft-conversions/ (49% shared 5-word phrases)",
+    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (50%)",
+    "substantive content too similar to another page (48%)"
    ],
-   "words": 1093,
-   "max_similarity_pct": 48,
+   "words": 1099,
+   "max_similarity_pct": 49,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
   {
@@ -7894,7 +7896,7 @@
    "reasons": [
     "substantive content too similar to another page (47%)"
    ],
-   "words": 976,
+   "words": 982,
    "max_similarity_pct": 48,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -8049,10 +8051,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hessle/loft-conversions/ (49% shared 5-word phrases)",
-    "wording too similar to /areas/hessle/loft-conversions/ once numbers and tables are ignored (51%)",
+    "wording too similar to /areas/hessle/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1123,
+   "words": 1129,
    "max_similarity_pct": 49,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
@@ -8208,7 +8210,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 1116,
+   "words": 1122,
    "max_similarity_pct": 46,
    "most_similar": "/areas/north-ferriby/loft-conversions/"
   },
@@ -8336,7 +8338,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1147,
+   "words": 1153,
    "max_similarity_pct": 44,
    "most_similar": "/areas/hessle/loft-conversions/"
   },
@@ -8488,10 +8490,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/beverley/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (52%)",
+    "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1103,
+   "words": 1109,
    "max_similarity_pct": 51,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -8654,7 +8656,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1370,
+   "words": 1376,
    "max_similarity_pct": 40,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -8813,7 +8815,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1030,
+   "words": 1036,
    "max_similarity_pct": 41,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -8973,12 +8975,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/beverley/loft-conversions/ (51% shared 5-word phrases)",
+    "near-duplicate of /areas/beverley/loft-conversions/ (52% shared 5-word phrases)",
     "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1064,
-   "max_similarity_pct": 51,
+   "words": 1070,
+   "max_similarity_pct": 52,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
   {
@@ -9141,7 +9143,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1037,
+   "words": 1043,
    "max_similarity_pct": 46,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -9299,10 +9301,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/newport/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/newport/loft-conversions/ once numbers and tables are ignored (51%)",
+    "wording too similar to /areas/newport/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1071,
+   "words": 1077,
    "max_similarity_pct": 51,
    "most_similar": "/areas/newport/loft-conversions/"
   },
@@ -9465,7 +9467,7 @@
     "wording too similar to /areas/woodmansey/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1047,
+   "words": 1053,
    "max_similarity_pct": 50,
    "most_similar": "/areas/market-weighton/loft-conversions/"
   },
@@ -9619,7 +9621,7 @@
     "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1060,
+   "words": 1066,
    "max_similarity_pct": 49,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -9694,10 +9696,10 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "wording too similar to /areas/gilberdyke/loft-conversions/ once numbers and tables are ignored (50%)",
+    "wording too similar to /areas/gilberdyke/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 972,
+   "words": 978,
    "max_similarity_pct": 48,
    "most_similar": "/areas/gilberdyke/loft-conversions/"
   },
@@ -9770,10 +9772,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/woodmansey/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/woodmansey/loft-conversions/ once numbers and tables are ignored (52%)",
+    "wording too similar to /areas/woodmansey/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 976,
+   "words": 982,
    "max_similarity_pct": 51,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
@@ -9855,7 +9857,7 @@
     "wording too similar to /areas/gilberdyke/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1098,
+   "words": 1104,
    "max_similarity_pct": 50,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -9931,12 +9933,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hull-bridge/loft-conversions/ (50% shared 5-word phrases)",
+    "near-duplicate of /areas/hull-bridge/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (54%)",
-    "substantive content too similar to another page (49%)"
+    "substantive content too similar to another page (50%)"
    ],
-   "words": 928,
-   "max_similarity_pct": 50,
+   "words": 934,
+   "max_similarity_pct": 51,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
   {
@@ -10014,10 +10016,11 @@
    "priority": 4,
    "published": false,
    "reasons": [
+    "near-duplicate of /areas/cherry-burton/loft-conversions/ (48% shared 5-word phrases)",
     "wording too similar to /areas/leconfield/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1003,
+   "words": 1009,
    "max_similarity_pct": 48,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -10100,7 +10103,7 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1063,
+   "words": 1069,
    "max_similarity_pct": 47,
    "most_similar": "/areas/market-weighton/loft-conversions/"
   },
@@ -10183,7 +10186,7 @@
     "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1034,
+   "words": 1040,
    "max_similarity_pct": 50,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -10264,9 +10267,9 @@
    "reasons": [
     "near-duplicate of /areas/leconfield/loft-conversions/ (53% shared 5-word phrases)",
     "wording too similar to /areas/leconfield/loft-conversions/ once numbers and tables are ignored (56%)",
-    "substantive content too similar to another page (52%)"
+    "substantive content too similar to another page (53%)"
    ],
-   "words": 990,
+   "words": 996,
    "max_similarity_pct": 53,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
@@ -10343,9 +10346,9 @@
    "reasons": [
     "near-duplicate of /areas/cherry-burton/loft-conversions/ (52% shared 5-word phrases)",
     "wording too similar to /areas/cherry-burton/loft-conversions/ once numbers and tables are ignored (54%)",
-    "substantive content too similar to another page (51%)"
+    "substantive content too similar to another page (52%)"
    ],
-   "words": 1020,
+   "words": 1026,
    "max_similarity_pct": 52,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -10424,7 +10427,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 968,
+   "words": 974,
    "max_similarity_pct": 46,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
@@ -10503,7 +10506,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 920,
+   "words": 926,
    "max_similarity_pct": 44,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
@@ -10581,7 +10584,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1054,
+   "words": 1060,
    "max_similarity_pct": 44,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -10662,7 +10665,7 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1038,
+   "words": 1044,
    "max_similarity_pct": 47,
    "most_similar": "/areas/market-weighton/loft-conversions/"
   },
@@ -10747,7 +10750,7 @@
     "wording too similar to /areas/cherry-burton/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1089,
+   "words": 1095,
    "max_similarity_pct": 50,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -10826,7 +10829,7 @@
     "wording too similar to /areas/cherry-burton/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1091,
+   "words": 1097,
    "max_similarity_pct": 50,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -10906,10 +10909,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (48% shared 5-word phrases)",
-    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (50%)",
+    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1036,
+   "words": 1042,
    "max_similarity_pct": 48,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -10992,9 +10995,9 @@
    "reasons": [
     "near-duplicate of /areas/bilton/loft-conversions/ (58% shared 5-word phrases)",
     "wording too similar to /areas/bilton/loft-conversions/ once numbers and tables are ignored (61%)",
-    "substantive content too similar to another page (57%)"
+    "substantive content too similar to another page (58%)"
    ],
-   "words": 1060,
+   "words": 1066,
    "max_similarity_pct": 58,
    "most_similar": "/areas/bilton/loft-conversions/"
   },
@@ -11073,9 +11076,9 @@
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (49% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (51%)",
-    "substantive content too similar to another page (48%)"
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 1078,
+   "words": 1084,
    "max_similarity_pct": 49,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -11156,12 +11159,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hornsea/loft-conversions/ (50% shared 5-word phrases)",
+    "near-duplicate of /areas/hornsea/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/hornsea/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1116,
-   "max_similarity_pct": 50,
+   "words": 1122,
+   "max_similarity_pct": 51,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
   {
@@ -11240,12 +11243,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/laxton/loft-conversions/ (56% shared 5-word phrases)",
+    "near-duplicate of /areas/laxton/loft-conversions/ (57% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (60%)",
     "substantive content too similar to another page (56%)"
    ],
-   "words": 966,
-   "max_similarity_pct": 56,
+   "words": 972,
+   "max_similarity_pct": 57,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
   {
@@ -11327,7 +11330,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 964,
+   "words": 970,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -11411,7 +11414,7 @@
     "wording too similar to /areas/hornsea/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1113,
+   "words": 1119,
    "max_similarity_pct": 49,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
@@ -11494,7 +11497,7 @@
     "wording too similar to /areas/hook/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 968,
+   "words": 974,
    "max_similarity_pct": 51,
    "most_similar": "/areas/hook/loft-conversions/"
   },
@@ -11572,10 +11575,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hull-bridge/loft-conversions/ (49% shared 5-word phrases)",
-    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (51%)",
+    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 914,
+   "words": 920,
    "max_similarity_pct": 49,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -11652,7 +11655,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1122,
+   "words": 1128,
    "max_similarity_pct": 49,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -11727,7 +11730,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 965,
+   "words": 971,
    "max_similarity_pct": 46,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -11810,7 +11813,7 @@
     "wording too similar to /areas/newport/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 945,
+   "words": 951,
    "max_similarity_pct": 53,
    "most_similar": "/areas/newport/loft-conversions/"
   },
@@ -11890,10 +11893,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (57% shared 5-word phrases)",
-    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (62%)",
+    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (63%)",
     "substantive content too similar to another page (57%)"
    ],
-   "words": 1010,
+   "words": 1016,
    "max_similarity_pct": 57,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -11976,7 +11979,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (60%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 922,
+   "words": 928,
    "max_similarity_pct": 53,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -12061,7 +12064,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (58%)",
     "substantive content too similar to another page (53%)"
    ],
-   "words": 1081,
+   "words": 1087,
    "max_similarity_pct": 54,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -12142,9 +12145,9 @@
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (49% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (52%)",
-    "substantive content too similar to another page (48%)"
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 1119,
+   "words": 1125,
    "max_similarity_pct": 49,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -12224,10 +12227,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/cherry-burton/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/cherry-burton/loft-conversions/ once numbers and tables are ignored (53%)",
-    "substantive content too similar to another page (50%)"
+    "wording too similar to /areas/cherry-burton/loft-conversions/ once numbers and tables are ignored (54%)",
+    "substantive content too similar to another page (51%)"
    ],
-   "words": 1039,
+   "words": 1045,
    "max_similarity_pct": 51,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -12302,7 +12305,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1062,
+   "words": 1068,
    "max_similarity_pct": 44,
    "most_similar": "/areas/gilberdyke/loft-conversions/"
   },
@@ -12386,7 +12389,7 @@
     "wording too similar to /areas/bilton/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1058,
+   "words": 1064,
    "max_similarity_pct": 48,
    "most_similar": "/areas/bilton/loft-conversions/"
   },
@@ -12465,12 +12468,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/laxton/loft-conversions/ (55% shared 5-word phrases)",
+    "near-duplicate of /areas/laxton/loft-conversions/ (56% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (61%)",
     "substantive content too similar to another page (55%)"
    ],
-   "words": 985,
-   "max_similarity_pct": 55,
+   "words": 991,
+   "max_similarity_pct": 56,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
   {
@@ -12546,7 +12549,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1005,
+   "words": 1011,
    "max_similarity_pct": 47,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -12625,7 +12628,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 990,
+   "words": 996,
    "max_similarity_pct": 46,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
@@ -12706,12 +12709,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hornsea/loft-conversions/ (49% shared 5-word phrases)",
+    "near-duplicate of /areas/hornsea/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/hornsea/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 1110,
-   "max_similarity_pct": 49,
+   "words": 1116,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
   {
@@ -12784,9 +12787,10 @@
    "priority": 4,
    "published": false,
    "reasons": [
+    "near-duplicate of /areas/woodmansey/loft-conversions/ (48% shared 5-word phrases)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 965,
+   "words": 971,
    "max_similarity_pct": 48,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
@@ -12863,9 +12867,9 @@
    "reasons": [
     "near-duplicate of /areas/gilberdyke/loft-conversions/ (53% shared 5-word phrases)",
     "wording too similar to /areas/gilberdyke/loft-conversions/ once numbers and tables are ignored (56%)",
-    "substantive content too similar to another page (52%)"
+    "substantive content too similar to another page (53%)"
    ],
-   "words": 1033,
+   "words": 1039,
    "max_similarity_pct": 53,
    "most_similar": "/areas/gilberdyke/loft-conversions/"
   },
@@ -12942,7 +12946,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 959,
+   "words": 965,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -13021,12 +13025,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hull-bridge/loft-conversions/ (49% shared 5-word phrases)",
+    "near-duplicate of /areas/hull-bridge/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (52%)",
-    "substantive content too similar to another page (48%)"
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 979,
-   "max_similarity_pct": 49,
+   "words": 985,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
   {
@@ -13107,10 +13111,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (55%)",
+    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1007,
+   "words": 1013,
    "max_similarity_pct": 51,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -13184,7 +13188,7 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 1017,
+   "words": 1023,
    "max_similarity_pct": 44,
    "most_similar": "/areas/gilberdyke/loft-conversions/"
   },
@@ -13266,10 +13270,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/market-weighton/loft-conversions/ (53% shared 5-word phrases)",
-    "wording too similar to /areas/market-weighton/loft-conversions/ once numbers and tables are ignored (56%)",
+    "wording too similar to /areas/market-weighton/loft-conversions/ once numbers and tables are ignored (57%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 1000,
+   "words": 1006,
    "max_similarity_pct": 53,
    "most_similar": "/areas/market-weighton/loft-conversions/"
   },
@@ -13348,7 +13352,7 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1077,
+   "words": 1083,
    "max_similarity_pct": 47,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
@@ -13419,12 +13423,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/market-weighton/loft-conversions/ (49% shared 5-word phrases)",
+    "near-duplicate of /areas/market-weighton/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/market-weighton/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1036,
-   "max_similarity_pct": 49,
+   "words": 1042,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/market-weighton/loft-conversions/"
   },
   {
@@ -13507,7 +13511,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 976,
+   "words": 982,
    "max_similarity_pct": 52,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -13590,7 +13594,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1091,
+   "words": 1097,
    "max_similarity_pct": 50,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -13671,7 +13675,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 1078,
+   "words": 1084,
    "max_similarity_pct": 45,
    "most_similar": "/areas/bilton/loft-conversions/"
   },
@@ -13740,12 +13744,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/woodmansey/loft-conversions/ (49% shared 5-word phrases)",
+    "near-duplicate of /areas/woodmansey/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/woodmansey/loft-conversions/ once numbers and tables are ignored (53%)",
-    "substantive content too similar to another page (48%)"
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 923,
-   "max_similarity_pct": 49,
+   "words": 929,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/woodmansey/loft-conversions/"
   },
   {
@@ -13827,7 +13831,7 @@
     "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1062,
+   "words": 1068,
    "max_similarity_pct": 51,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -13901,7 +13905,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1046,
+   "words": 1052,
    "max_similarity_pct": 48,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -13984,9 +13988,9 @@
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (55% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (58%)",
-    "substantive content too similar to another page (54%)"
+    "substantive content too similar to another page (55%)"
    ],
-   "words": 939,
+   "words": 945,
    "max_similarity_pct": 55,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -14069,9 +14073,9 @@
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (55% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (59%)",
-    "substantive content too similar to another page (54%)"
+    "substantive content too similar to another page (55%)"
    ],
-   "words": 941,
+   "words": 947,
    "max_similarity_pct": 55,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -14148,8 +14152,8 @@
    "priority": 4,
    "published": true,
    "reasons": [],
-   "words": 976,
-   "max_similarity_pct": 46,
+   "words": 982,
+   "max_similarity_pct": 47,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
   {
@@ -14229,12 +14233,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/old-ellerby/loft-conversions/ (64% shared 5-word phrases)",
+    "near-duplicate of /areas/old-ellerby/loft-conversions/ (65% shared 5-word phrases)",
     "wording too similar to /areas/old-ellerby/loft-conversions/ once numbers and tables are ignored (67%)",
     "substantive content too similar to another page (64%)"
    ],
-   "words": 969,
-   "max_similarity_pct": 64,
+   "words": 975,
+   "max_similarity_pct": 65,
    "most_similar": "/areas/old-ellerby/loft-conversions/"
   },
   {
@@ -14311,12 +14315,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/old-ellerby/loft-conversions/ (52% shared 5-word phrases)",
+    "near-duplicate of /areas/old-ellerby/loft-conversions/ (53% shared 5-word phrases)",
     "wording too similar to /areas/old-ellerby/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 924,
-   "max_similarity_pct": 52,
+   "words": 930,
+   "max_similarity_pct": 53,
    "most_similar": "/areas/old-ellerby/loft-conversions/"
   },
   {
@@ -14396,12 +14400,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/laxton/loft-conversions/ (50% shared 5-word phrases)",
+    "near-duplicate of /areas/laxton/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (55%)",
-    "substantive content too similar to another page (49%)"
+    "substantive content too similar to another page (50%)"
    ],
-   "words": 1004,
-   "max_similarity_pct": 50,
+   "words": 1010,
+   "max_similarity_pct": 51,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
   {
@@ -14482,10 +14486,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (55% shared 5-word phrases)",
-    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (61%)",
-    "substantive content too similar to another page (54%)"
+    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (62%)",
+    "substantive content too similar to another page (55%)"
    ],
-   "words": 948,
+   "words": 954,
    "max_similarity_pct": 55,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -14564,10 +14568,11 @@
    "priority": 4,
    "published": false,
    "reasons": [
+    "near-duplicate of /areas/hook/loft-conversions/ (48% shared 5-word phrases)",
     "wording too similar to /areas/hook/loft-conversions/ once numbers and tables are ignored (51%)",
-    "substantive content too similar to another page (46%)"
+    "substantive content too similar to another page (47%)"
    ],
-   "words": 952,
+   "words": 958,
    "max_similarity_pct": 48,
    "most_similar": "/areas/hook/loft-conversions/"
   },
@@ -14641,12 +14646,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (52% shared 5-word phrases)",
+    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (53% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 1072,
-   "max_similarity_pct": 52,
+   "words": 1078,
+   "max_similarity_pct": 53,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
   {
@@ -14723,7 +14728,7 @@
    "reasons": [
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1081,
+   "words": 1087,
    "max_similarity_pct": 48,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
@@ -14873,7 +14878,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 965,
+   "words": 971,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -14890,7 +14895,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 1005,
+   "words": 1011,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -14974,7 +14979,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1021,
+   "words": 1027,
    "max_similarity_pct": 52,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -15054,10 +15059,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hollym/loft-conversions/ (50% shared 5-word phrases)",
-    "wording too similar to /areas/gilberdyke/loft-conversions/ once numbers and tables are ignored (51%)",
-    "substantive content too similar to another page (48%)"
+    "wording too similar to /areas/gilberdyke/loft-conversions/ once numbers and tables are ignored (52%)",
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 998,
+   "words": 1004,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hollym/loft-conversions/"
   },
@@ -15142,7 +15147,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 972,
+   "words": 978,
    "max_similarity_pct": 52,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -15221,12 +15226,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hull-bridge/loft-conversions/ (50% shared 5-word phrases)",
+    "near-duplicate of /areas/hull-bridge/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (54%)",
-    "substantive content too similar to another page (49%)"
+    "substantive content too similar to another page (50%)"
    ],
-   "words": 1001,
-   "max_similarity_pct": 50,
+   "words": 1007,
+   "max_similarity_pct": 51,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
   {
@@ -15307,10 +15312,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (55%)",
-    "substantive content too similar to another page (50%)"
+    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (56%)",
+    "substantive content too similar to another page (51%)"
    ],
-   "words": 1064,
+   "words": 1070,
    "max_similarity_pct": 51,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -15392,9 +15397,9 @@
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (54%)",
-    "substantive content too similar to another page (50%)"
+    "substantive content too similar to another page (51%)"
    ],
-   "words": 1023,
+   "words": 1029,
    "max_similarity_pct": 51,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -15473,7 +15478,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1014,
+   "words": 1020,
    "max_similarity_pct": 48,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -15552,7 +15557,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 982,
+   "words": 988,
    "max_similarity_pct": 43,
    "most_similar": "/areas/patrington-haven/loft-conversions/"
   },
@@ -15633,9 +15638,9 @@
    "reasons": [
     "near-duplicate of /areas/hull-bridge/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (54%)",
-    "substantive content too similar to another page (49%)"
+    "substantive content too similar to another page (50%)"
    ],
-   "words": 1045,
+   "words": 1051,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -15716,9 +15721,9 @@
    "reasons": [
     "near-duplicate of /areas/hollym/loft-conversions/ (52% shared 5-word phrases)",
     "wording too similar to /areas/hollym/loft-conversions/ once numbers and tables are ignored (55%)",
-    "substantive content too similar to another page (51%)"
+    "substantive content too similar to another page (52%)"
    ],
-   "words": 985,
+   "words": 991,
    "max_similarity_pct": 52,
    "most_similar": "/areas/hollym/loft-conversions/"
   },
@@ -15799,7 +15804,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1083,
+   "words": 1089,
    "max_similarity_pct": 52,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -15877,7 +15882,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (58%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 995,
+   "words": 1001,
    "max_similarity_pct": 53,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -15955,12 +15960,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/hollym/loft-conversions/ (49% shared 5-word phrases)",
+    "near-duplicate of /areas/hollym/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/hollym/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (48%)"
    ],
-   "words": 975,
-   "max_similarity_pct": 49,
+   "words": 981,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/hollym/loft-conversions/"
   },
   {
@@ -16041,10 +16046,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hull-bridge/loft-conversions/ (51% shared 5-word phrases)",
-    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (55%)",
+    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1036,
+   "words": 1042,
    "max_similarity_pct": 51,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -16125,10 +16130,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hull-bridge/loft-conversions/ (50% shared 5-word phrases)",
-    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (52%)",
+    "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 962,
+   "words": 968,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -16209,7 +16214,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (58%)",
     "substantive content too similar to another page (54%)"
    ],
-   "words": 996,
+   "words": 1002,
    "max_similarity_pct": 54,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -16292,7 +16297,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (60%)",
     "substantive content too similar to another page (55%)"
    ],
-   "words": 947,
+   "words": 953,
    "max_similarity_pct": 55,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -16363,10 +16368,11 @@
    "priority": 4,
    "published": false,
    "reasons": [
+    "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (48% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1164,
+   "words": 1170,
    "max_similarity_pct": 48,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -16449,7 +16455,7 @@
     "wording too similar to /areas/hull-bridge/loft-conversions/ once numbers and tables are ignored (57%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1017,
+   "words": 1023,
    "max_similarity_pct": 52,
    "most_similar": "/areas/hull-bridge/loft-conversions/"
   },
@@ -16530,7 +16536,7 @@
     "wording too similar to /areas/hollym/loft-conversions/ once numbers and tables are ignored (56%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 1003,
+   "words": 1009,
    "max_similarity_pct": 53,
    "most_similar": "/areas/hollym/loft-conversions/"
   },
@@ -16613,9 +16619,9 @@
    "reasons": [
     "near-duplicate of /areas/hollym/loft-conversions/ (50% shared 5-word phrases)",
     "wording too similar to /areas/hollym/loft-conversions/ once numbers and tables are ignored (52%)",
-    "substantive content too similar to another page (48%)"
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 1012,
+   "words": 1018,
    "max_similarity_pct": 50,
    "most_similar": "/areas/hollym/loft-conversions/"
   },
@@ -16697,7 +16703,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (61%)",
     "substantive content too similar to another page (56%)"
    ],
-   "words": 989,
+   "words": 995,
    "max_similarity_pct": 56,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -16782,7 +16788,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1034,
+   "words": 1040,
    "max_similarity_pct": 51,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -16865,7 +16871,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1050,
+   "words": 1056,
    "max_similarity_pct": 52,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -16944,10 +16950,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (53% shared 5-word phrases)",
-    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (57%)",
+    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (58%)",
     "substantive content too similar to another page (52%)"
    ],
-   "words": 950,
+   "words": 956,
    "max_similarity_pct": 53,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -17029,7 +17035,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 1073,
+   "words": 1079,
    "max_similarity_pct": 45,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -17114,7 +17120,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 1130,
+   "words": 1136,
    "max_similarity_pct": 52,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -17195,12 +17201,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/laxton/loft-conversions/ (54% shared 5-word phrases)",
+    "near-duplicate of /areas/laxton/loft-conversions/ (55% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (59%)",
     "substantive content too similar to another page (54%)"
    ],
-   "words": 937,
-   "max_similarity_pct": 54,
+   "words": 943,
+   "max_similarity_pct": 55,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
   {
@@ -17280,9 +17286,9 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "substantive content too similar to another page (46%)"
+    "substantive content too similar to another page (47%)"
    ],
-   "words": 1074,
+   "words": 1080,
    "max_similarity_pct": 48,
    "most_similar": "/areas/north-ferriby/loft-conversions/"
   },
@@ -17363,10 +17369,10 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "substantive content too similar to another page (45%)"
+    "substantive content too similar to another page (46%)"
    ],
-   "words": 1021,
-   "max_similarity_pct": 46,
+   "words": 1027,
+   "max_similarity_pct": 47,
    "most_similar": "/areas/little-weighton/loft-conversions/"
   },
   {
@@ -17444,12 +17450,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/laxton/loft-conversions/ (49% shared 5-word phrases)",
-    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (52%)",
-    "substantive content too similar to another page (48%)"
+    "near-duplicate of /areas/laxton/loft-conversions/ (50% shared 5-word phrases)",
+    "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (53%)",
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 944,
-   "max_similarity_pct": 49,
+   "words": 950,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
   {
@@ -17533,7 +17539,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (55%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 1067,
+   "words": 1073,
    "max_similarity_pct": 51,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -17616,7 +17622,7 @@
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1034,
+   "words": 1040,
    "max_similarity_pct": 48,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -17698,7 +17704,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 999,
+   "words": 1005,
    "max_similarity_pct": 50,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -17779,7 +17785,7 @@
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (51%)"
    ],
-   "words": 971,
+   "words": 977,
    "max_similarity_pct": 52,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -17858,9 +17864,9 @@
    "reasons": [
     "near-duplicate of /areas/laxton/loft-conversions/ (56% shared 5-word phrases)",
     "wording too similar to /areas/laxton/loft-conversions/ once numbers and tables are ignored (61%)",
-    "substantive content too similar to another page (55%)"
+    "substantive content too similar to another page (56%)"
    ],
-   "words": 988,
+   "words": 994,
    "max_similarity_pct": 56,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
@@ -17939,9 +17945,9 @@
    "reasons": [
     "near-duplicate of /areas/middleton-on-the-wolds/loft-conversions/ (51% shared 5-word phrases)",
     "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (55%)",
-    "substantive content too similar to another page (50%)"
+    "substantive content too similar to another page (51%)"
    ],
-   "words": 1029,
+   "words": 1035,
    "max_similarity_pct": 51,
    "most_similar": "/areas/middleton-on-the-wolds/loft-conversions/"
   },
@@ -18018,12 +18024,12 @@
    "priority": 4,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/laxton/loft-conversions/ (49% shared 5-word phrases)",
-    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (53%)",
-    "substantive content too similar to another page (48%)"
+    "near-duplicate of /areas/laxton/loft-conversions/ (50% shared 5-word phrases)",
+    "wording too similar to /areas/middleton-on-the-wolds/loft-conversions/ once numbers and tables are ignored (54%)",
+    "substantive content too similar to another page (49%)"
    ],
-   "words": 993,
-   "max_similarity_pct": 49,
+   "words": 999,
+   "max_similarity_pct": 50,
    "most_similar": "/areas/laxton/loft-conversions/"
   },
   {
@@ -18105,7 +18111,7 @@
     "wording too similar to /areas/market-weighton/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 971,
+   "words": 977,
    "max_similarity_pct": 50,
    "most_similar": "/areas/market-weighton/loft-conversions/"
   },
@@ -18161,7 +18167,7 @@
    "priority": 5,
    "published": true,
    "reasons": [],
-   "words": 1346,
+   "words": 1352,
    "max_similarity_pct": 36,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -18219,8 +18225,8 @@
    "priority": 5,
    "published": true,
    "reasons": [],
-   "words": 1505,
-   "max_similarity_pct": 39,
+   "words": 1511,
+   "max_similarity_pct": 40,
    "most_similar": "/areas/goole/loft-conversions/"
   },
   {
@@ -18302,7 +18308,7 @@
     "wording too similar to /areas/goole/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (46%)"
    ],
-   "words": 1078,
+   "words": 1084,
    "max_similarity_pct": 47,
    "most_similar": "/areas/goole/loft-conversions/"
   },
@@ -18366,7 +18372,7 @@
     "wording too similar to /areas/beverley/loft-conversions/ once numbers and tables are ignored (57%)",
     "substantive content too similar to another page (53%)"
    ],
-   "words": 987,
+   "words": 993,
    "max_similarity_pct": 54,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -18446,7 +18452,7 @@
    "priority": 5,
    "published": true,
    "reasons": [],
-   "words": 959,
+   "words": 965,
    "max_similarity_pct": 45,
    "most_similar": "/areas/leconfield/loft-conversions/"
   },
@@ -18506,7 +18512,7 @@
    "priority": 5,
    "published": true,
    "reasons": [],
-   "words": 1393,
+   "words": 1399,
    "max_similarity_pct": 39,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
@@ -18581,7 +18587,7 @@
     "wording too similar to /areas/cherry-burton/loft-conversions/ once numbers and tables are ignored (52%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 889,
+   "words": 895,
    "max_similarity_pct": 51,
    "most_similar": "/areas/cherry-burton/loft-conversions/"
   },
@@ -18659,7 +18665,7 @@
    "reasons": [
     "passes the gate but not opened: no search demand evidence yet (see local-priority.mjs)"
    ],
-   "words": 1031,
+   "words": 1037,
    "max_similarity_pct": 45,
    "most_similar": "/areas/beverley/loft-conversions/"
   },
@@ -18740,7 +18746,7 @@
     "wording too similar to /areas/hornsea/loft-conversions/ once numbers and tables are ignored (53%)",
     "substantive content too similar to another page (50%)"
    ],
-   "words": 903,
+   "words": 909,
    "max_similarity_pct": 51,
    "most_similar": "/areas/hornsea/loft-conversions/"
   },
@@ -18818,10 +18824,11 @@
    "priority": 5,
    "published": false,
    "reasons": [
-    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (50%)",
+    "near-duplicate of /areas/swanland/loft-conversions/ (48% shared 5-word phrases)",
+    "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (51%)",
     "substantive content too similar to another page (47%)"
    ],
-   "words": 1112,
+   "words": 1118,
    "max_similarity_pct": 48,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -19031,7 +19038,7 @@
     "wording too similar to /areas/little-weighton/loft-conversions/ once numbers and tables are ignored (54%)",
     "substantive content too similar to another page (49%)"
    ],
-   "words": 950,
+   "words": 956,
    "max_similarity_pct": 50,
    "most_similar": "/areas/little-weighton/loft-conversions/"
   },
@@ -19136,7 +19143,7 @@
    "priority": 5,
    "published": true,
    "reasons": [],
-   "words": 956,
+   "words": 962,
    "max_similarity_pct": 45,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
@@ -19249,12 +19256,12 @@
    "priority": 5,
    "published": false,
    "reasons": [
-    "near-duplicate of /areas/swanland/loft-conversions/ (48% shared 5-word phrases)",
+    "near-duplicate of /areas/swanland/loft-conversions/ (49% shared 5-word phrases)",
     "wording too similar to /areas/swanland/loft-conversions/ once numbers and tables are ignored (51%)",
-    "substantive content too similar to another page (47%)"
+    "substantive content too similar to another page (48%)"
    ],
-   "words": 1161,
-   "max_similarity_pct": 48,
+   "words": 1167,
+   "max_similarity_pct": 49,
    "most_similar": "/areas/swanland/loft-conversions/"
   },
   {
@@ -21507,10 +21514,10 @@
    "published": false,
    "reasons": [
     "near-duplicate of /areas/hook/loft-conversions/ (54% shared 5-word phrases)",
-    "wording too similar to /areas/hook/loft-conversions/ once numbers and tables are ignored (58%)",
+    "wording too similar to /areas/hook/loft-conversions/ once numbers and tables are ignored (59%)",
     "substantive content too similar to another page (53%)"
    ],
-   "words": 924,
+   "words": 930,
    "max_similarity_pct": 54,
    "most_similar": "/areas/hook/loft-conversions/"
   },

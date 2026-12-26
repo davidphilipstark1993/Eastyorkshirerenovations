@@ -16,6 +16,9 @@
  *     during: [{ src, alt }],
  *     after:  [{ src, alt }],
  *   },
+ *   // an image may also have a caption; without one it is labelled Before, During or After
+ *   heroImage?: { src, alt },  // optional main and preview photo; default is the first "after" photo
+ *   photosHeading?: string,    // optional heading for the photo section
  *   summary: string,           // one-line standfirst
  *   metaDescription?: string,  // optional; use when summary + suffix would pass ~160 chars
  *   workCompleted: string,     // what was actually done — genuine only
@@ -196,35 +199,45 @@ export const projects = [
     related: [{ label: "Bathroom renovations", href: "/bathroom-installs.html" }, { label: "Renovations in Beverley", href: "/beverley.html" }],
     faqs: null,
   },
+  // Photos: the owner's "Dormer" folder, Dec 2024 to Feb 2025 (supplied 26 Dec
+  // 2026). They stop at the plastered stage, so nothing here says it is finished
+  // or decorated. The red-tiled dormer in the same folder is a different house.
   {
     slug: "loft-room-renovation",
     category: "full-house-renovations",
-    title: "Loft room renovation",
+    title: "Loft conversion with a shower room",
     location: "East Yorkshire",
     locationLink: { label: "East Yorkshire", href: "/east-riding.html" },
-    service: { label: "Full House Renovations", href: "/full-house-renovations.html" },
+    service: { label: "Loft Conversions", href: "/loft-conversions/" },
+    heroImage: { src: "/assets/img/project/loft-conversion-wide", alt: "Loft with sloping ceilings, two roof windows and a newly boarded floor during conversion" },
+    photosHeading: "From open joists to plastered rooms.",
     images: {
-      before: [{ src: "/assets/img/project/loft-before", alt: "Loft space before renovation, East Yorkshire" }],
-      during: [],
+      before: [{ src: "/assets/img/project/loft-shower-bare-joists", alt: "Open loft with the floor joists and insulation exposed and two roof windows", caption: "The start: open joists and insulation" }],
+      during: [
+        { src: "/assets/img/project/loft-shower-floor-boarded", alt: "Loft floor boarded over, with pipework in place and an opening for the stairs", caption: "Floor down, pipework through for the shower room" },
+        { src: "/assets/img/project/loft-shower-stud-walls", alt: "Timber stud walls dividing a loft into separate rooms", caption: "Stud walls dividing the space" },
+        { src: "/assets/img/project/loft-roof-windows", alt: "Two roof windows fitted in a dark tiled roof on a brick house", caption: "Roof windows from the outside" },
+      ],
       after: [
-        { src: "/assets/img/project/loft-finished", alt: "Finished loft room renovation, East Yorkshire" },
-        { src: "/assets/img/project/loft-finished-2", alt: "Finished loft room renovation, second view" },
+        { src: "/assets/img/project/loft-shower-room-door-hung", alt: "Plastered loft room with a roof window, new skirting and a boarded oak-style door", caption: "Plastered room with skirting fitted and the door hung" },
+        { src: "/assets/img/project/loft-shower-room-plastered", alt: "Loft shower room at the plastered stage with a roof window and shower tray", caption: "Shower room plastered, with the tray in place" },
       ],
     },
-    summary: "A bright, carpeted loft room with a Velux window, ready to use as a bedroom or study.",
-    workCompleted: "Full plastering, decorating and carpet fit to convert a bare loft space into a usable room.",
-    outcome: "A bright, carpeted loft room with a Velux window, ready to use as a bedroom or study.",
-    materials: ["Plastering", "Decorating", "Carpet", "Velux window"],
-    heading: "A bare loft turned into a usable bedroom or study",
-    seoTitle: "Loft Room Renovation, East Yorkshire | EYR",
-    // TODO(owner): add the customer's problem, what we found, the time on site,
-    // a price band and (with permission) a customer quote, if known.
+    summary: "One open loft divided into two rooms with a shower room between them, each lit by a roof window.",
+    metaDescription: "Loft conversion in East Yorkshire: an open loft divided into two rooms and a shower room, with new floors, stud walls and plastering. Photos of each stage.",
+    workCompleted: "We insulated and boarded the floor, ran the pipework for a shower room, then built stud walls to divide the loft around a small landing at the top of the stairs. The new walls were boarded and plastered, and the skirting, door frames and doors followed.",
+    outcome: "Two separate rooms and a shower room in what had been a single open space. Our photos stop at the plastered stage, before decorating.",
+    materials: ["Insulated and boarded floor", "Timber stud walls, plasterboarded and plastered", "Roof windows", "Shower tray, toilet and pipework", "Skirting, door frames and boarded doors"],
+    heading: "An open loft turned into two rooms and a shower room",
+    seoTitle: "Loft Conversion with Shower Room, East Yorkshire | EYR",
+    // TODO(owner): the town, the customer's problem, what we found, time on
+    // site, a price band, decorated photos and (with permission) a quote.
     problem: null,
     found: null,
     duration: null,
     priceBand: null,
     quote: null,
-    related: [{ label: "Full House Renovations", href: "/full-house-renovations.html" }, { label: "Plastering", href: "/plastering.html" }, { label: "Decorating", href: "/decorating.html" }],
+    related: [{ label: "Loft Conversions", href: "/loft-conversions/" }, { label: "Joinery", href: "/joinery.html" }, { label: "Plastering", href: "/plastering.html" }, { label: "Bathroom Installs", href: "/bathroom-installs.html" }],
     faqs: null,
   },
 
