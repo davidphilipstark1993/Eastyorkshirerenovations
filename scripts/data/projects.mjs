@@ -241,6 +241,40 @@ export const projects = [
     faqs: null,
   },
 
+  // Second job from the "Dormer" folder (owner's request, 26 Dec 2026). Written
+  // from the two outside photos only, so it says nothing about the inside.
+  {
+    slug: "rear-dormer-loft-conversion",
+    category: "full-house-renovations",
+    title: "Rear dormer on a terraced house",
+    location: "East Yorkshire",
+    locationLink: { label: "East Yorkshire", href: "/east-riding.html" },
+    service: { label: "Loft Conversions", href: "/loft-conversions/" },
+    heroImage: { src: "/assets/img/project/dormer-tiled-wide", alt: "Finished rear dormer hung with red tiles, with a white window, beside a pantile roof" },
+    photosHeading: "From timber frame to finished tiling.",
+    images: {
+      before: [],
+      during: [{ src: "/assets/img/project/dormer-frame-membrane", alt: "Rear dormer under construction behind scaffolding, wrapped in membrane and battened for tiles", caption: "Frame wrapped and battened, ready for tiles" }],
+      after: [{ src: "/assets/img/project/loft-rear-dormer-tiled", alt: "Rear dormer clad in red tiles on a terraced house with a pantile roof", caption: "Tiled, with the window and guttering in" }],
+    },
+    summary: "A new dormer on the back of a terraced house, hung with red tiles to sit alongside the red pantile roof.",
+    metaDescription: "Rear dormer on a terraced house in East Yorkshire, hung with red tiles to suit the pantile roof. Photos of the frame under scaffolding and the finished tiling.",
+    workCompleted: "With scaffolding up across the back of the house, we built the dormer out from the rear roof slope, wrapped the frame in a breather membrane and fixed battens. The front was then hung with red tiles, and the window, flashing and guttering were fitted.",
+    outcome: "A tile-hung dormer with a double window, in a red that suits the roofs on either side.",
+    materials: ["Breather membrane and battens", "Red hung tiles", "White double window", "Flashing, black guttering and downpipe"],
+    heading: "A red-tiled rear dormer on a terraced house",
+    seoTitle: "Rear Dormer Loft Conversion, East Yorkshire | EYR",
+    // TODO(owner): the town, the customer's problem, the rooms inside, time on
+    // site, a price band and (with permission) a customer quote.
+    problem: null,
+    found: null,
+    duration: null,
+    priceBand: null,
+    quote: null,
+    related: [{ label: "Loft Conversions", href: "/loft-conversions/" }, { label: "Joinery", href: "/joinery.html" }, { label: "Loft conversion with a shower room", href: "/projects/full-house-renovations/loft-room-renovation/" }],
+    faqs: null,
+  },
+
   // Supplied by the owner 29 Nov 2026. Stays a draft until the before,
   // during and after photos are added; then delete the draft line.
   {
