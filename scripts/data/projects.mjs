@@ -288,37 +288,48 @@ export const projects = [
     faqs: null,
   },
 
-  // Second job from the "Dormer" folder (owner's request, 26 Dec 2026). Written
-  // from the two outside photos only, so it says nothing about the inside.
+  // Address and scope from the owner, 26 Dec 2026: dormer, bathroom and an
+  // under-stairs WC. Street and house number are left off the page. The rest is
+  // from his photos, Aug 2024 to Jan 2025.
   {
     slug: "rear-dormer-loft-conversion",
     category: "full-house-renovations",
-    title: "Rear dormer on a terraced house",
-    location: "East Yorkshire",
-    locationLink: { label: "East Yorkshire", href: "/east-riding.html" },
+    title: "North Cave dormer, bathroom and WC",
+    location: "North Cave, East Yorkshire",
+    locationLink: { label: "North Cave", href: "/areas/north-cave/" },
     service: { label: "Loft Conversions", href: "/loft-conversions/" },
-    heroImage: { src: "/assets/img/project/dormer-tiled-wide", alt: "Finished rear dormer hung with red tiles, with a white window, beside a pantile roof" },
-    photosHeading: "From timber frame to finished tiling.",
+    heroImage: { src: "/assets/img/project/north-cave-dormer-wide", alt: "Back of a terraced house in North Cave with a red tile-hung dormer above a brick ground floor" },
+    photosHeading: "From timber frame to finished rooms.",
     images: {
       before: [],
-      during: [{ src: "/assets/img/project/dormer-frame-membrane", alt: "Rear dormer under construction behind scaffolding, wrapped in membrane and battened for tiles", caption: "Frame wrapped and battened, ready for tiles" }],
-      after: [{ src: "/assets/img/project/loft-rear-dormer-tiled", alt: "Rear dormer clad in red tiles on a terraced house with a pantile roof", caption: "Tiled, with the window and guttering in" }],
+      during: [],
+      after: [
+        { src: "/assets/img/project/dormer-frame-membrane", alt: "Rear dormer under construction behind scaffolding, wrapped in membrane and battened for tiles", caption: "Dormer frame wrapped and battened" },
+        { src: "/assets/img/project/north-cave-dormer-tiling", alt: "Red tiles being hung around the new dormer window", caption: "Tiles going on around the window" },
+        { src: "/assets/img/project/loft-rear-dormer-tiled", alt: "Rear dormer clad in red tiles on a terraced house with a pantile roof", caption: "The finished dormer" },
+        { src: "/assets/img/project/north-cave-bedroom-plastered", alt: "Freshly plastered bedroom inside the new dormer", caption: "The dormer room plastered" },
+        { src: "/assets/img/project/north-cave-bedroom-finished", alt: "Finished bedroom with white walls, dark grey carpet and a radiator under the window", caption: "The same room finished" },
+        { src: "/assets/img/project/north-cave-landing", alt: "White painted landing with dark carpet and a white balustrade", caption: "The landing decorated" },
+        { src: "/assets/img/project/north-cave-shower-room-during", alt: "Shower room part-way through, with a toilet in place and pipework showing", caption: "Shower room part-way through" },
+        { src: "/assets/img/project/north-cave-shower-room-finished", alt: "Shower room with a walk-in shower, marble-effect panels, towel rail, toilet and basin under a sloping ceiling", caption: "The finished shower room" },
+        { src: "/assets/img/project/north-cave-under-stairs-wc", alt: "Toilet and basin fitted under the stairs, seen through the door from the kitchen", caption: "The WC under the stairs" },
+      ],
     },
-    summary: "A new dormer on the back of a terraced house, hung with red tiles to sit alongside the red pantile roof.",
-    metaDescription: "Rear dormer on a terraced house in East Yorkshire, hung with red tiles to suit the pantile roof. Photos of the frame under scaffolding and the finished tiling.",
-    workCompleted: "With scaffolding up across the back of the house, we built the dormer out from the rear roof slope, wrapped the frame in a breather membrane and fixed battens. The front was then hung with red tiles, and the window, flashing and guttering were fitted.",
-    outcome: "A tile-hung dormer with a double window, in a red that suits the roofs on either side.",
-    materials: ["Breather membrane and battens", "Red hung tiles", "White double window", "Flashing, black guttering and downpipe"],
-    heading: "A red-tiled rear dormer on a terraced house",
-    seoTitle: "Rear Dormer Loft Conversion, East Yorkshire | EYR",
-    // TODO(owner): the town, the customer's problem, the rooms inside, time on
-    // site, a price band and (with permission) a customer quote.
+    summary: "A red-tiled rear dormer on a terraced house, with a finished bedroom inside, a new shower room upstairs and a WC fitted under the stairs.",
+    metaDescription: "Rear dormer in North Cave, East Yorkshire, with a new bedroom, a walk-in shower room and a WC under the stairs. Photos from timber frame to finished rooms.",
+    workCompleted: "With scaffolding up across the back of the house, we built the dormer out from the rear roof slope, wrapped the frame in a breather membrane, fixed battens and hung it with red tiles. The window, flashing and guttering went in with it. Inside, the dormer room was plastered, painted and carpeted. We also installed a new shower room upstairs and fitted a WC and basin into the space under the stairs, off the kitchen.",
+    outcome: "A bright bedroom in the new dormer, a walk-in shower room on the same floor and a second toilet downstairs, in a space that is often just a cupboard.",
+    materials: ["Rear dormer with red hung tiles", "White double window", "Flashing, black guttering and downpipe", "Walk-in shower with marble-effect wall panels and a glass screen", "Toilet and basin under the stairs", "Plastering, painting and carpet"],
+    heading: "North Cave dormer with a new bathroom and under-stairs WC",
+    seoTitle: "North Cave Dormer, Bathroom & Under-Stairs WC | EYR",
+    // TODO(owner): the customer's problem, time on site, a price band and
+    // (with permission) a customer quote.
     problem: null,
     found: null,
     duration: null,
     priceBand: null,
     quote: null,
-    related: [{ label: "Loft Conversions", href: "/loft-conversions/" }, { label: "Joinery", href: "/joinery.html" }, { label: "Loft conversion with a shower room", href: "/projects/full-house-renovations/loft-room-renovation/" }],
+    related: [{ label: "Loft Conversions", href: "/loft-conversions/" }, { label: "Bathroom Installs", href: "/bathroom-installs.html" }, { label: "Plastering", href: "/plastering.html" }, { label: "Loft conversion with a shower room", href: "/projects/full-house-renovations/loft-room-renovation/" }],
     faqs: null,
   },
 
