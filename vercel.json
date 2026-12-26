@@ -1562,6 +1562,16 @@
       "permanent": true
     },
     {
+      "source": "/projects/full-house-renovations/rear-dormer-loft-conversion",
+      "destination": "/projects/full-house-renovations/rear-dormer-loft-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/rear-dormer-loft-conversion/index.html",
+      "destination": "/projects/full-house-renovations/rear-dormer-loft-conversion/",
+      "permanent": true
+    },
+    {
       "source": "/projects/garage-conversions",
       "destination": "/projects/garage-conversions/",
       "permanent": true
