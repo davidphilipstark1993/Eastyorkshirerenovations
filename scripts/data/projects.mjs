@@ -240,38 +240,38 @@ export const projects = [
     faqs: null,
   },
   {
-    // Town not known yet, and the hotel is not named without its permission.
-    slug: "hotel-ensuite-bedrooms",
+    // The owner asked for this to be described as a 20-bed HMO.
+    slug: "hull-20-bed-hmo-ensuites",
     category: "full-house-renovations",
-    title: "Five ensuite hotel bedrooms",
-    location: null,
-    locationLink: null,
+    title: "Five ensuite bedrooms in a 20-bed HMO, Hull",
+    location: "Hull, East Yorkshire",
+    locationLink: { label: "Hull", href: "/hull.html" },
     service: { label: "Full House Renovations", href: "/full-house-renovations.html" },
-    heroImage: P("hotel-ensuites-arch-boarded", "Newly boarded hotel room with a window, seen through a rounded archway"),
+    heroImage: P("hull-hmo-ensuites-arch-boarded", "Newly boarded HMO bedroom with a window, seen through a rounded archway"),
     photosHeading: "Insulated, then boarded.",
     images: {
       before: [],
       during: [
-        P("hotel-ensuites-insulated-ceiling", "Metal ceiling frame packed with insulation in a narrow room", "Ceiling framed and insulated"),
-        P("hotel-ensuites-insulated-wall", "Metal stud wall packed with insulation beside a doorway", "New partition wall packed with insulation"),
-        P("hotel-ensuites-arch-ceiling", "Plasterboard on a board lifter under an insulated ceiling, seen through an archway", "Lifting ceiling boards into place"),
-        P("hotel-ensuites-arch-boarded", "Newly boarded room with a window, seen through a rounded archway", "Boarded, with the original arch kept"),
-        P("hotel-ensuites-room-boarded", "Bedroom with newly boarded walls and ceiling and a side window", "A bedroom boarded out"),
-        P("hotel-ensuites-pipework", "Boarded ensuite wall with pipework ready for a basin and shower", "Ensuite pipework ready for the fittings"),
-        P("hotel-ensuites-shower-room-boarded", "Small ensuite with boarded walls, a window and an extractor duct in the ceiling", "An ensuite boarded, with its extractor duct in"),
+        P("hull-hmo-ensuites-insulated-ceiling", "Metal ceiling frame packed with insulation in a narrow room", "Ceiling framed and insulated"),
+        P("hull-hmo-ensuites-insulated-wall", "Metal stud wall packed with insulation beside a doorway", "New partition wall packed with insulation"),
+        P("hull-hmo-ensuites-arch-ceiling", "Plasterboard on a board lifter under an insulated ceiling, seen through an archway", "Lifting ceiling boards into place"),
+        P("hull-hmo-ensuites-arch-boarded", "Newly boarded room with a window, seen through a rounded archway", "Boarded, with the original arch kept"),
+        P("hull-hmo-ensuites-room-boarded", "Bedroom with newly boarded walls and ceiling and a side window", "A bedroom boarded out"),
+        P("hull-hmo-ensuites-pipework", "Boarded ensuite wall with pipework ready for a basin and shower", "Ensuite pipework ready for the fittings"),
+        P("hull-hmo-ensuites-shower-room-boarded", "Small ensuite with boarded walls, a window and an extractor duct in the ceiling", "An ensuite boarded, with its extractor duct in"),
       ],
       after: [],
     },
-    summary: "Boarding and insulating five hotel bedrooms, each with its own ensuite.",
-    metaDescription: "Hotel refurbishment: five bedrooms and five ensuites insulated and boarded, with new partition walls and ceilings. Photos of the work at each stage.",
-    workCompleted: "We insulated and boarded five bedrooms and their ensuites. Metal-framed partitions and ceilings were packed with insulation before the plasterboard went on, and the ensuite walls were boarded around the pipework and extractor ducts.",
+    summary: "Insulating and boarding five bedrooms in a 20-bed HMO in Hull, each with its own ensuite.",
+    metaDescription: "Five bedrooms and five ensuites insulated and boarded in a 20-bed HMO in Hull, with new partition walls and ceilings. Photos from each stage.",
+    workCompleted: "We insulated and boarded five bedrooms and their ensuites in a 20-bed HMO. Metal-framed partitions and ceilings were packed with insulation before the plasterboard went on, and the ensuite walls were boarded around the pipework and extractor ducts.",
     outcome: "Five bedrooms and five ensuites closed in and ready for the finishing trades.",
     materials: ["Metal stud partitions and ceiling frames", "Wall and ceiling insulation", "Plasterboard"],
-    heading: "Five hotel bedrooms and ensuites, insulated and boarded",
-    seoTitle: "Hotel Bedrooms & Ensuites Refurbishment | EYR",
-    // TODO(owner): the town, permission to name the hotel, finished photos.
+    heading: "Five HMO bedrooms and ensuites in Hull, insulated and boarded",
+    seoTitle: "Ensuite Bedrooms in a 20-Bed HMO, Hull | EYR",
+    // TODO(owner): finished photos.
     problem: null, found: null, duration: null, priceBand: null, quote: null,
-    related: [{ label: "Plastering and boarding", href: "/plastering.html" }, { label: "Commercial and landlord work", href: "/full-house-renovations.html#landlords" }, { label: "Joinery", href: "/joinery.html" }],
+    related: [{ label: "Plastering and boarding", href: "/plastering.html" }, { label: "Commercial and landlord work", href: "/full-house-renovations.html#landlords" }, { label: "Joinery", href: "/joinery.html" }, { label: "Renovations in Hull", href: "/hull.html" }],
     faqs: null,
   },
   {
@@ -374,9 +374,7 @@ export const projects = [
     faqs: null,
   },
   {
-    // The "red walls" house. The town is inferred from the owner's schedule for
-    // a Hull job in the same months (bay window roof, landing ceiling); he is
-    // being asked to confirm it before this is merged.
+    // The "red walls" house. The owner confirmed Hull as "probably" (26 Dec 2026).
     slug: "hull-terrace-full-refurbishment",
     category: "full-house-renovations",
     title: "Hull terrace taken back to brick",
