@@ -1542,6 +1542,16 @@
       "permanent": true
     },
     {
+      "source": "/projects/full-house-renovations/green-lane-hull-renovation",
+      "destination": "/projects/full-house-renovations/green-lane-hull-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/green-lane-hull-renovation/index.html",
+      "destination": "/projects/full-house-renovations/green-lane-hull-renovation/",
+      "permanent": true
+    },
+    {
       "source": "/projects/full-house-renovations/loft-room-renovation",
       "destination": "/projects/full-house-renovations/loft-room-renovation/",
       "permanent": true

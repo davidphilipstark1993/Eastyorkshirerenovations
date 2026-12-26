@@ -199,6 +199,52 @@ export const projects = [
     related: [{ label: "Bathroom renovations", href: "/bathroom-installs.html" }, { label: "Renovations in Beverley", href: "/beverley.html" }],
     faqs: null,
   },
+  // Address and go-ahead from the owner, 26 Dec 2026 ("1 Green Lane"; the house
+  // number is left off the page). Written from his photos, Feb to Aug 2025. They
+  // show the attic painted but other floors still in progress, so nothing here
+  // says the whole building is finished or what it is used for.
+  {
+    slug: "green-lane-hull-renovation",
+    category: "full-house-renovations",
+    title: "Green Lane, Hull renovation",
+    location: "Green Lane, Hull",
+    locationLink: { label: "Green Lane, Hull", href: "/hull.html" },
+    service: { label: "Full House Renovations", href: "/full-house-renovations.html" },
+    heroImage: { src: "/assets/img/project/green-lane-wide", alt: "Large room at Green Lane with a row of tall arched windows, bare boards and the first stud walls going up" },
+    photosHeading: "From bare shell to painted rooms.",
+    images: {
+      before: [{ src: "/assets/img/project/green-lane-arched-room-before", alt: "Long stripped-out room with arched windows, exposed ceiling timbers and bare floorboards", caption: "The arched-window room at the start" }],
+      during: [
+        { src: "/assets/img/project/green-lane-stud-walls", alt: "Timber stud walls dividing a large room with arched windows", caption: "New stud walls dividing the space" },
+        { src: "/assets/img/project/green-lane-arched-windows-boarded", alt: "Two tall arched windows in a newly plasterboarded room", caption: "Walls and ceiling boarded around the arched windows" },
+        { src: "/assets/img/project/green-lane-attic-before", alt: "Attic room with two dormer windows and patched, stripped-back walls", caption: "The attic at the start" },
+        { src: "/assets/img/project/green-lane-attic-insulated", alt: "Attic walls packed with insulation between studs around two dormer windows", caption: "Attic walls insulated" },
+        { src: "/assets/img/project/green-lane-attic-boarded", alt: "Attic room lined with new plasterboard, with two dormer windows", caption: "Attic boarded" },
+        { src: "/assets/img/project/green-lane-attic-plastered", alt: "Freshly plastered attic room with dormer windows", caption: "Attic plastered" },
+      ],
+      after: [
+        { src: "/assets/img/project/green-lane-attic-painted", alt: "Attic room painted white with two dormer windows and bare floorboards", caption: "Attic painted" },
+        { src: "/assets/img/project/green-lane-round-window", alt: "Small round window set into a white painted attic ceiling", caption: "The round attic window" },
+      ],
+    },
+    summary: "A large Hull building with tall arched windows, divided into new rooms, insulated, boarded and plastered from the bare shell up to the attic.",
+    metaDescription: "Renovation at Green Lane, Hull: a large building with arched windows given new stud walls, insulation, plasterboard and plaster. Photos of each stage.",
+    workCompleted: "We divided the large open rooms with timber and metal stud walls, then packed the walls and ceilings with insulation. The rooms were boarded and plastered, working around the tall arched windows and the sloping attic ceilings. In the attic, doors and skirting were fitted and the walls and ceilings painted.",
+    outcome: "The attic has gone from stripped-out space to bright, painted rooms, with its dormer windows and small round window as the main features. Our photos follow the job up to August 2025.",
+    materials: ["Timber and metal stud walls", "Wall and ceiling insulation", "Plasterboard and plaster", "Doors, frames and skirting", "Painted walls and ceilings"],
+    heading: "A Hull building with arched windows, renovated from the shell",
+    seoTitle: "Green Lane, Hull Building Renovation | EYR",
+    // TODO(owner): what the building is now used for, the customer's problem,
+    // time on site, a price band, finished photos and a quote (with permission).
+    problem: null,
+    found: null,
+    duration: null,
+    priceBand: null,
+    quote: null,
+    related: [{ label: "Full House Renovations", href: "/full-house-renovations.html" }, { label: "Plastering", href: "/plastering.html" }, { label: "Joinery", href: "/joinery.html" }, { label: "Renovations in Hull", href: "/hull.html" }],
+    faqs: null,
+  },
+
   // Photos: the owner's "Dormer" folder, Dec 2024 to Feb 2025 (supplied 26 Dec
   // 2026), plus the fitted shower room from his "bathroom" folder. The walls are
   // still bare plaster in all of them, so nothing here says it is decorated. The red-tiled dormer in the same folder is a different house.
