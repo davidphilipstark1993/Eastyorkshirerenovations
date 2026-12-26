@@ -1542,6 +1542,56 @@
       "permanent": true
     },
     {
+      "source": "/projects/full-house-renovations/beverley-extension-and-kitchen",
+      "destination": "/projects/full-house-renovations/beverley-extension-and-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/beverley-extension-and-kitchen/index.html",
+      "destination": "/projects/full-house-renovations/beverley-extension-and-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/beverley-house-refurbishment",
+      "destination": "/projects/full-house-renovations/beverley-house-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/beverley-house-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/beverley-house-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/cottingham-house-refurbishment-for-resale",
+      "destination": "/projects/full-house-renovations/cottingham-house-refurbishment-for-resale/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/cottingham-house-refurbishment-for-resale/index.html",
+      "destination": "/projects/full-house-renovations/cottingham-house-refurbishment-for-resale/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/east-hull-house-refurbishment",
+      "destination": "/projects/full-house-renovations/east-hull-house-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/east-hull-house-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/east-hull-house-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/gainsborough-six-bed-hmo",
+      "destination": "/projects/full-house-renovations/gainsborough-six-bed-hmo/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/gainsborough-six-bed-hmo/index.html",
+      "destination": "/projects/full-house-renovations/gainsborough-six-bed-hmo/",
+      "permanent": true
+    },
+    {
       "source": "/projects/full-house-renovations/green-lane-hull-renovation",
       "destination": "/projects/full-house-renovations/green-lane-hull-renovation/",
       "permanent": true
@@ -1549,6 +1599,46 @@
     {
       "source": "/projects/full-house-renovations/green-lane-hull-renovation/index.html",
       "destination": "/projects/full-house-renovations/green-lane-hull-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hotel-ensuite-bedrooms",
+      "destination": "/projects/full-house-renovations/hotel-ensuite-bedrooms/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hotel-ensuite-bedrooms/index.html",
+      "destination": "/projects/full-house-renovations/hotel-ensuite-bedrooms/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hull-landlord-refurbishment",
+      "destination": "/projects/full-house-renovations/hull-landlord-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hull-landlord-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/hull-landlord-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hull-rental-refurbishment",
+      "destination": "/projects/full-house-renovations/hull-rental-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hull-rental-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/hull-rental-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hull-terrace-full-refurbishment",
+      "destination": "/projects/full-house-renovations/hull-terrace-full-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/hull-terrace-full-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/hull-terrace-full-refurbishment/",
       "permanent": true
     },
     {
@@ -1582,6 +1672,16 @@
       "permanent": true
     },
     {
+      "source": "/projects/full-house-renovations/scunthorpe-shop-and-flat-refurbishment",
+      "destination": "/projects/full-house-renovations/scunthorpe-shop-and-flat-refurbishment/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/full-house-renovations/scunthorpe-shop-and-flat-refurbishment/index.html",
+      "destination": "/projects/full-house-renovations/scunthorpe-shop-and-flat-refurbishment/",
+      "permanent": true
+    },
+    {
       "source": "/projects/garage-conversions",
       "destination": "/projects/garage-conversions/",
       "permanent": true
@@ -1599,6 +1699,16 @@
     {
       "source": "/projects/garage-conversions/beverley-garage-conversion/index.html",
       "destination": "/projects/garage-conversions/beverley-garage-conversion/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/garage-conversions/crowle-garage-conversion-ensuite",
+      "destination": "/projects/garage-conversions/crowle-garage-conversion-ensuite/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/garage-conversions/crowle-garage-conversion-ensuite/index.html",
+      "destination": "/projects/garage-conversions/crowle-garage-conversion-ensuite/",
       "permanent": true
     },
     {

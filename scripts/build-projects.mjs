@@ -105,8 +105,7 @@ function projectCard(p) {
   return `          <article class="card case-study">
             ${picture}
             <h3><a href="/projects/${p.category}/${p.slug}/">${p.title}</a></h3>
-            <p><strong>Location:</strong> ${p.location}</p>
-            <p><strong>Scope:</strong> ${p.workCompleted}</p>
+${p.location ? `            <p><strong>Location:</strong> ${p.location}</p>\n` : ""}            <p><strong>Scope:</strong> ${p.workCompleted}</p>
           </article>`;
 }
 
@@ -148,7 +147,7 @@ ${categoryProjects.map(projectCard).join("\n")}
     kicker: "Projects",
     h1: `${category.label} projects.`,
     intro: categoryProjects.length > 0
-      ? `Real ${category.label.toLowerCase()} projects we've completed in Hull and East Yorkshire.`
+      ? `Real ${category.label.toLowerCase()} projects we've completed in Hull${categoryProjects.some((p) => /Lincolnshire/.test(p.location || "")) ? ", East Yorkshire and Lincolnshire" : " and East Yorkshire"}.`
       : `We only publish real completed projects here &mdash; no stock photos or invented case studies.`,
     secondaryCta: { label: `About our ${category.label.toLowerCase()} service`, href: category.serviceHref },
   })}
