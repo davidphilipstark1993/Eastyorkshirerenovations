@@ -1,6 +1,6 @@
 import test, { before, after, beforeEach } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, rmSync, readFileSync } from "fs";
+import { mkdtempSync, rmSync, readFileSync, chmodSync } from "fs";
 import { tmpdir } from "os";
 import path from "path";
 
@@ -14,6 +14,7 @@ const { buildLead, applyEdits, findMatch, channelOf, cleanPhone, cleanPostcode, 
 const { buildReport, publicReport } = await import("../api/_lib/metrics.js");
 const { cleanJpeg } = await import("../api/_lib/jpeg.js");
 const { sign, verify } = await import("../api/_lib/auth.js");
+const { plainEtag } = await import("../api/_lib/store.js");
 const { guessService } = await import("../api/_lib/services.js");
 
 let url, server, sent = [], failMail = false, ip = 0;
@@ -126,6 +127,21 @@ test("repeat enquiries join the open one; a different job is separate but linked
   assert.ok(all.find((l) => l.id === three.reference).relatedTo);
   const base = buildLead({ form: "x", name: "A", phone: "07700900010", email: "", service: "kitchen" });
   assert.equal(findMatch(base, all, Date.now() + 61 * 86400000).duplicate, undefined);
+});
+
+test("a repeat that can't be added to the first enquiry is still saved", async () => {
+  const one = await (await post("/api/contact", person({ phone: "07700 900011", email: "s@customer.test", pageService: "kitchen" }))).json();
+  const file = path.join(dir, "leads", `${one.reference}.json`);
+  chmodSync(file, 0o444);
+  const two = await (await post("/api/contact", person({ phone: "07700 900011", email: "s@customer.test", pageService: "kitchen" }))).json();
+  chmodSync(file, 0o644);
+  assert.notEqual(two.reference, one.reference);
+  assert.equal((await allLeads()).find((l) => l.id === two.reference).relatedTo, one.reference);
+});
+
+test("compressed replies' weak etags are made usable for writing", () => {
+  assert.equal(plainEtag('W/"abc"'), '"abc"');
+  assert.equal(plainEtag('"abc"'), '"abc"');
 });
 
 const seg = (m, body) => Buffer.concat([Buffer.from([0xff, m, (body.length + 2) >> 8, (body.length + 2) & 255]), body]);

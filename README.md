@@ -40,3 +40,7 @@ the current numbers.
 `docs/GROK-HANDOVER.md` explains the enquiry forms, the private dashboard at
 `/admin/`, what each figure means, publishing rules and how to undo a
 release. Run `npm test` after touching `api/` or `admin/`.
+
+If you change `api/_lib/store.js` or update `@vercel/blob`, also run
+`tests/store-live.mjs` (instructions at the top): the real store has caught
+faults that the folder used by `npm test` can't.

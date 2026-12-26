@@ -4567,5 +4567,8 @@
       "path": "/api/daily",
       "schedule": "30 6 * * *"
     }
+  ],
+  "regions": [
+    "lhr1"
   ]
 }
