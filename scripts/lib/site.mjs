@@ -8,33 +8,77 @@
 // To change any of these site-wide: edit this file, then
 // run `node scripts/sync-layout.mjs`.
 import { SITE, BUSINESS_NAME, BUSINESS_ID, EMAIL, ADDRESS_LINE, LOGO_PATH, LOGO_DISPLAY_PATH, AREA_SERVED } from "./constants.mjs";
+import { readFileSync } from "fs";
+import { guessService, SERVICES as ENQUIRY_SERVICES } from "../../api/_lib/services.js";
+import { OFFERS } from "../data/service-offers.mjs";
+import { projects as PROJECTS } from "../data/projects.mjs";
 import { PHONE, WHATSAPP, REPLY_TIME, GOOGLE_PROFILE, GOOGLE_REVIEW_LINK, SOCIAL_PROFILES, SISTER_SITES, PUBLIC_LIABILITY, CREDENTIALS, COMPANY, REVIEWS, sameAs } from "../data/business.mjs";
 
 export const BLOCKS = ["head", "header", "footer", "business"];
 // Blocks that only some pages carry: replaced where their markers exist.
-export const OPTIONAL_BLOCKS = ["reply-time", "form-privacy", "reviews", "area-links", "area-list", "town-services"];
+export const OPTIONAL_BLOCKS = ["reply-time", "form-privacy", "reviews", "area-links", "area-list", "town-services", "trust", "offer"];
 export const wrap = (name, html) => `<!-- site:${name} -->\n${html}\n<!-- /site:${name} -->`;
 
 // What kind of page this is, from its path relative to the site root
 // (e.g. "contact.html", "damp-proofing/book-a-survey/index.html").
+const PLACE_NAMES = new Map(JSON.parse(readFileSync(new URL("../data/locations.json", import.meta.url), "utf8")).locations.map((l) => [l.slug, l.name]));
+PLACE_NAMES.set("hull", "Hull");
+
 export function pageContext(path) {
   const p = path.replace(/^\.?\//, "");
+  const segs = p.replace(/(index)?\.html$/, "").split("/").filter(Boolean);
+  const area = PLACE_NAMES.get(segs[0] === "areas" ? segs[1] : segs.at(-1)) || "";
+  // The service a page is about, as the enquiry forms know it. Town pages,
+  // guides on several subjects and general pages have none.
+  const about = segs[0] === "areas" ? segs.slice(2).join("-") : segs[0] === "projects" || segs[0] === "guides" ? "" : segs[0] || "";
+  const guessed = guessService(about);
   return {
     path: p,
-    damp: p.startsWith("damp-proofing/"),
+    area,
+    service: about && guessed !== "other" ? guessed : "",
+    damp: p.startsWith("damp-proofing/") || /^areas\/[^/]+\/damp-/.test(p),
     dampBooking: p === "damp-proofing/book-a-survey/index.html",
     contact: p === "contact.html",
-    water: p === "water-treatment.html",
+    water: p === "water-treatment.html" || /^areas\/[^/]+\/water-/.test(p),
+    estimate: p === "free-estimate/index.html",
   };
 }
 
-// The main call to action for a page: damp pages lead to the damp form.
+// Links to the enquiry forms carry the service and place after the "#", where
+// main.js reads them to fill in the form. Kept out of the query string so each
+// combination isn't a separate address for search engines to crawl.
+export function formLink(form, { service, area } = {}) {
+  const [page, id] = { estimate: ["/free-estimate/", "estimate-form"], damp: ["/damp-proofing/book-a-survey/", "damp-enquiry-form"], water: ["/water-treatment.html", "water-assessment-form"] }[form];
+  const q = [service && `service=${encodeURIComponent(service)}`, area && `area=${encodeURIComponent(area)}`].filter(Boolean).join("&amp;");
+  return `${page}#${id}${q ? `?${q}` : ""}`;
+}
+const estimateLink = (ctx) => (ctx.estimate ? "#estimate-form" : formLink("estimate", ctx));
+
+// The main call to action for a page: damp pages lead to the damp form, water
+// pages to the free assessment, everything else to the quick estimate form.
 function primaryCta(ctx) {
   if (ctx.dampBooking) return { href: "#damp-enquiry-form", label: "Book a damp survey", short: "Book survey" };
-  if (ctx.damp) return { href: "/damp-proofing/book-a-survey/", label: "Book a damp survey", short: "Book survey" };
-  if (ctx.contact) return { href: "#quote-form", label: "Get a quote", short: "Quote" };
-  if (ctx.water) return { href: "#water-assessment-form", label: "Book assessment", short: "Book" };
-  return { href: "/contact.html#quote-form", label: "Get a quote", short: "Get a quote" };
+  if (ctx.damp) return { href: formLink("damp", { area: ctx.area }), label: "Book a damp survey", short: "Book survey" };
+  if (ctx.path === "water-treatment.html") return { href: "#water-assessment-form", label: "Free water assessment", short: "Book" };
+  if (ctx.water) return { href: formLink("water", { area: ctx.area }), label: "Free water assessment", short: "Book" };
+  return { href: estimateLink(ctx), label: "Get a free estimate", short: "Free estimate" };
+}
+
+// Older links to the general form, rewritten when a page is stamped:
+//  - anything carrying ?service= or &area= in the address moves it after the #;
+//  - "get a quote" buttons go to the estimate form, already set to the service.
+// The contact page stays as the simpler option, linked from the menu.
+export function enquiryLinks(html, ctx) {
+  if (ctx.contact || ctx.estimate) return html;
+  return html.replace(/href="\/(contact\.html|damp-proofing\/book-a-survey\/|water-treatment\.html)(?:\?([^"#]*))?(#[a-z-]+)?"/g, (all, page, query, hash) => {
+    if (!query && !(page === "contact.html" && hash === "#quote-form")) return all;
+    const q = new URLSearchParams((query || "").replace(/&amp;/g, "&"));
+    const area = q.get("area") || ctx.area;
+    if (page.startsWith("damp")) return `href="${formLink("damp", { service: q.get("service"), area })}"`;
+    if (page.startsWith("water")) return `href="${formLink("water", { area })}"`;
+    const asked = guessService(q.get("service"));
+    return `href="${formLink("estimate", { service: asked !== "other" ? asked : ctx.service, area })}"`;
+  });
 }
 
 export const phoneLink = (cls = "", label = PHONE.display) =>
@@ -95,7 +139,11 @@ const NAV = [
     ["Areas we cover", "/areas.html"],
     ["Guides and advice", "/guides/"],
   ] },
-  { label: "Contact", href: "/contact.html" },
+  { label: "Contact", href: "/contact.html", items: [
+    ["Contact us", "/contact.html"],
+    ["Free estimate from photos", "/free-estimate/"],
+    ["Book a damp survey", "/damp-proofing/book-a-survey/"],
+  ] },
 ];
 
 const navItem = (n) =>
@@ -112,9 +160,8 @@ ${n.items.map(([label, href]) => `            <a href="${href}">${label}</a>`).j
 // Header
 // ---------------------------------------------------------------------------
 export function header(ctx) {
-  const cta = ctx.damp
-    ? { href: "/damp-proofing/book-a-survey/", label: "Book a damp survey" }
-    : { href: "/contact.html#quote-form", label: "Get a Quote" };
+  const { href, label } = primaryCta(ctx);
+  const cta = { href, label };
   return `  <header>
     <div class="container navbar">
       <a class="brand" href="/"><picture class="pic"><source type="image/webp" srcset="${LOGO_DISPLAY_PATH.replace(/\.jpg$/, ".webp")}"><img src="${LOGO_DISPLAY_PATH}" width="148" height="102" alt="East Yorkshire Renovation logo"></picture><span>East Yorkshire Renovation</span></a>
@@ -212,12 +259,13 @@ ${credentialsColumn()}
         <p><a href="/east-riding.html">East Yorkshire</a></p>
         <p><a href="/areas/north-lincolnshire/">North Lincolnshire</a></p>
         <p><a href="/work.html">Recent work</a></p>
-        <p><a href="/contact.html#quote-form">Request a quote</a></p>
+        <p><a href="/free-estimate/">Free estimate</a></p>
+        <p><a href="/contact.html">Contact us</a></p>
         <p><a href="/privacy.html">Privacy policy</a></p>
         <p><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></p>
       </div>
       <div>
-        <h4>Our other sites</h4>
+        <h4>Also run by David</h4>
 ${SISTER_SITES.map(([name, url]) => `        <p><a href="${url}" rel="noopener">${name}</a></p>`).join("\n")}
       </div>
     </div>
@@ -293,7 +341,7 @@ export function reviews({ heading = "What customers say.", service } = {}) {
   }
   const cards = list.slice(0, 3).map((r) => `          <figure class="review card">
             <blockquote>${esc(r.text)}</blockquote>
-            <figcaption>${esc(r.name)}, ${esc(r.town)}${r.service ? ` &middot; ${esc(r.service)}` : ""}</figcaption>
+            <figcaption>${[esc(r.name), r.town && esc(r.town), r.service && esc(r.service), r.from && esc(r.from)].filter(Boolean).join(" &middot; ")}</figcaption>
           </figure>`).join("\n");
   return `    <section class="section reviews">
       <div class="container">
@@ -302,7 +350,7 @@ export function reviews({ heading = "What customers say.", service } = {}) {
         <div class="cards">
 ${cards}
         </div>${GOOGLE_PROFILE ? `
-        <p><a href="${GOOGLE_PROFILE}" rel="noopener">Read all our reviews on Google</a></p>` : ""}
+        <p><a href="${GOOGLE_PROFILE}" rel="noopener">Read our reviews on Google</a></p>` : ""}
       </div>
     </section>`;
 }
@@ -414,6 +462,78 @@ ${items.map(([label, href]) => `<li><a href="${href}">${label}</a></li>`).join("
 </ul>`;
 }
 
+// ---------------------------------------------------------------------------
+// Trust line under the opening section: insurance, guarantee, reviews, reply
+// time. Only facts from business.mjs and the published guarantee terms.
+// ---------------------------------------------------------------------------
+export function trust(ctx) {
+  const items = [
+    `<strong>${PUBLIC_LIABILITY.replace("£", "&pound;")}</strong> public liability insurance`,
+    ctx.damp ? `Written guarantees <strong>up to 30 years</strong> on damp work. <a href="/damp-proofing/#guarantee">Terms</a>` : `<strong>Written quote</strong> before any work starts`,
+    `<a href="${GOOGLE_PROFILE}" rel="noopener">Read our reviews on Google</a>`,
+    `Replies <strong>within 3 hours</strong>, Mon&ndash;Fri 8am to 4:30pm`,
+  ];
+  return `    <aside class="trust-strip" aria-label="Insurance, reviews and reply times">
+      <ul class="container">
+${items.map((i) => `        <li>${i}</li>`).join("\n")}
+      </ul>
+    </aside>`;
+}
+// Pages that carry the trust line, placed straight after their first section.
+export const hasTrust = (ctx) => ctx.path === "index.html" || Boolean(ctx.service) || ctx.damp || ctx.contact || ctx.estimate;
+
+// ---------------------------------------------------------------------------
+// Price, scope, real jobs and local pages, on each main service page
+// ---------------------------------------------------------------------------
+export const hasOffer = (ctx) => Object.hasOwn(OFFERS, ctx.path);
+export function offer(ctx) {
+  const o = OFFERS[ctx.path];
+  if (!o) return "";
+  const label = ENQUIRY_SERVICES[o.service].label.toLowerCase();
+  const jobs = PROJECTS.filter((p) => !p.draft && (o.jobs ? o.jobs.includes(p.slug) : p.category === o.projects)).slice(0, 4);
+  const photos = ENQUIRY_SERVICES[o.service].photos;
+  const cta = primaryCta(ctx);
+  return `    <section class="section" id="price-and-scope">
+      <div class="container">
+        <p class="kicker">Price and scope</p>
+        <h2 class="section-title">What it costs, and what to check in a quote.</h2>
+        <div class="split">
+          <div>
+            <p class="offer-price">${o.price}</p>
+            <p>${o.priceNote}</p>
+            ${o.own ? "" : `<p class="form-note">Guide figures are for the wider UK market. They aren&rsquo;t a quotation from us.</p>`}
+            <p>${photos ? "Send three to five photos and a person here will look at them and reply with an initial view and price range. We confirm the price in writing after a site visit." : "We confirm the price in writing after a site visit."}</p>
+            <div class="button-group">
+              <a class="btn primary" href="${cta.href}">${photos ? "Send photos for a free estimate" : cta.label}</a>
+              <a class="btn secondary" href="${WHATSAPP}" data-contact="whatsapp">WhatsApp us</a>
+            </div>
+          </div>
+          <div>
+            <h3>Look for these in your written quote</h3>
+            <p>They vary from job to job, so ours will say whether each one is included.</p>
+            <ul class="tick-list">
+${o.check.map((c) => `              <li>${c}</li>`).join("\n")}
+            </ul>
+          </div>
+        </div>${jobs.length || o.local.length ? `
+        <div class="split offer-links">${jobs.length ? `
+          <div>
+            <h3>Jobs we&rsquo;ve done</h3>
+            <ul>
+${jobs.map((p) => `              <li><a href="/projects/${p.category}/${p.slug}/">${p.title}</a></li>`).join("\n")}
+            </ul>
+          </div>` : ""}${o.local.length ? `
+          <div>
+            <h3>${label[0].toUpperCase()}${label.slice(1)} by area</h3>
+            <ul>
+${o.local.map(([l, h]) => `              <li><a href="${h}">${l}</a></li>`).join("\n")}
+            </ul>
+          </div>` : ""}
+        </div>` : ""}
+      </div>
+    </section>`;
+}
+
 // All blocks for a page, already wrapped in their markers.
 export function blocksFor(path, canonical) {
   const ctx = pageContext(path);
@@ -428,5 +548,7 @@ export function blocksFor(path, canonical) {
     "area-links": wrap("area-links", areaLinks(ctx)),
     "area-list": wrap("area-list", areaList()),
     "town-services": wrap("town-services", townServices(ctx)),
+    trust: wrap("trust", trust(ctx)),
+    offer: wrap("offer", offer(ctx)),
   };
 }

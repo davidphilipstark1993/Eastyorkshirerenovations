@@ -1654,3 +1654,111 @@ html {
 .area-table th, .area-table td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12); vertical-align: top; }
 .area-table thead th { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .hero-photo figcaption { font-size: 0.85rem; margin-top: 0.4rem; opacity: 0.8; }
+
+/* Trust line under the opening section */
+.trust-strip {
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+.trust-strip ul {
+  display: grid;
+  gap: 0.35rem 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  list-style: none;
+  margin-block: 0;
+  padding-block: 0.9rem;
+}
+
+.trust-strip li {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.trust-strip a {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+/* Price and scope block on service pages */
+.offer-price {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.offer-links {
+  margin-top: 1.5rem;
+}
+
+.offer-links a,
+.pathway a:not(.btn) {
+  text-decoration: underline;
+}
+
+/* Estimate form */
+.estimate-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.estimate-grid > * {
+  min-width: 0;
+}
+
+@media (min-width: 900px) {
+  .estimate-grid {
+    grid-template-columns: 5fr 6fr;
+    align-items: start;
+  }
+}
+
+.photo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0.75rem 0;
+  padding: 0;
+}
+
+.photo-list img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.photo-list button {
+  background: none;
+  color: var(--accent);
+  padding: 0.5rem 0;
+  text-decoration: underline;
+  width: 100%;
+}
+
+.photo-message {
+  flex-basis: 100%;
+}
+
+.form-message {
+  background: var(--soft-grey);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1rem;
+}
+
+.form-good {
+  border-color: #2e6b3f;
+}
+
+.form-bad {
+  border-color: #a32020;
+}
+
+form button[disabled] {
+  cursor: wait;
+  opacity: 0.7;
+}

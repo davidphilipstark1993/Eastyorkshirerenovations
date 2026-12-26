@@ -84,11 +84,18 @@
             <a href="/guides/">Guides and advice</a>
           </div>
         </div>
-        <a href="/contact.html">Contact</a>
+        <div class="nav-dropdown">
+          <a href="/contact.html" class="nav-dropdown-toggle">Contact</a>
+          <div class="nav-dropdown-menu">
+            <a href="/contact.html">Contact us</a>
+            <a href="/free-estimate/">Free estimate from photos</a>
+            <a href="/damp-proofing/book-a-survey/">Book a damp survey</a>
+          </div>
+        </div>
       </nav>
       <div class="navbar-actions">
         <a class="nav-phone" href="tel:+447498951487" data-contact="phone"><span class="nav-phone-label">Call</span>07498 951487</a>
-        <a href="/contact.html#quote-form" class="nav-cta">Get a Quote</a>
+        <a href="#water-assessment-form" class="nav-cta">Free water assessment</a>
         <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation"><span class="nav-toggle-icon"></span>Menu</button>
       </div>
     </div>
@@ -123,6 +130,16 @@
         </div>
       </div>
     </section>
+<!-- site:trust -->
+    <aside class="trust-strip" aria-label="Insurance, reviews and reply times">
+      <ul class="container">
+        <li><strong>&pound;2,000,000</strong> public liability insurance</li>
+        <li><strong>Written quote</strong> before any work starts</li>
+        <li><a href="https://g.page/r/CTjuKFcYU2taECE" rel="noopener">Read our reviews on Google</a></li>
+        <li>Replies <strong>within 3 hours</strong>, Mon&ndash;Fri 8am to 4:30pm</li>
+      </ul>
+    </aside>
+<!-- /site:trust -->
 
     <section class="section" style="padding-top:0;">
       <div class="container">
@@ -140,6 +157,36 @@
         <p>We hear about this regularly from homeowners in Hull, Beverley, Cottingham, Hessle, Willerby, Hedon and the surrounding East Yorkshire villages. Exact hardness varies by water supply and postcode, so rather than quote a single figure for the whole region, we test your actual water as part of a free home assessment and explain what it means for your home.</p>
       </div>
     </section>
+<!-- site:offer -->
+    <section class="section" id="price-and-scope">
+      <div class="container">
+        <p class="kicker">Price and scope</p>
+        <h2 class="section-title">What it costs, and what to check in a quote.</h2>
+        <div class="split">
+          <div>
+            <p class="offer-price">Launch prices run from &pound;1,795 to &pound;4,495, depending on the package.</p>
+            <p>The home water assessment is free, and we confirm the price after it.</p>
+            
+            <p>We confirm the price in writing after a site visit.</p>
+            <div class="button-group">
+              <a class="btn primary" href="#water-assessment-form">Free water assessment</a>
+              <a class="btn secondary" href="https://wa.me/447498951487" data-contact="whatsapp">WhatsApp us</a>
+            </div>
+          </div>
+          <div>
+            <h3>Look for these in your written quote</h3>
+            <p>They vary from job to job, so ours will say whether each one is included.</p>
+            <ul class="tick-list">
+              <li>A new drain connection or outside overflow</li>
+              <li>Changes to old pipework or the stop tap</li>
+              <li>A separate unsoftened tap for drinking water</li>
+              <li>Salt, filters and servicing after installation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- /site:offer -->
 
     <section class="section" id="water-assessment">
       <div class="container split">
@@ -161,7 +208,7 @@
         </div>
         <div class="card">
           <h3>Tell us about your home</h3>
-          <div id="form-success" class="card" style="display:none; margin-bottom: 1rem;">Thank you - we've received your enquiry. We'll contact you using your preferred method below to arrange your free home water assessment. If it's easier in the meantime, you're welcome to email us directly at <a href="mailto:info@eastyorkshirerenovation.com">info@eastyorkshirerenovation.com</a>.</div>
+          <div id="form-success" class="form-message form-good" role="status" tabindex="-1" hidden>Thank you - we've received your enquiry. We'll contact you using your preferred method below to arrange your free home water assessment. If it's easier in the meantime, you're welcome to email us directly at <a href="mailto:info@eastyorkshirerenovation.com">info@eastyorkshirerenovation.com</a>.</div>
           <form id="water-assessment-form" action="/api/water-assessment" method="post">
             <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
             <input type="hidden" name="packageInterest" id="package-interest-field" value="">
@@ -679,18 +726,15 @@
         <p><a href="/east-riding.html">East Yorkshire</a></p>
         <p><a href="/areas/north-lincolnshire/">North Lincolnshire</a></p>
         <p><a href="/work.html">Recent work</a></p>
-        <p><a href="/contact.html#quote-form">Request a quote</a></p>
+        <p><a href="/free-estimate/">Free estimate</a></p>
+        <p><a href="/contact.html">Contact us</a></p>
         <p><a href="/privacy.html">Privacy policy</a></p>
         <p><a href="/privacy.html#cookies" data-cookie-settings>Cookie settings</a></p>
       </div>
       <div>
-        <h4>Our other sites</h4>
-        <p><a href="https://listentruecrime.com" rel="noopener">Listen True Crime</a></p>
-        <p><a href="https://softplaynearme.co.uk" rel="noopener">Soft Play Near Me</a></p>
-        <p><a href="https://hulltrades.co.uk" rel="noopener">Hull Trades</a></p>
-        <p><a href="https://cleanershull.co.uk" rel="noopener">Cleaners Hull</a></p>
-        <p><a href="https://aifounderfiles.com" rel="noopener">AI Founder Files</a></p>
-        <p><a href="https://thesovastudio.com" rel="noopener">The Sova Studio</a></p>
+        <h4>Also run by David</h4>
+        <p><a href="https://hulltrades.co.uk" rel="noopener">Hull Trades: local tradespeople directory</a></p>
+        <p><a href="https://cleanershull.co.uk" rel="noopener">Cleaners Hull: end of tenancy and commercial cleaning</a></p>
       </div>
     </div>
   </footer>

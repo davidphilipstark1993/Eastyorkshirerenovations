@@ -6,7 +6,7 @@
 //
 // Also sends conversion events once consent is given:
 //  - Lead (Meta) + generate_lead (GA4) when a form redirects back with
-//    ?submitted=1, labelled general / damp / water
+//    ?submitted=1, labelled general / damp / water / estimate
 //  - Contact (Meta) + contact (GA4) on phone, WhatsApp and email link clicks
 //  - cta_click (GA4 only) on quote and survey-booking buttons: intent, not a lead
 //  - generate_lead carries form_type and landing_page (no personal data)
@@ -84,6 +84,7 @@
     var p = location.pathname;
     if (p.indexOf("/damp-proofing/book-a-survey") === 0) return "damp";
     if (p.indexOf("/water-treatment") === 0) return "water";
+    if (p.indexOf("/free-estimate") === 0) return "estimate";
     return "general";
   }
 
@@ -126,9 +127,10 @@
   // reported as cta_click and never as generate_lead, which only fires after
   // a form has actually been submitted (?submitted=1 above).
   document.addEventListener("click", function (e) {
-    var cta = e.target.closest && e.target.closest('a[href*="#quote-form"], a[href^="/damp-proofing/book-a-survey/"], a[href^="/contact.html"]');
+    var cta = e.target.closest && e.target.closest('a[href*="#quote-form"], a[href*="#estimate-form"], a[href^="/free-estimate/"], a[href*="#damp-enquiry-form"], a[href^="/damp-proofing/book-a-survey/"], a[href*="#water-assessment-form"], a[href^="/contact.html"]');
     if (!cta || !loaded) return;
-    var target = cta.getAttribute("href").indexOf("book-a-survey") !== -1 ? "damp_survey_booking" : "quote_form";
+    var href = cta.getAttribute("href");
+    var target = /book-a-survey|damp-enquiry/.test(href) ? "damp_survey_booking" : /water-assessment/.test(href) ? "water_assessment" : /estimate/.test(href) ? "estimate_form" : "quote_form";
     window.gtag("event", "cta_click", { cta_target: target, cta_page: location.pathname });
   });
 

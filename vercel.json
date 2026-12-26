@@ -732,6 +732,16 @@
       "permanent": true
     },
     {
+      "source": "/admin",
+      "destination": "/admin/",
+      "permanent": true
+    },
+    {
+      "source": "/admin/index.html",
+      "destination": "/admin/",
+      "permanent": true
+    },
+    {
       "source": "/conservatory-transformations",
       "destination": "/conservatory-transformations/",
       "permanent": true
@@ -919,6 +929,16 @@
     {
       "source": "/damp-proofing/scunthorpe/index.html",
       "destination": "/damp-proofing/scunthorpe/",
+      "permanent": true
+    },
+    {
+      "source": "/free-estimate",
+      "destination": "/free-estimate/",
+      "permanent": true
+    },
+    {
+      "source": "/free-estimate/index.html",
+      "destination": "/free-estimate/",
       "permanent": true
     },
     {
@@ -4494,6 +4514,58 @@
           "value": "public, max-age=2592000, stale-while-revalidate=86400"
         }
       ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/daily",
+      "schedule": "30 6 * * *"
     }
   ]
 }

@@ -48,7 +48,7 @@ These are items only the owner can answer or do. Nothing here has been guessed o
 
 | ID | Item | Blocks |
 |---|---|---|
-| O1 | **"Send 3–5 photos and get a free AI concept visual and initial estimate"** (garage and conservatory). Is this offer real and something you'll fulfil? If yes, the upload form can be built: size-limited, image-only, stored privately, deleted after a set period, and labelled "illustrative concept, not a drawing or specification". It is **not built** until you confirm, because it needs file storage (e.g. Vercel Blob) and a retention period you're happy with | Conversion |
+| O1 | **Done 26 Dec 2026: `/free-estimate/`, photos stored privately, deleted 12 months after last contact.** Previously: **"Send 3–5 photos and get a free AI concept visual and initial estimate"** (garage and conservatory). Is this offer real and something you'll fulfil? If yes, the upload form can be built: size-limited, image-only, stored privately, deleted after a set period, and labelled "illustrative concept, not a drawing or specification". It is **not built** until you confirm, because it needs file storage (e.g. Vercel Blob) and a retention period you're happy with | Conversion |
 | O2 | GA4: mark `generate_lead` as a key event, and register `form_type`, `landing_page`, `cta_target` and `cta_page` as event-scoped custom dimensions (Admin → Custom definitions) | Reporting |
 | O3 | Google Business Profile: carry out `GOOGLE-BUSINESS-PROFILE-PLAN.md`, or give access so it can be audited | Local |
 | O4 | Directory decisions: Checkatrade, TrustATrader and MyBuilder are paid or pay-per-lead (`SEO-BACKLINK-STRATEGY.md` tier 1) | Local |

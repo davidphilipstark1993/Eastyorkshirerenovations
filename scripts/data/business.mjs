@@ -20,14 +20,12 @@ export const WHATSAPP = "https://wa.me/447498951487";
 export const GOOGLE_PROFILE = "https://g.page/r/CTjuKFcYU2taECE";
 export const GOOGLE_REVIEW_LINK = "https://g.page/r/CTjuKFcYU2taECE/review";
 
-// Daveo's other sites, linked from the footer (24 Dec 2026).
+// The owner's other businesses that are useful to renovation customers, shown
+// in the footer under a heading that says who runs them. His unrelated sites
+// were removed on 26 Dec 2026: they did nothing for these visitors.
 export const SISTER_SITES = [
-  ["Listen True Crime", "https://listentruecrime.com"],
-  ["Soft Play Near Me", "https://softplaynearme.co.uk"],
-  ["Hull Trades", "https://hulltrades.co.uk"],
-  ["Cleaners Hull", "https://cleanershull.co.uk"],
-  ["AI Founder Files", "https://aifounderfiles.com"],
-  ["The Sova Studio", "https://thesovastudio.com"],
+  ["Hull Trades: local tradespeople directory", "https://hulltrades.co.uk"],
+  ["Cleaners Hull: end of tenancy and commercial cleaning", "https://cleanershull.co.uk"],
 ];
 
 export const SOCIAL_PROFILES = [
@@ -58,9 +56,12 @@ export const COMPANY = {
   established: "2025",
 };
 
-// Real customer reviews only: { text, name, town, service }. The reviews
+// Real customer reviews only: { text, name, town?, service?, from? }. The reviews
 // block renders nowhere until this list has at least one entry.
 // TODO(owner): add genuine reviews (ideally ones also visible on Google).
-export const REVIEWS = [];
+export const REVIEWS = [
+  // Copied from the Google profile on 26 Dec 2026 (surname shortened).
+  { text: "Very reliable and professional. Did the work to a high standard. Will definitely use again", name: "Abby B.", from: "Google review, December 2026" },
+];
 
 export const sameAs = () => [GOOGLE_PROFILE, ...SOCIAL_PROFILES].filter(Boolean);

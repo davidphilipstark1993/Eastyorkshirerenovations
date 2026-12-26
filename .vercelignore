@@ -2,6 +2,7 @@
 # Vercel serves every file in the repo, so anything here would be public.
 /docs
 /scripts
+/tests
 /node_modules
 **/README.md
 .DS_Store

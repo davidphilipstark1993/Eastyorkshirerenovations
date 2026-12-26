@@ -9,7 +9,7 @@ import { SITE, EMAIL, ADDRESS_LINE } from "./lib/constants.mjs";
 import { COMPANY } from "./data/business.mjs";
 
 const DRAFT = false;
-const UPDATED = "9 October 2026";
+const UPDATED = "26 December 2026";
 
 const controller = COMPANY.legalName
   ? `${COMPANY.legalName}${COMPANY.companyNumber ? ` (company number ${COMPANY.companyNumber})` : ""}, trading as East Yorkshire Renovation`
@@ -39,20 +39,23 @@ ${DRAFT ? `
         <p>For any privacy question or request, email <a href="mailto:${EMAIL}">${EMAIL}</a>.</p>
 
         <h2>Information you send us through our forms</h2>
-        <p>We have three enquiry forms. Each one asks only for what we need to reply and quote:</p>
+        <p>We have four enquiry forms. Each one asks only for what we need to reply and quote:</p>
         <ul>
           <li><strong>General quote form</strong> (contact page): name, phone number, email address, postcode and your message.</li>
-          <li><strong>Damp enquiry form</strong> (book a damp survey): the service you want a quote for, name, phone number, email address, the property&rsquo;s postcode, whether you are a homeowner, buyer, landlord or other, and your description of the problem.</li>
-          <li><strong>Water assessment form</strong> (water treatment page): name, phone number, email address, postcode, property type, household size, number of bathrooms, what you are interested in, how you prefer to be contacted and any message. If you arrived from an online advert, the form also records the advert&rsquo;s campaign details and the page you landed on, so we know which adverts bring enquiries.</li>
+          <li><strong>Damp enquiry form</strong> (book a damp survey): the service you want a quote for, name, phone number, email address, the property&rsquo;s postcode, whether you are a homeowner, buyer, landlord or other, a preferred day if you give one, and your description of the problem.</li>
+          <li><strong>Free estimate form</strong>: the type of work, name, phone number or email address, how you&rsquo;d like us to reply, the property&rsquo;s postcode, your description, rough budget and timescale, and up to five photos if you choose to send them. Location data is removed from photos before they are saved.</li>
+          <li><strong>Water assessment form</strong> (water treatment page): name, phone number, email address, postcode, property type, household size, number of bathrooms, what you are interested in, how you prefer to be contacted and any message. </li>
         </ul>
+        <p>Each form also records how you reached us: the first page you visited, the website or advert that sent you, and the service and area page you were reading. This tells us which pages bring enquiries. It&rsquo;s kept in your browser only while the tab is open, and is sent to us only if you send a form.</p>
+        <p>If you call, email or message us on WhatsApp, we may add your name, contact details and what you asked for to the same enquiry list.</p>
+        <p>If you give an email address, we send you one message to confirm we have your enquiry.</p>
         <p>We use this information to reply to your enquiry, arrange a visit or survey, and prepare a quote. The lawful basis is taking steps at your request before entering into a contract, and our legitimate interest in responding to people who contact us. If you become a customer, we keep the information needed to carry out the work, invoice it and honour any guarantee.</p>
         <p>We do not sell your information or use it for unrelated marketing.</p>
 
         <h2>Who handles it for us</h2>
         <ul>
           <li><strong>Twilio SendGrid</strong> delivers each form submission to our email inbox.</li>
-          <li><strong>Vercel</strong> hosts this website and processes the form submission on its way to SendGrid. Like any web host, it keeps short-lived technical logs, which include IP addresses.</li>
-          <li><strong>Google Fonts</strong> supplies the website&rsquo;s fonts, so your browser contacts Google&rsquo;s servers, sharing your IP address, when a page loads.</li>
+          <li><strong>Vercel</strong> hosts this website and processes the form submission. It also stores our enquiry list and any photos in private storage in London that only we can open. Like any web host, it keeps short-lived technical logs, which include IP addresses.</li>
         </ul>
         <p>Some of these companies are based in, or use servers in, the United States. They are required to protect the information under UK data protection law, for example through the UK&ndash;US data bridge or approved contract clauses.</p>
 
@@ -68,7 +71,7 @@ ${DRAFT ? `
 
         <h2>How long we keep it</h2>
         <ul>
-          <li><strong>Enquiries that don&rsquo;t go ahead:</strong> deleted 12 months after our last contact with you.</li>
+          <li><strong>Enquiries that don&rsquo;t go ahead, including photos:</strong> your details are deleted 12 months after our last contact with you. We keep only figures that don&rsquo;t identify you, such as the type of work and the month. Ask us and we&rsquo;ll delete them sooner.</li>
           <li><strong>Customer records</strong> (quotes, invoices, survey reports, photos of the work): kept for 6 years after the job finishes, for accounts and tax, or for the length of any guarantee on the work if that is longer.</li>
           <li><strong>Analytics and advertising data</strong> is held by Google and Meta under their own retention settings.</li>
         </ul>

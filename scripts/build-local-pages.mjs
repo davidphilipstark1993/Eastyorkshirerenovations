@@ -407,7 +407,7 @@ function hero({ kicker, h1, intro, primary, ctx, svc, extra = "" }) {
           <p class="contact-phone">Call <a href="tel:${PHONE.tel}" data-contact="phone">${PHONE.display}</a> or <a href="${WHATSAPP}" data-contact="whatsapp">message us on WhatsApp</a></p>
           <div class="button-group">
             <a class="btn primary" href="${primary.href}">${primary.label}</a>
-            <a class="btn secondary" href="/projects/">See our case studies</a>
+            ${svc?.key === "loft-conversions" ? `<a class="btn secondary" href="/projects/full-house-renovations/loft-room-renovation/">See a loft we converted</a>` : `<a class="btn secondary" href="/projects/">See our case studies</a>`}
           </div>${extra}
         </div>${heroImage(svc, ctx)}
       </div>
