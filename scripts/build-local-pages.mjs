@@ -21,6 +21,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync
 import { SITE, EMAIL } from "./lib/constants.mjs";
 import { PHONE, WHATSAPP, PUBLIC_LIABILITY } from "./data/business.mjs";
 import { page } from "./lib/layout.mjs";
+import { priceLabel } from "./lib/project-template.mjs";
 import { TOWNS } from "./lib/site.mjs";
 import { SERVICES, SERVICE_BY_KEY, HUB_ONLY_SERVICES, projectLink } from "./data/local-services.mjs";
 import { projects as allProjects } from "./data/projects.mjs";
@@ -377,7 +378,7 @@ function topType(ctx) {
 
 function caseStudyCard(np, ctx, heading) {
   const p = np.p;
-  const bits = [p.priceBand ? `Price band: ${p.priceBand}` : "", p.duration ? `Time on site: ${p.duration}` : ""].filter(Boolean).join(" &middot; ");
+  const bits = [p.priceBand ? `${priceLabel(p.priceBand)}: ${p.priceBand}` : "", p.duration ? `Time on site: ${p.duration}` : ""].filter(Boolean).join(" &middot; ");
   return `        <article class="card case-study">
           <h3><a href="${p.url}">${esc(p.heading || p.title)}</a></h3>
           <p>${esc(p.summary)}</p>

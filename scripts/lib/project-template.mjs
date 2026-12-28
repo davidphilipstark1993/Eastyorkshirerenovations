@@ -10,6 +10,9 @@ function pictureTag({ src, alt }, { width = 600, height = 400, loading = "lazy" 
 }
 
 
+// "£8,000–£12,000" is a band; "around £65,000" is one figure.
+export const priceLabel = (price) => (/[–-]/.test(price) ? "Price band" : "Price");
+
 // A project page, in this order: problem, what we found, work carried
 // out, result, location/duration/price band, photos, customer quote,
 // related services. Any detail that hasn't been supplied is left out of the
@@ -34,7 +37,7 @@ export function projectPage(project) {
   const facts = [
     project.location ? ["Location", project.locationLink ? `<a href="${project.locationLink.href}">${project.locationLink.label}</a>` : project.location] : null,
     project.duration ? ["Time on site", project.duration] : null,
-    project.priceBand ? ["Price band", project.priceBand] : null,
+    project.priceBand ? [priceLabel(project.priceBand), project.priceBand] : null,
     ["Service", `<a href="${project.service.href}">${project.service.label}</a>`],
   ].filter(Boolean);
 
