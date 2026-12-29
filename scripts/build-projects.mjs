@@ -97,15 +97,17 @@ const SHARE_IMAGES = {
   "garage-conversions": "/assets/img/og/garage-conversions.jpg",
 };
 
-function projectCard(p) {
-  const img = p.heroImage || p.images.after[0] || p.images.during[0] || p.images.before[0];
+const projectPhoto = (p) => p.heroImage || p.images.after[0] || p.images.during[0] || p.images.before[0];
+
+function projectCard(p, text = "workCompleted") {
+  const img = projectPhoto(p);
   const picture = img
     ? `<picture>${existsSync(`.${img.src}.webp`) ? `<source srcset="${img.src}.webp" type="image/webp">` : ""}<img src="${img.src}.jpg" width="600" height="400" alt="${img.alt}" loading="lazy"></picture>`
     : "";
   return `          <article class="card case-study">
             ${picture}
             <h3><a href="/projects/${p.category}/${p.slug}/">${p.title}</a></h3>
-${p.location ? `            <p><strong>Location:</strong> ${p.location}</p>\n` : ""}            <p><strong>Scope:</strong> ${p.workCompleted}</p>
+${p.location ? `            <p><strong>Location:</strong> ${p.location}</p>\n` : ""}            <p>${text === "summary" ? p.summary : `<strong>Scope:</strong> ${p[text]}`}</p>
           </article>`;
 }
 
@@ -121,7 +123,7 @@ function writeCategoryPage(categorySlug) {
         <p class="kicker">Completed projects</p>
         <h2 class="section-title">${category.label} we've completed.</h2>
         <div class="cards">
-${categoryProjects.map(projectCard).join("\n")}
+${categoryProjects.map((p) => projectCard(p)).join("\n")}
         </div>
       </div>
     </section>
@@ -192,16 +194,15 @@ ${mainSection}
 }
 
 function writeHub() {
-  const priorityCards = PRIORITY_CATEGORIES.map((slug) => {
-    const c = CATEGORIES[slug];
+  // Every card here has a real job photo. Case studies still waiting for
+  // photos are linked by name underneath instead of getting an empty card.
+  const withPhotos = projects.filter(projectPhoto);
+  const withoutPhotos = projects.filter((p) => !projectPhoto(p));
+  const cards = withPhotos.map((p) => projectCard(p, "summary")).join("\n");
+  const typeLinks = [...PRIORITY_CATEGORIES, ...OTHER_CATEGORIES].map((slug) => {
     const count = projects.filter((p) => p.category === slug).length;
-    return `          <article class="card">
-            <h3><a href="/projects/${slug}/">${c.label}</a></h3>
-            <p>${count > 0 ? `${count} completed project${count > 1 ? "s" : ""} published so far.` : "Library being built &mdash; real projects published as they're completed."}</p>
-          </article>`;
-  }).join("\n");
-
-  const recentCards = projects.slice(0, 4).map(projectCard).join("\n");
+    return `<li><a href="/projects/${slug}/">${CATEGORIES[slug].label}</a>${count ? ` (${count})` : ""}</li>`;
+  }).join("\n          ");
 
   const body = `${heroTextOnly({
     kicker: "Projects",
@@ -211,22 +212,26 @@ function writeHub() {
   })}
     <section class="section">
       <div class="container">
-        <p class="kicker">Specialist projects</p>
-        <h2 class="section-title">Browse by project type.</h2>
+        <p class="kicker">Our case studies</p>
+        <h2 class="section-title">Real jobs, with photos from each one.</h2>
         <div class="cards">
-${priorityCards}
-        </div>
+${cards}
+        </div>${withoutPhotos.length ? `
+        <h3>Written up, photos to follow</h3>
+        <ul>
+          ${withoutPhotos.map((p) => `<li><a href="/projects/${p.category}/${p.slug}/">${p.title}</a></li>`).join("\n          ")}
+        </ul>` : ""}
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <p class="kicker">Recently completed</p>
-        <h2 class="section-title">Kitchen, bathroom &amp; renovation projects.</h2>
-        <div class="cards">
-${recentCards}
-        </div>
-        <p>See all our <a href="/work.html">recent work</a>, or browse by service: <a href="/projects/kitchens/">kitchens</a>, <a href="/projects/bathrooms/">bathrooms</a>, <a href="/projects/full-house-renovations/">full house renovations</a>, <a href="/projects/damp-proofing/">damp proofing</a>.</p>
+        <p class="kicker">By type</p>
+        <h2 class="section-title">Browse by project type.</h2>
+        <ul>
+          ${typeLinks}
+        </ul>
+        <p>You can also see our <a href="/work.html">recent work</a> page.</p>
       </div>
     </section>
 
@@ -258,7 +263,7 @@ ${recentCards}
         { name: "Home", item: `${SITE}/` },
         { name: "Projects" },
       ],
-      extraLd: [itemListData(PRIORITY_CATEGORIES.map((slug) => ({ name: CATEGORIES[slug].label, url: `${SITE}/projects/${slug}/` })))],
+      extraLd: [itemListData(withPhotos.map((p) => ({ name: p.title, url: `${SITE}/projects/${p.category}/${p.slug}/` })))],
     })
   );
   console.log("wrote projects/index.html");
