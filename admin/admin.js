@@ -1,6 +1,6 @@
 // The enquiry dashboard. All customer text is put on the page with
 // textContent (never as HTML), and nothing is kept in the browser.
-import { setup, quotesTab, settingsTab, openQuote, createFromLead, quotesForLead, quoteTag, invoicesTab, openInvoice, invoicesForLead, invoiceTag } from "./docs.js";
+import { setup, quotesTab, settingsTab, openQuote, createFromLead, quotesForLead, quoteTag, invoicesTab, openInvoice, invoicesForLead, invoiceTag, contractsTab } from "./docs.js";
 const $ = (id) => document.getElementById(id);
 const app = $("app"), panel = $("panel");
 let state = null;
@@ -200,6 +200,7 @@ function render() {
   if (tab === "quotes") return app.replaceChildren(...quotesTab().filter(Boolean));
   if (tab === "settings") return app.replaceChildren(...settingsTab());
   if (tab === "invoices") return app.replaceChildren(...invoicesTab().filter(Boolean));
+  if (tab === "contracts") return app.replaceChildren(...contractsTab());
   app.replaceChildren(h("div.two", targetSection(r), weeksSection(r)), h("div.two", attentionSection(r), moneySection(r)), periodsSection(r), listSection(), ...breakdowns(r));
 }
 

@@ -8,7 +8,9 @@ import { allLeads, getLead, changeLead, removeLead, applyEdits, buildLead, saveL
 import { SERVICES } from "./_lib/services.js";
 import { buildReport } from "./_lib/metrics.js";
 import { mailOwner, mailReady, SITE } from "./_lib/mail.js";
-import { docsData, docAction, pdfFor, backup, DocError, SettingsError } from "./_lib/admin-docs.js";
+import { docsData, docAction, pdfFor, backup, DocError, SettingsError, contractSummaryFor, readPdf, uploadPdf } from "./_lib/admin-docs.js";
+import { readRaw } from "./_lib/form.js";
+import { MAX_PDF } from "./_lib/contracts.js";
 
 const LOGIN = "auth/login.json";
 export const REPORT_KEY = "auth/report-key.json";
@@ -76,6 +78,21 @@ export default async function handler(req, res) {
         res.setHeader("Content-Disposition", `inline; filename="${got.number}.pdf"`);
         return res.status(200).send(got.pdf);
       }
+      if (action === "contract-summary") {
+        const got = await contractSummaryFor(query.get("id") || "");
+        if (!got) return res.status(404).end();
+        res.setHeader("Content-Type", "application/pdf");
+        res.setHeader("Content-Disposition", `inline; filename="${got.number}-particulars.pdf"`);
+        return res.status(200).send(got.pdf);
+      }
+      if (action === "contract-file") {
+        const f = await readPdf(query.get("id") || "");
+        if (!f) return res.status(404).end();
+        res.setHeader("Content-Type", "application/pdf");
+        res.setHeader("X-Content-Type-Options", "nosniff");
+        res.setHeader("Content-Disposition", `attachment; filename="${query.get("id")}.pdf"`);
+        return res.status(200).send(f.body);
+      }
       if (action === "backup") {
         res.setHeader("Content-Type", "application/json; charset=utf-8");
         res.setHeader("Content-Disposition", `attachment; filename="eyr-backup-${new Date().toISOString().slice(0, 10)}.json"`);
@@ -100,6 +117,12 @@ export default async function handler(req, res) {
 
     if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
     if (!sameOrigin(req)) return res.status(403).json({ error: "Request refused." });
+    if ((req.headers["content-type"] || "").startsWith("application/pdf")) {
+      if (!isOwner(req)) return res.status(401).json({ error: "Please sign in." });
+      const buf = await readRaw(req, MAX_PDF);
+      if (!buf) return res.status(413).json({ error: "PDFs must be under 4MB." });
+      return res.status(200).json(await uploadPdf(buf, req.headers));
+    }
     const body = await readBody(req);
 
     if (body.action === "link") {

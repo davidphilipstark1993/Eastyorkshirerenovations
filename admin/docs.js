@@ -167,7 +167,9 @@ export function openQuote(q) {
     q.status === "accepted" ? h("div", h("h3", "Invoice this job"), h("div.actions",
       h("button.quiet", "Invoice the full amount", { type: "button", onclick: () => makeInvoice({ quoteId: q.id }) }),
       q.stages.map((st, i) => h("button.quiet", `Invoice: ${st.label} (${st.percent}%)`, { type: "button", onclick: () => makeInvoice({ quoteId: q.id, stage: i }) }))),
-      invoicesFor((x) => x.quoteId === q.id)) : null,
+      invoicesFor((x) => x.quoteId === q.id),
+      h("h3", "Contract"), h("div.actions", h("button.quiet", "Create a contract record", { type: "button", onclick: () => makeContract({ quoteId: q.id }) })),
+      contractsFor((x) => x.quoteId === q.id)) : null,
     q.declined ? h("p.said", `Declined on ${when(q.declined.at)}${q.declined.reason ? `: ${q.declined.reason}` : ""}`) : null,
     q.status !== "draft" ? h("div.actions",
       act(q.followUps.paused ? "Restart follow-ups" : "Pause follow-ups", "quote-edit", { edits: { paused: !q.followUps.paused } }),
@@ -309,6 +311,85 @@ export function openInvoice(inv) {
     h("h3", "Views"), inv.views.length ? h("ul.plain", inv.views.map((v) => h("li", `${when(v.at)}: ${v.via === "page" ? "opened the invoice page" : "email loaded (may be automatic)"}, ${v.device}`))) : h("p.small", "Not opened yet."),
     h("h3", "History"), h("ul.plain.log", [...inv.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))),
     draft ? h("button.danger", "Delete this draft", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Delete for good?"; return; } try { await ctx.api("invoice-delete", { id: inv.id }); panel.close(); ctx.tell("Draft deleted."); ctx.load(); } catch (er) { fail(er.message); } } }) : null,
+  ].flat(3).filter(Boolean));
+  if (!panel.open) panel.showModal();
+  panel.scrollTop = 0;
+}
+
+// --- Contracts ------------------------------------------------------------------
+const contractsFor = (f) => { const list = ctx.state.docs.contracts.filter(f); return list.length ? h("ul.plain", list.map((c) => h("li", h("button.link", `${c.number}, ${ctx.state.docs.contractStatuses[c.status]}`, { type: "button", onclick: () => openContract(c) })))) : null; };
+async function makeContract(data) {
+  try { const { contract } = await ctx.api("contract-create", data); await ctx.load(); openContract(contract); }
+  catch (e) { ctx.tell(e.message, true); }
+}
+async function uploadPdf(file, headers) {
+  if (!file) throw new Error("Choose a PDF file first.");
+  if (file.size > 4 * 1024 * 1024) throw new Error("PDFs must be under 4MB.");
+  const res = await fetch("/api/admin", { method: "POST", headers: { "Content-Type": "application/pdf", ...headers }, body: file });
+  const reply = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(reply.error || "The upload didn't work.");
+  return reply;
+}
+
+export function contractsTab() {
+  const { docs } = ctx.state;
+  const file = h("input", { type: "file", accept: "application/pdf,.pdf", required: true });
+  const title = h("input", { name: "title", required: true, placeholder: "e.g. JCT Minor Works Building Contract 2024" });
+  const form = h("select", Object.entries(docs.contractForms).map(([k, v]) => h("option", v, { value: k })));
+  const rows = docs.contracts.map((c) => h("tr",
+    h("td", h("button.link", `${c.number} ${c.employer.name}`, { type: "button", onclick: () => openContract(c) })),
+    h("td.n", c.contractSum === null ? "–" : gbp(c.contractSum)), h("td", h(c.status === "signed" || c.status === "complete" ? "span.tag.good" : c.status === "cancelled" ? "span.tag.bad" : "span.tag", docs.contractStatuses[c.status])),
+    h("td", c.startDate ? day(c.startDate) : "–"), h("td", c.completionDate ? day(c.completionDate) : "–"), h("td", c.signedFileId ? "Uploaded" : "–")));
+  return [
+    h("section", h("h2", "Contract forms library"),
+      h("p.small", "Upload your own purchased JCT contract PDFs (for example Minor Works, Intermediate, or Home Owner/Occupier). JCT wording is copyright, so the site never writes it: it keeps your copies and prepares a summary of each job's details for you to copy into the form."),
+      docs.library.length ? table(["Form", "Type", "Uploaded", ""], docs.library.map((l) => [h("a", l.title, { href: `/api/admin?action=contract-file&id=${l.fileId}` }), docs.contractForms[l.form], day(l.uploadedAt), h("button.link", "Remove", { type: "button", onclick: async () => { try { await ctx.api("library-remove", { libraryId: l.id }); ctx.tell("Removed from the library."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })])) : h("p.small", "No forms uploaded yet."),
+      h("form", h("div.row", h("label", "Name", title), h("label", "Type", form), h("label", "PDF (under 4MB)", file)), h("button.quiet", "Upload to the library", { type: "submit" }),
+        { onsubmit: async (e) => { e.preventDefault(); try { await uploadPdf(file.files[0], { "x-upload": "library", "x-title": encodeURIComponent(title.value), "x-form": form.value }); ctx.tell("Uploaded."); ctx.load(); } catch (er) { ctx.tell(er.message, true); } } })),
+    h("section", h("div.head", h("h2", "Contracts"), h("button", "New contract record", { type: "button", onclick: () => makeContract({ input: { employerName: "New customer" } }) })),
+      h("p.small", "Usually made from an accepted quote (open the quote, then “Create a contract record”), so the customer, works, sum and payment stages are filled in."),
+      docs.contracts.length ? h("div.scroll", h("table", h("thead", h("tr", ["Contract", "Sum", "Status", "Start", "Completion", "Signed copy"].map((t, i) => h(i === 1 ? "th.n" : "th", t, { scope: "col" })))), h("tbody", rows))) : h("p.small", "No contract records yet."),
+      h("p.small", "Signing is recorded here, not done online: get the JCT form signed in person or by your usual method, then upload the signed copy and the date. Online e-signing services such as DocuSign or Adobe Acrobat Sign are paid, and aren't connected.")),
+  ];
+}
+
+export function openContract(c) {
+  const { panel } = ctx;
+  const { docs } = ctx.state;
+  const err = h("p.error.tag.bad", { hidden: true, role: "alert" });
+  const fail = (m) => { err.textContent = m; err.hidden = false; err.scrollIntoView({ block: "center" }); };
+  const sel = (label, name, value, opts) => h("label", label, h("select", { name }, opts.map(([v, t]) => h("option", t, { value: v, selected: v === value }))));
+  const signed = h("input", { type: "file", accept: "application/pdf,.pdf" });
+  const form = h("form",
+    h("div.row", sel("Status", "status", c.status, Object.entries(docs.contractStatuses)), sel("Form of contract", "form", c.form, Object.entries(docs.contractForms)),
+      sel("Your copy from the library", "libraryId", c.libraryId || "", [["", "None chosen"], ...docs.library.map((l) => [l.id, l.title])])),
+    h("div.row", input("Employer (customer)", "employerName", c.employer.name, { required: true }), input("Contractor", "contractorName", c.contractor.name)),
+    h("div.row", input("Employer's address", "employerAddress", c.employer.address, { rows: 2 }), input("Contractor's address", "contractorAddress", c.contractor.address, { rows: 2 })),
+    input("Site of the works", "worksSite", c.worksSite, { rows: 2 }), input("The works", "works", c.works, { rows: 5 }),
+    h("div.row", input("Contract sum (£)", "contractSum", c.contractSum ?? "", { type: "number", step: "any", min: 0 }), h("label.tick", h("input", { type: "checkbox", name: "vatIncluded", checked: c.vatIncluded }), " Sum includes VAT")),
+    h("div.row", input("Start date", "startDate", c.startDate, { type: "date" }), input("Completion date", "completionDate", c.completionDate, { type: "date" }), input("Date signed", "signedDate", c.signedDate, { type: "date" })),
+    input("Notes", "notes", c.notes, { rows: 3 }),
+    h("div.actions", h("button", "Save", { type: "submit" })),
+    { onsubmit: async (e) => {
+      e.preventDefault();
+      const f = Object.fromEntries(new FormData(e.target));
+      try { const { contract } = await ctx.api("contract-edit", { id: c.id, edits: { ...f, vatIncluded: Boolean(f.vatIncluded) } }); ctx.tell("Saved."); await ctx.load(); openContract(contract); } catch (er) { fail(er.message); }
+    } });
+  const quote = c.quoteId && docs.quotes.find((q) => q.id === c.quoteId);
+  panel.replaceChildren(...[
+    h("div.head", h("h2", `Contract ${c.number}: ${c.employer.name}`, { id: "panel-title" }), h("button.quiet", "Close", { type: "button", onclick: () => panel.close() })),
+    err, h("p", h("span.tag", docs.contractStatuses[c.status]), c.signedFileId ? h("span.tag.good", "Signed copy uploaded") : null),
+    quote ? h("p", "From quote ", h("button.link", quote.number, { type: "button", onclick: () => openQuote(quote) })) : null,
+    h("div.actions",
+      h("a.quiet", "Contract particulars summary (PDF)", { href: `/api/admin?action=contract-summary&id=${c.id}`, target: "_blank", rel: "noopener" }),
+      c.libraryId ? h("a.quiet", "Your blank form", { href: `/api/admin?action=contract-file&id=${(docs.library.find((l) => l.id === c.libraryId) || {}).fileId}` }) : null,
+      c.signedFileId ? h("a.quiet", "Download the signed copy", { href: `/api/admin?action=contract-file&id=${c.signedFileId}` }) : null),
+    h("p.small", "The summary lists the agreed details from your records for copying into the JCT form. It isn't a contract and contains no JCT wording."),
+    form,
+    h("h3", "Signed copy"), h("form", h("label", c.signedFileId ? "Replace the signed copy (PDF, under 4MB)" : "Upload the signed copy (PDF, under 4MB)", signed), h("button.quiet", "Upload", { type: "submit" }),
+      { onsubmit: async (e) => { e.preventDefault(); try { const { contract } = await uploadPdf(signed.files[0], { "x-upload": "signed", "x-contract": c.id }); ctx.tell("Signed copy uploaded."); await ctx.load(); openContract(contract); } catch (er) { fail(er.message); } } }),
+    h("h3", "History"), h("ul.plain.log", [...c.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))),
+    c.status === "draft" && !c.signedFileId ? h("button.danger", "Delete this record", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Delete for good?"; return; } try { await ctx.api("contract-delete", { id: c.id }); panel.close(); ctx.tell("Deleted."); ctx.load(); } catch (er) { fail(er.message); } } }) : null,
   ].flat(3).filter(Boolean));
   if (!panel.open) panel.showModal();
   panel.scrollTop = 0;

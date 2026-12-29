@@ -103,6 +103,32 @@ try {
   const invEmail = sent.findLast((m) => m.to === "jo@customer.test");
   fs.writeFileSync(`${out}/invoice.pdf`, Buffer.from(invEmail.attachments[0].content, "base64"));
   console.log("invoice email:", invEmail.subject);
+  // Contracts: upload a form, create a record from the quote, fill in dates.
+  const { PDFDocument } = await import("pdf-lib");
+  const blank = await PDFDocument.create(); blank.addPage().drawText("Licensed copy");
+  fs.writeFileSync(`${out}/form.pdf`, Buffer.from(await blank.save()));
+  await p.getByRole("button", { name: "Contracts", exact: true }).click();
+  await p.locator("#app input[name=title]").fill("JCT Minor Works Building Contract 2024");
+  await p.locator("#app input[type=file]").setInputFiles(`${out}/form.pdf`);
+  await p.getByRole("button", { name: "Upload to the library" }).click();
+  await p.waitForSelector("text=Uploaded.");
+  await p.getByRole("button", { name: "Quotes", exact: true }).click();
+  await p.getByRole("button", { name: /Q-0001 Jo Bloggs/ }).first().click();
+  await p.getByRole("button", { name: "Create a contract record" }).click();
+  await p.waitForSelector("text=Contract C-0001");
+  const dlg = p.locator("dialog");
+  await dlg.locator("select[name=libraryId]").selectOption({ index: 1 });
+  await dlg.locator("input[name=startDate]").fill("2027-02-01");
+  await dlg.locator("input[name=completionDate]").fill("2027-02-12");
+  await dlg.getByRole("button", { name: "Save", exact: true }).click();
+  await p.waitForSelector("text=Saved.");
+  await p.screenshot({ path: `${out}/admin-contract.png` });
+  const href = await dlg.getByRole("link", { name: /particulars summary/ }).getAttribute("href");
+  const sum = await p.request.get(url + href);
+  fs.writeFileSync(`${out}/particulars.pdf`, await sum.body());
+  await dlg.getByRole("button", { name: "Close" }).click();
+  await p.getByRole("button", { name: "Contracts", exact: true }).click();
+  await p.screenshot({ path: `${out}/admin-contracts-tab.png`, fullPage: true });
   await b.close();
 } finally {
   server.close();

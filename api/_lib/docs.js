@@ -13,7 +13,7 @@ import { londonDay, addDays, cleanPostcode, isTest, LEAD_ID } from "./leads.js";
 
 export class DocError extends Error {}
 export const DOC_ID = /^[a-z]{1,3}_[A-Za-z0-9]{16}$/;
-const KIND = { quote: { dir: "quotes/", prefix: "q", label: "Q" }, invoice: { dir: "invoices/", prefix: "i", label: "INV" } };
+const KIND = { quote: { dir: "quotes/", prefix: "q", label: "Q" }, invoice: { dir: "invoices/", prefix: "i", label: "INV" }, contract: { dir: "contracts/", prefix: "c", label: "C" } };
 export const pathOf = (kind, id) => `${KIND[kind].dir}${id}.json`;
 const newId = (kind) => `${KIND[kind].prefix}_${randomBytes(12).toString("base64url").replace(/[-_]/g, "").padEnd(16, "0").slice(0, 16)}`;
 
