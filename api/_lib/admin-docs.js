@@ -1,7 +1,7 @@
 // Dashboard actions for quotes, settings and automated emails. Called from
 // api/admin.js after the owner check, so every action here is owner-only.
 import { line } from "./form.js";
-import { getLead, allLeads, londonDay, addDays, isTest } from "./leads.js";
+import { getLead, allLeads, changeLead, londonDay, addDays, isTest } from "./leads.js";
 import { getSettings, saveSettings, SettingsError, TEMPLATE_KEYS } from "./settings.js";
 import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note } from "./docs.js";
 import { sendQuote, markQuoteSent, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
@@ -220,9 +220,21 @@ export async function docAction(body, ctx = {}) {
     case "quote-delete": {
       const q = await getDoc("quote", id);
       if (!q) throw new DocError("Quote not found.");
-      if (q.status !== "draft") throw new DocError("Only drafts can be deleted. Sent quotes stay on record.");
+      // Drafts, and sent quotes that weren't accepted (sent, opened, expired,
+      // declined). Accepted quotes stay: invoices and contracts hang off them.
+      if (q.status === "accepted") throw new DocError("An accepted quote can't be deleted: it's the record the job, invoices and contracts are based on.");
+      const [invs, cons] = await Promise.all([allDocs("invoice"), allDocs("contract")]);
+      if (invs.some((i) => i.quoteId === id) || cons.some((c) => c.quoteId === id)) throw new DocError("This quote has invoices or a contract record made from it, so it can't be deleted.");
+      if (q.link) await revokeLink(q); // the customer's link stops working
       await deleteFiles([pathOf("quote", id)]);
-      return { ok: true };
+      if (q.leadId && q.status !== "draft") {
+        await changeLead(q.leadId, (l) => {
+          if (l.quote.amount === totals(q).total / 100 && l.quote.issuedAt === q.issuedOn) l.quote = { amount: null, issuedAt: null };
+          l.history.push({ at: new Date().toISOString(), type: "quote", text: `Quote ${q.number} deleted by ${ctx.by || "David"}`, ...(ctx.by && ctx.by !== "David" ? { by: ctx.by } : {}) });
+          return l;
+        }).catch((e) => console.error("lead not updated", e.message));
+      }
+      return { ok: true, deleted: q.number };
     }
     case "settings": {
       // Live sending is only switched on through "automation-live", after a dry run.

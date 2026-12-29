@@ -182,7 +182,7 @@ export function openQuote(q) {
     linkBits, form,
     h("h3", "Views"), q.views.length ? h("ul.plain", q.views.map((v) => h("li", `${when(v.at)}: ${v.via === "page" ? "opened the quote page" : "email loaded (may be automatic)"}, ${v.device}`))) : h("p.small", "Not opened yet."),
     h("h3", "History"), h("ul.plain.log", [...q.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))),
-    q.status === "draft" ? h("button.danger", "Delete this draft", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Delete for good?"; return; } try { await ctx.api("quote-delete", { id: q.id }); panel.close(); ctx.tell("Draft deleted."); ctx.load(); } catch (er) { fail(er.message); } } }) : null,
+    q.status !== "accepted" ? h("button.danger", q.status === "draft" ? "Delete this draft" : "Delete this quote", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = q.status === "draft" ? "Delete for good?" : "Delete for good? The customer's link will stop working and follow-ups stop."; return; } try { const r = await ctx.api("quote-delete", { id: q.id }); panel.close(); ctx.tell(`Quote ${r.deleted} deleted.`); ctx.load(); } catch (er) { fail(er.message); } } }) : null,
   ].flat().filter(Boolean));
   if (!panel.open) panel.showModal();
   panel.scrollTop = 0;
