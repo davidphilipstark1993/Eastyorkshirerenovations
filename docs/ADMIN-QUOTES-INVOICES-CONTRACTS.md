@@ -28,6 +28,11 @@ Automated emails start in **dry run**: each morning the system works out what it
 
 Quotes and invoices are numbered by the day they're issued: **20261229** for the first that day, then **20261229/2**, **20261229/3** and so on. Quotes and invoices are counted separately, so a quote and an invoice can both be 20261229. A draft starts with the day it was made, and takes the day it's emailed (or marked as sent) if that's later. Numbers are never reused, and cancelled invoices keep theirs. PDF file names use a dash in place of the slash (20261229-2.pdf).
 
+### Deleting
+
+- **Quotes:** drafts, and sent quotes that weren't accepted (sent, opened, expired or declined), can be deleted from the quote panel (**Delete this quote**, then confirm). The customer's link stops working, follow-ups stop, and the enquiry's quote figure is cleared with a note in its history. Accepted quotes, and any quote with an invoice or contract record made from it, can't be deleted. API: `{"action": "quote-delete", "id": "q_..."}`.
+- **Invoices:** only drafts can be deleted. A sent invoice is **cancelled** instead, so its number stays on record, as accounting rules (and HMRC, if VAT registered) expect.
+
 ### Quotes sent some other way
 
 Open the draft, then **Already sent it another way? Mark as sent without emailing**, enter the date it was sent, and press **Save and mark as sent**. The quote is numbered for that date, marked *Sent*, given a customer link, and the enquiry shows it as quoted on that date. Follow-ups run from that date as normal (only the latest one due is sent, and only once live sending is on). Nothing is emailed. Through the API: `{"action": "quote-mark-sent", "id": "q_...", "sentOn": "2026-12-17"}`.

@@ -149,7 +149,9 @@ test("decline, stop reminders, revoked and expired links", async () => {
   assert.equal((await doc({ action: "get", token: tokenOf(renewed) })).status, 410);
   await call({ action: "quote-link", id: quote.id, revoke: true });
   assert.equal((await doc({ action: "get", token: tokenOf(renewed) })).status, 404);
-  assert.equal((await call({ action: "quote-delete", id: quote.id })).status, 400);
+  // A declined quote can be deleted.
+  assert.equal((await call({ action: "quote-delete", id: quote.id })).status, 200);
+  assert.equal(await getDoc("quote", quote.id), null);
 });
 
 test("follow-ups: dry run first, live only after a dry run, once per step", async () => {

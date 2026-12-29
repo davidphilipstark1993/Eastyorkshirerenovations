@@ -107,3 +107,29 @@ test("emailing a draft on another day renumbers it to the day it's sent; resendi
 });
 
 function numberDayOf(n) { return n.split("/")[0]; }
+
+test("deleting quotes: sent ones too (link stops, enquiry updated), never accepted ones", async () => {
+  const { lead, q } = await quote("Del Sent");
+  const m = (await call({ action: "quote-mark-sent", id: q.id, sentOn: "2026-12-20" })).quote;
+  const t = m.linkUrl.match(/#t=([\w-]+)/)[1];
+  const page = () => fetch(url + "/api/doc", { method: "POST", headers: { "Content-Type": "application/json", origin: url }, body: JSON.stringify({ action: "get", token: t }) });
+  assert.equal((await page()).status, 200);
+  sent = [];
+  const r = await call({ action: "quote-delete", id: q.id });
+  assert.equal(r.status, 200);
+  assert.equal(r.deleted, m.number);
+  assert.equal(await getDoc("quote", q.id), null);
+  assert.equal((await page()).status, 404);
+  const l = await getLead(lead.id);
+  assert.equal(l.quote.amount, null);
+  assert.match(l.history.at(-1).text, new RegExp(`Quote ${m.number.replace("/", "\\/")} deleted by Cocka \\(API key\\)`));
+  assert.equal(sent.length, 0);
+  // Accepted: refused.
+  const b = await quote("Acc Epted");
+  const s2 = (await call({ action: "quote-mark-sent", id: b.q.id, sentOn: "2026-12-21" })).quote;
+  const t2 = s2.linkUrl.match(/#t=([\w-]+)/)[1];
+  await fetch(url + "/api/doc", { method: "POST", headers: { "Content-Type": "application/json", origin: url }, body: JSON.stringify({ action: "accept", token: t2, name: "Acc Epted", agree: true }) });
+  const no = await call({ action: "quote-delete", id: b.q.id });
+  assert.equal(no.status, 400);
+  assert.match(no.error, /accepted quote can't be deleted/);
+});
