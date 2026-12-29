@@ -5,7 +5,7 @@ import { storeReady, writeJson, listFiles, deleteFiles } from "./_lib/store.js";
 import { allLeads, changeLead, dueForClearing, anonymise } from "./_lib/leads.js";
 import { buildReport } from "./_lib/metrics.js";
 import { mailOwner, digestText, digestSubject } from "./_lib/mail.js";
-import { runAutomation } from "./_lib/quotes.js";
+import { runAutomation } from "./_lib/automation.js";
 
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
@@ -22,7 +22,7 @@ export default async function handler(req, res) {
     const leads = await allLeads();
     const text = digestText(buildReport(leads), leads);
     if (text) await mailOwner({ subject: digestSubject(), text });
-    // Quote follow-ups (and later invoice reminders). Dry run until David
+    // Quote follow-ups and invoice reminders. Dry run until David
     // turns live sending on in the dashboard.
     let automation = null;
     try { const run = await runAutomation(); automation = { mode: run.mode, emails: run.items.length }; }

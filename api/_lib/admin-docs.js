@@ -3,8 +3,10 @@
 import { line } from "./form.js";
 import { getLead, allLeads, londonDay, addDays, isTest } from "./leads.js";
 import { getSettings, saveSettings, SettingsError, TEMPLATE_KEYS } from "./settings.js";
-import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note } from "./docs.js";
-import { sendQuote, confirmQuote, quotePdf, runAutomation, lastRun, quoteFollowUpsDue, docLink } from "./quotes.js";
+import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note, setNextNumber, peekNextNumber } from "./docs.js";
+import { sendQuote, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
+import { runAutomation, lastRun } from "./automation.js";
+import { createInvoice, editInvoice, sendInvoice, invoicePdf, invoiceStatus, addPayment, removePayment, paidPence, balancePence, daysOverdue, invoiceRemindersDue, REMINDERS } from "./invoices.js";
 import { listFiles, readJson, deleteFiles } from "./store.js";
 
 export { DocError, SettingsError };
@@ -13,6 +15,31 @@ const summary = (q, today) => {
   const t = totals(q);
   return { ...q, statusNow: quoteStatus(q, today), opened: openedHow(q), validUntil: validUntil(q), net: t.net / 100, vat: t.vat / 100, total: t.total / 100, linkUrl: q.link ? docLink(q) : null };
 };
+
+const invSummary = (inv, today) => {
+  const t = totals(inv);
+  return { ...inv, statusNow: invoiceStatus(inv, today), opened: openedHow(inv), total: t.total / 100, paid: paidPence(inv) / 100, balance: Math.max(0, balancePence(inv)) / 100, daysOverdue: daysOverdue(inv, today), linkUrl: inv.link ? docLink(inv) : null };
+};
+
+// Figures for the Invoices tab.
+export function invoiceReport(invoices, sends, s, today = londonDay()) {
+  const real = invoices.filter((i) => !i.test && !["draft", "void"].includes(i.status));
+  const unpaid = real.filter((i) => balancePence(i) > 0);
+  const overdue = unpaid.filter((i) => daysOverdue(i, today) > 0);
+  const bucket = (lo, hi) => { const l = overdue.filter((i) => daysOverdue(i, today) >= lo && daysOverdue(i, today) <= hi); return { count: l.length, value: l.reduce((t, i) => t + balancePence(i), 0) / 100 }; };
+  const since = addDays(today, -29);
+  const week = addDays(today, -6);
+  return {
+    outstanding: unpaid.reduce((t, i) => t + balancePence(i), 0) / 100,
+    outstandingCount: unpaid.length,
+    overdue: overdue.reduce((t, i) => t + balancePence(i), 0) / 100,
+    overdueBuckets: { "1 to 13 days": bucket(1, 13), "14 to 29 days": bucket(14, 29), "30 days or more": bucket(30, 1e6) },
+    paid30: real.flatMap((i) => i.payments).filter((p) => p.on >= since).reduce((t, p) => t + p.amount, 0) / 100,
+    remindersDueToday: invoiceRemindersDue(real, s, today).length,
+    remindersSent7: sends.filter((x) => x.mode === "live" && x.ok && x.kind === "invoice" && /reminder/.test(x.type) && x.at.slice(0, 10) >= week).length,
+    drafts: invoices.filter((i) => i.status === "draft").length,
+  };
+}
 
 // Figures for the Quotes tab, and for the enquiry → quote → won funnel.
 export function docsReport(quotes, leads, sends, s, today = londonDay()) {
@@ -44,10 +71,14 @@ export function docsReport(quotes, leads, sends, s, today = londonDay()) {
 }
 
 export async function docsData() {
-  const [quotes, s, run, sends, leads] = await Promise.all([allDocs("quote"), getSettings(), lastRun(), recentSends(), allLeads()]);
+  const [quotes, invoices, s, run, sends, leads, nextInvoice] = await Promise.all([allDocs("quote"), allDocs("invoice"), getSettings(), lastRun(), recentSends(), allLeads(), peekNextNumber("invoice")]);
   const today = londonDay();
   return {
     quotes: quotes.map((q) => summary(q, today)),
+    invoices: invoices.map((i) => invSummary(i, today)),
+    invoiceReport: invoiceReport(invoices, sends, s, today),
+    nextInvoice,
+    reminderSchedule: REMINDERS.map((r) => r.label),
     settings: { ...s, templateNames: TEMPLATE_KEYS },
     automation: { mode: s.automation.mode, liveSince: s.automation.liveSince, lastRun: run },
     sends: sends.slice(0, 150),
@@ -65,10 +96,13 @@ export async function backup() {
   return { madeAt: new Date().toISOString(), files: out };
 }
 
-export async function quotePdfFor(id) {
-  const q = await getDoc("quote", id);
-  return q ? { pdf: await quotePdf(q, await getSettings()), number: q.number } : null;
+export async function pdfFor(kind, id) {
+  const d = await getDoc(kind, id);
+  if (!d) return null;
+  const s = await getSettings();
+  return { pdf: await (kind === "invoice" ? invoicePdf : quotePdf)(d, s), number: d.number };
 }
+export const quotePdfFor = (id) => pdfFor("quote", id);
 
 export async function docAction(body) {
   const id = line(body.id, 40);
@@ -90,16 +124,52 @@ export async function docAction(body) {
     }
     case "quote-confirm":
       return { quote: summary(await confirmQuote(id), londonDay()) };
-    case "quote-link": {
-      const q = await changeDoc("quote", id, async (d) => {
+    case "quote-link":
+    case "invoice-link": {
+      const kind = body.action === "invoice-link" ? "invoice" : "quote";
+      const q = await changeDoc(kind, id, async (d) => {
         if (body.revoke) { await revokeLink(d); note(d, "Customer link turned off"); return d; }
         const exp = body.expiresOn && /^\d{4}-\d{2}-\d{2}$/.test(body.expiresOn) ? body.expiresOn : null;
-        if (body.renew || !d.link) { await makeLink("quote", d, exp || (d.link?.expiresOn ?? null)); note(d, "New customer link made; the old one no longer works"); }
+        if (body.renew || !d.link) { await makeLink(kind, d, exp || (d.link?.expiresOn ?? null)); note(d, "New customer link made; the old one no longer works"); }
         else if (exp) { d.link.expiresOn = exp; note(d, `Customer link now expires on ${exp}`); }
         return d;
       });
-      if (!q) throw new DocError("Quote not found.");
-      return { quote: summary(q, londonDay()) };
+      if (!q) throw new DocError("Not found.");
+      return kind === "invoice" ? { invoice: invSummary(q, londonDay()) } : { quote: summary(q, londonDay()) };
+    }
+    case "invoice-create": {
+      const s = await getSettings();
+      if (body.quoteId) {
+        const q = await getDoc("quote", line(body.quoteId, 40));
+        if (!q) throw new DocError("Quote not found.");
+        return { invoice: invSummary(await createInvoice({ quote: q, stage: body.stage ?? null }, s), londonDay()) };
+      }
+      const lead = body.leadId ? await getLead(line(body.leadId, 30)) : null;
+      const input = body.input || {};
+      if (lead && !input.customer) input.customer = { name: lead.name, email: lead.email, phone: lead.phone, postcode: lead.postcode };
+      if (lead) input.leadId = lead.id;
+      return { invoice: invSummary(await createInvoice({ input }, s), londonDay()) };
+    }
+    case "invoice-edit": {
+      const inv = await changeDoc("invoice", id, (d) => editInvoice(d, body.edits && typeof body.edits === "object" ? body.edits : {}));
+      if (!inv) throw new DocError("Invoice not found.");
+      return { invoice: invSummary(inv, londonDay()) };
+    }
+    case "invoice-send": {
+      const inv = await getDoc("invoice", id);
+      if (!inv) throw new DocError("Invoice not found.");
+      return { invoice: invSummary(await sendInvoice(inv, await getSettings()), londonDay()) };
+    }
+    case "invoice-payment":
+      return { invoice: invSummary(await addPayment(id, { amount: body.amount, on: body.on, method: body.method }), londonDay()) };
+    case "invoice-payment-remove":
+      return { invoice: invSummary(await removePayment(id, line(body.paymentId, 20)), londonDay()) };
+    case "invoice-delete": {
+      const inv = await getDoc("invoice", id);
+      if (!inv) throw new DocError("Invoice not found.");
+      if (inv.status !== "draft") throw new DocError("Only drafts can be deleted. Cancel a sent invoice instead, so the number stays accounted for.");
+      await deleteFiles([pathOf("invoice", id)]);
+      return { ok: true };
     }
     case "quote-delete": {
       const q = await getDoc("quote", id);
@@ -110,7 +180,8 @@ export async function docAction(body) {
     }
     case "settings": {
       // Live sending is only switched on through "automation-live", after a dry run.
-      const { automation, ...edits } = body.edits && typeof body.edits === "object" ? body.edits : {};
+      const { automation, nextInvoiceNumber, ...edits } = body.edits && typeof body.edits === "object" ? body.edits : {};
+      if (nextInvoiceNumber !== undefined && nextInvoiceNumber !== "") await setNextNumber("invoice", Number(nextInvoiceNumber));
       await saveSettings(edits);
       return { settings: await getSettings() };
     }

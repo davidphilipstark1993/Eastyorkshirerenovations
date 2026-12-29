@@ -76,6 +76,33 @@ try {
   console.log(email.text);
   const fs = await import("fs");
   fs.writeFileSync(`${out}/quote.pdf`, Buffer.from(email.attachments[0].content, "base64"));
+  // Invoices: bank details, confirm the job, invoice the deposit, record a payment.
+  await fetch(url + "/api/admin", { method: "POST", headers: { "Content-Type": "application/json", origin: url, cookie: cookie.join("=") }, body: JSON.stringify({ action: "settings", edits: { bank: { accountName: "East Yorkshire Renovation", sortCode: "123456", accountNumber: "12345678" } } }) });
+  await p.reload();
+  await p.getByRole("button", { name: "Quotes", exact: true }).click();
+  await p.getByRole("button", { name: /Q-0001 Jo Bloggs/ }).first().click();
+  await p.getByRole("button", { name: /Confirm the job/ }).click();
+  await p.waitForSelector("text=Job confirmed");
+  await p.getByRole("button", { name: /Invoice: Deposit to book/ }).click();
+  await p.waitForSelector("text=Invoice INV-0001");
+  await p.locator("dialog").getByRole("button", { name: "Save and email to customer" }).click();
+  await p.waitForSelector("text=Record payment");
+  await p.locator("dialog input[name=amount]").fill("500");
+  await p.locator("dialog").getByRole("button", { name: "Record payment" }).click();
+  await p.waitForSelector("text=Payment recorded");
+  await p.screenshot({ path: `${out}/admin-invoice.png` });
+  const invLink = await p.locator("dialog input[aria-label='Customer link']").inputValue();
+  await p.locator("dialog").getByRole("button", { name: "Close" }).click();
+  await p.getByRole("button", { name: "Invoices", exact: true }).click();
+  await p.waitForSelector("text=Money owed");
+  await p.screenshot({ path: `${out}/admin-invoices-tab.png`, fullPage: true });
+  await cp.goto(invLink.replace("https://www.eastyorkshirerenovation.com", url));
+  await cp.waitForSelector("text=How to pay");
+  console.log("invoice page width", await cp.evaluate(() => [document.documentElement.scrollWidth, innerWidth]));
+  await cp.screenshot({ path: `${out}/customer-invoice.png`, fullPage: true });
+  const invEmail = sent.findLast((m) => m.to === "jo@customer.test");
+  fs.writeFileSync(`${out}/invoice.pdf`, Buffer.from(invEmail.attachments[0].content, "base64"));
+  console.log("invoice email:", invEmail.subject);
   await b.close();
 } finally {
   server.close();

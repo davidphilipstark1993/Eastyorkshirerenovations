@@ -1,6 +1,6 @@
 // The enquiry dashboard. All customer text is put on the page with
 // textContent (never as HTML), and nothing is kept in the browser.
-import { setup, quotesTab, settingsTab, openQuote, createFromLead, quotesForLead, quoteTag } from "./docs.js";
+import { setup, quotesTab, settingsTab, openQuote, createFromLead, quotesForLead, quoteTag, invoicesTab, openInvoice, invoicesForLead, invoiceTag } from "./docs.js";
 const $ = (id) => document.getElementById(id);
 const app = $("app"), panel = $("panel");
 let state = null;
@@ -199,6 +199,7 @@ function render() {
   document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-current", b.dataset.tab === tab ? "page" : "false"));
   if (tab === "quotes") return app.replaceChildren(...quotesTab().filter(Boolean));
   if (tab === "settings") return app.replaceChildren(...settingsTab());
+  if (tab === "invoices") return app.replaceChildren(...invoicesTab().filter(Boolean));
   app.replaceChildren(h("div.two", targetSection(r), weeksSection(r)), h("div.two", attentionSection(r), moneySection(r)), periodsSection(r), listSection(), ...breakdowns(r));
 }
 
@@ -250,6 +251,7 @@ function openLead(l) {
     ],
     h("h3", "Quotes"), quotesForLead(l).map((q) => h("p", h("button.link", `${q.number}, ${gbp(q.total)}`, { type: "button", onclick: () => openQuote(q) }), " ", quoteTag(q))),
     l.anonymised ? null : h("button.quiet", "Create a quote", { type: "button", onclick: () => createFromLead(l) }),
+    invoicesForLead(l).length ? [h("h3", "Invoices"), invoicesForLead(l).map((i) => h("p", h("button.link", `${i.number}, ${gbp(i.total)}`, { type: "button", onclick: () => openInvoice(i) }), " ", invoiceTag(i)))] : null,
     h("h3", "History"), h("ul.plain.log", [...l.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))), remove,
   ].flat().filter(Boolean));
   if (!panel.open) panel.showModal();

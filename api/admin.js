@@ -8,7 +8,7 @@ import { allLeads, getLead, changeLead, removeLead, applyEdits, buildLead, saveL
 import { SERVICES } from "./_lib/services.js";
 import { buildReport } from "./_lib/metrics.js";
 import { mailOwner, mailReady, SITE } from "./_lib/mail.js";
-import { docsData, docAction, quotePdfFor, backup, DocError, SettingsError } from "./_lib/admin-docs.js";
+import { docsData, docAction, pdfFor, backup, DocError, SettingsError } from "./_lib/admin-docs.js";
 
 const LOGIN = "auth/login.json";
 export const REPORT_KEY = "auth/report-key.json";
@@ -69,8 +69,8 @@ export default async function handler(req, res) {
         res.setHeader("X-Content-Type-Options", "nosniff");
         return res.status(200).send(photo.body);
       }
-      if (action === "quote-pdf") {
-        const got = await quotePdfFor(query.get("id") || "");
+      if (action === "quote-pdf" || action === "invoice-pdf") {
+        const got = await pdfFor(action === "invoice-pdf" ? "invoice" : "quote", query.get("id") || "");
         if (!got) return res.status(404).end();
         res.setHeader("Content-Type", "application/pdf");
         res.setHeader("Content-Disposition", `inline; filename="${got.number}.pdf"`);
