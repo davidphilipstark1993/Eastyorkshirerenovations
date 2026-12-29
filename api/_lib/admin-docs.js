@@ -12,7 +12,7 @@ import { listFiles, readJson, deleteFiles } from "./store.js";
 
 export { DocError, SettingsError };
 
-const summary = (q, today) => {
+export const summary = (q, today) => {
   const t = totals(q);
   return { ...q, statusNow: quoteStatus(q, today), opened: openedHow(q), validUntil: validUntil(q), net: t.net / 100, vat: t.vat / 100, total: t.total / 100, linkUrl: q.link ? docLink(q) : null };
 };
