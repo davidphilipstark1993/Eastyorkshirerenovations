@@ -168,7 +168,7 @@ export function openQuote(q) {
     err, h("p", quoteTag(q)),
     lead ? h("p", "From enquiry ", h("button.link", lead.id, { type: "button", onclick: () => ctx.openLead(lead) })) : null,
     h("div.actions", h("a.quiet", "View PDF", { href: `/api/admin?action=quote-pdf&id=${q.id}`, target: "_blank", rel: "noopener" }), q.linkUrl ? h("a.quiet", "Open the customer page", { href: q.linkUrl, target: "_blank", rel: "noopener" }) : null),
-    q.acceptance ? h("p.said", `Accepted by "${q.acceptance.name}" on ${when(q.acceptance.at)} from ${q.acceptance.ip}. This is the customer's acceptance of the quote; it becomes a confirmed job when you confirm it.`) : null,
+    q.acceptance ? h("p.said", q.acceptance.ip ? `Accepted by "${q.acceptance.name}" on ${when(q.acceptance.at)} from ${q.acceptance.ip}. This is the customer's acceptance of the quote; it becomes a confirmed job when you confirm it.` : `Accepted ${q.acceptance.how || ""} on ${day(q.acceptance.at.slice(0, 10))}, recorded by ${q.acceptance.recordedBy || "David"}. It becomes a confirmed job when you confirm it.`) : null,
     q.status === "accepted" && !q.confirmedAt ? act("Confirm the job (marks the enquiry won)", "quote-confirm", {}, "button", "Job confirmed.") : null,
     q.status === "accepted" ? h("div", h("h3", "Invoice this job"), h("div.actions",
       h("button.quiet", "Invoice the full amount", { type: "button", onclick: () => makeInvoice({ quoteId: q.id }) }),
@@ -177,6 +177,7 @@ export function openQuote(q) {
       h("h3", "Contract"), h("div.actions", h("button.quiet", "Create a contract record", { type: "button", onclick: () => makeContract({ quoteId: q.id }) })),
       contractsFor((x) => x.quoteId === q.id)) : null,
     q.declined ? h("p.said", `Declined on ${when(q.declined.at)}${q.declined.reason ? `: ${q.declined.reason}` : ""}`) : null,
+    statusBox(q),
     q.status !== "draft" ? h("div.actions",
       act(q.followUps.paused ? "Restart follow-ups" : "Pause follow-ups", "quote-edit", { edits: { paused: !q.followUps.paused } }),
       act(q.followUps.replied ? "Customer hasn't replied after all" : "Customer replied (stop follow-ups)", "quote-edit", { edits: { replied: !q.followUps.replied } })) : null,
@@ -187,6 +188,28 @@ export function openQuote(q) {
   ].flat().filter(Boolean));
   if (!panel.open) panel.showModal();
   panel.scrollTop = 0;
+}
+
+// Recording the customer's answer by hand, or undoing it.
+function statusBox(q) {
+  const run = async (data, done) => { try { const { quote } = await ctx.api("quote-status", { id: q.id, ...data }); ctx.tell(done(quote)); await ctx.load(); openQuote(quote); } catch (e) { ctx.tell(e.message, true); } };
+  if (["accepted", "declined"].includes(q.status)) {
+    if (q.confirmedAt) return null;
+    return h("details", h("summary", `Change status (it's ${STATUS[q.status].toLowerCase()})`),
+      h("p.small", q.status === "accepted" ? "If this was recorded by mistake, put the quote back to sent. Not possible once the job is confirmed or invoiced." : "If the customer has changed their mind, put the quote back to sent, then record their answer."),
+      h("button.quiet", "Undo: put it back to sent", { type: "button", onclick: () => run({ to: "open" }, (x) => `Quote ${x.number} is back to ${STATUS[x.status].toLowerCase()}.`) }));
+  }
+  if (!["sent", "opened", "expired"].includes(q.status)) return null;
+  const today = new Date().toISOString().slice(0, 10);
+  const on = h("input", { type: "date", value: today, max: today });
+  const how = h("select", ["phone", "email", "person", "other"].map((k) => h("option", { phone: "By phone", email: "By email", person: "In person", other: "Another way" }[k], { value: k })));
+  const reason = h("input", { placeholder: "Optional" });
+  return h("details", h("summary", "Change status: customer said yes or no another way"),
+    h("p.small", "Use this when the customer answers by phone, email or in person instead of on their link. Follow-ups stop once it's accepted or declined."),
+    h("label", "When", on), h("label", "How", how), h("label", "Reason, if they declined", reason),
+    h("div.actions",
+      h("button", "Mark as accepted", { type: "button", onclick: () => run({ to: "accepted", on: on.value, how: how.value }, (x) => `Quote ${x.number} marked as accepted. Confirm the job when you're ready.`) }),
+      h("button.quiet", "Mark as declined", { type: "button", onclick: () => run({ to: "declined", on: on.value, how: how.value, reason: reason.value }, (x) => `Quote ${x.number} marked as declined.`) })));
 }
 
 // --- Settings tab ------------------------------------------------------------

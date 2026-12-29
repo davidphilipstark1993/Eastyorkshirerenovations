@@ -4,7 +4,7 @@ import { line } from "./form.js";
 import { getLead, allLeads, changeLead, londonDay, addDays, isTest } from "./leads.js";
 import { getSettings, saveSettings, SettingsError, TEMPLATE_KEYS } from "./settings.js";
 import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note } from "./docs.js";
-import { sendQuote, markQuoteSent, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
+import { sendQuote, markQuoteSent, setQuoteStatus, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
 import { runAutomation, lastRun } from "./automation.js";
 import { library, addToLibrary, removeFromLibrary, createContract, editContract, attachSigned, particularsPdf, readPdf, FORMS, STATUSES } from "./contracts.js";
 import { createInvoice, editInvoice, sendInvoice, invoicePdf, invoiceStatus, addPayment, removePayment, paidPence, balancePence, daysOverdue, invoiceRemindersDue, REMINDERS } from "./invoices.js";
@@ -147,6 +147,16 @@ export async function docAction(body, ctx = {}) {
       const q = await getDoc("quote", id);
       if (!q) throw new DocError("Quote not found.");
       return { quote: summary(await sendQuote(q, await getSettings()), londonDay()) };
+    }
+    case "quote-status": {
+      const to = line(body.to, 10);
+      if (to === "open") {
+        const [invs, cons] = await Promise.all([allDocs("invoice"), allDocs("contract")]);
+        if (invs.some((i) => i.quoteId === id) || cons.some((c) => c.quoteId === id)) throw new DocError("This quote has invoices or a contract record made from it, so its acceptance can't be undone.");
+      }
+      const q = await setQuoteStatus(id, to, { on: line(body.on, 10) || undefined, how: line(body.how, 10), reason: line(body.reason, 1000), name: line(body.name, 100) }, ctx?.by || "David");
+      if (!q) throw new DocError("Quote not found.");
+      return { quote: summary(q, londonDay()) };
     }
     case "quote-confirm":
       return { quote: summary(await confirmQuote(id), londonDay()) };

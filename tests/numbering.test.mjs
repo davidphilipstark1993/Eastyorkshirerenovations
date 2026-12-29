@@ -163,3 +163,40 @@ test("standard payment terms and stages fill new quotes, editable per quote; log
   const { PDFDocument } = await import("pdf-lib");
   await PDFDocument.load(pdf);
 });
+
+test("change status by hand: accepted / declined another way, undo, rules", async () => {
+  const { lead, q } = await quote("Phone Yes");
+  // Draft: refused.
+  let r = await call({ action: "quote-status", id: q.id, to: "accepted" });
+  assert.equal(r.status, 400);
+  assert.match(r.error, /mark it as sent/);
+  await call({ action: "quote-mark-sent", id: q.id, sentOn: "2026-12-20" });
+  assert.equal((await call({ action: "quote-status", id: q.id, to: "accepted", on: "2099-01-01" })).status, 400);
+  assert.equal((await call({ action: "quote-status", id: q.id, to: "accepted", on: "2026-12-01" })).status, 400);
+  sent = [];
+  r = await call({ action: "quote-status", id: q.id, to: "accepted", on: "2026-12-22", how: "phone" });
+  assert.equal(r.status, 200);
+  assert.equal(r.quote.status, "accepted");
+  let d = await getDoc("quote", q.id);
+  assert.equal(d.acceptance.how, "by phone");
+  assert.equal(d.acceptance.name, "Phone Yes");
+  assert.match(d.history.at(-1).text, /Marked as accepted by phone by Cocka/);
+  assert.equal(sent.length, 0);
+  // Twice: refused.
+  assert.equal((await call({ action: "quote-status", id: q.id, to: "declined" })).status, 400);
+  // Undo, then decline with a reason.
+  r = await call({ action: "quote-status", id: q.id, to: "open" });
+  assert.equal(r.quote.status, "sent");
+  assert.equal((await getDoc("quote", q.id)).acceptance, null);
+  r = await call({ action: "quote-status", id: q.id, to: "declined", how: "email", reason: "Went elsewhere" });
+  assert.equal(r.quote.status, "declined");
+  assert.equal((await getDoc("quote", q.id)).declined.reason, "Went elsewhere");
+  r = await call({ action: "quote-status", id: q.id, to: "open" });
+  // Accept, invoice it, then undo is refused; confirm works.
+  await call({ action: "quote-status", id: q.id, to: "accepted", how: "person" });
+  assert.equal((await call({ action: "quote-confirm", id: q.id })).status, 200);
+  r = await call({ action: "quote-status", id: q.id, to: "open" });
+  assert.equal(r.status, 400);
+  assert.match(r.error, /confirmed/);
+  void lead;
+});

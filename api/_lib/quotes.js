@@ -153,6 +153,46 @@ export async function markQuoteSent(q, sentOn, s, by = "David", now = new Date()
 
 // Acceptance on the page is the customer's acceptance of the quotation; the
 // job only counts as won once David confirms it here.
+// David records the customer's answer himself (they said yes or no by phone,
+// email or in person), or undoes one recorded by mistake.
+const HOW = { phone: "by phone", email: "by email", person: "in person", other: "another way" };
+export async function setQuoteStatus(id, to, { on, how, reason, name } = {}, by = "David", now = new Date()) {
+  const today = londonDay();
+  const day = on || today;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || day > today) throw new DocError("Please give a date that isn't in the future.");
+  return changeDoc("quote", id, (d) => {
+    const st = quoteStatus(d, today);
+    if (to === "accepted" || to === "declined") {
+      if (st === "draft") throw new DocError("Send this quote, or mark it as sent, before recording the customer's answer.");
+      if (!["sent", "opened", "expired"].includes(st)) throw new DocError(`This quote is already ${st}. Undo that first.`);
+      if (d.issuedOn && day < d.issuedOn) throw new DocError("That date is before the quote was sent.");
+      const at = day === today ? now.toISOString() : `${day}T12:00:00.000Z`;
+      const via = HOW[how] || HOW.other;
+      if (to === "accepted") {
+        d.status = "accepted";
+        d.acceptance = { name: name || d.customer.name, at, how: via, recordedBy: by };
+        note(d, `Marked as accepted ${via} by ${by}`, now);
+      } else {
+        d.status = "declined";
+        d.declined = { at, reason: reason || "", how: via, recordedBy: by };
+        note(d, `Marked as declined ${via} by ${by}${reason ? `: ${reason}` : ""}`, now);
+      }
+      return d;
+    }
+    if (to === "open") {
+      if (!["accepted", "declined"].includes(d.status)) throw new DocError("Only an accepted or declined quote can be undone.");
+      if (d.confirmedAt) throw new DocError("This job has been confirmed, so the acceptance can't be undone.");
+      const was = d.status;
+      d.status = "sent";
+      d.acceptance = null;
+      d.declined = null;
+      note(d, `${was === "accepted" ? "Acceptance" : "Decline"} undone by ${by}; the quote is open again`, now);
+      return d;
+    }
+    throw new DocError("Unknown status.");
+  });
+}
+
 export async function confirmQuote(id, now = new Date()) {
   const q = await changeDoc("quote", id, (d) => {
     if (d.status !== "accepted") throw new DocError("Only an accepted quote can be confirmed.");

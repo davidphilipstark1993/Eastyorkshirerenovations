@@ -33,6 +33,10 @@ Quotes and invoices are numbered by the day they're issued: **20261229** for the
 - **Logo:** the logo (assets/img/logo-eyr.jpg) is at the top of every quote, invoice and contract PDF, on the customer's quote/invoice page, and at the top of every email to customers: quotes, invoices, automatic follow-ups and reminders, and the enquiry acknowledgement. Emails load it from the website, so email apps that block images show the text as normal.
 - **Standard payment terms:** in Settings, under Quotes, set **Standard payment terms** (text) and **Standard payment stages** (one per line, e.g. `Deposit 10%`, adding up to 100%). Every new quote starts with them; change them on any quote without affecting Settings or other quotes. Quotes already made keep their own terms. The terms show under "Payment terms" on the quote PDF and the customer's page.
 
+### Changing a quote's status by hand
+
+When a customer says yes or no by phone, email or in person, open the quote and use **Change status: customer said yes or no another way**. Pick the date and how they told you, then **Mark as accepted** or **Mark as declined** (with a reason if they gave one). Follow-ups stop. An accepted quote then works as if they'd accepted online: confirm the job, invoice it, make the contract record. A mistake can be undone (**Undo: put it back to sent**) until the job is confirmed or invoiced. The quote must be sent, or marked as sent, first. API: `{"action":"quote-status","id":"q_…","to":"accepted"|"declined"|"open","on":"YYYY-MM-DD","how":"phone"|"email"|"person"|"other","reason":"…"}`.
+
 ### Deleting
 
 - **Quotes:** drafts, and sent quotes that weren't accepted (sent, opened, expired or declined), can be deleted from the quote panel (**Delete this quote**, then confirm). The customer's link stops working, follow-ups stop, and the enquiry's quote figure is cleared with a note in its history. Accepted quotes, and any quote with an invoice or contract record made from it, can't be deleted. API: `{"action": "quote-delete", "id": "q_..."}`.
