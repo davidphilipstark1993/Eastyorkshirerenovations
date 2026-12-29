@@ -50,3 +50,19 @@ Links look like `/doc/#t=<random>`. They contain no customer details, aren't sen
 ## Tests
 
 `npm test` runs the API tests. `node tests/e2e-docs.mjs <folder>` walks through a quote in a real browser and saves screenshots and the PDF.
+
+## API access for assistants (Cocka)
+
+The dashboard can be used by an assistant with an **admin API key** instead of the emailed sign-in link.
+
+1. Sign in to /admin/, open **Settings**, and under **API access for assistants** press **Make a new key** (name: Cocka).
+2. Copy the key straight away: it is shown once and only a hash of it is stored. Put it into the assistant's secure settings, not a chat or an email.
+3. The assistant sends it with every request, as either of these headers:
+   - `Authorization: Bearer eyr_admin_...`
+   - `x-eyr-admin-key: eyr_admin_...`
+4. With the key it can do everything the signed-in dashboard can: `GET /api/admin` returns enquiries, quotes, invoices and contracts, and `POST /api/admin` with a JSON body (`{"action": "edit", "id": "EYR-...", "edits": {...}}`, `{"action": "quote-create", ...}` and so on) makes changes. That includes sending quotes and invoices to customers.
+5. Keys can't make, replace or turn off keys, or change sign-in: that needs the emailed link. Every request made with a key is listed under **What keys have done**, and enquiry changes are marked with the key's name in the enquiry's history.
+
+Making a key with the same name replaces the old one at once. **Turn off** stops a key immediately. Up to 5 keys can exist, one per assistant. Wrong keys are refused (they never fall back to a signed-in session), and repeated wrong keys are blocked for 10 minutes.
+
+The **reporting key for Grok** (`eyr_...`, Enquiries tab) is separate. It only reads totals and can't open the dashboard.

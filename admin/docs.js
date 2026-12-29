@@ -210,7 +210,36 @@ export function settingsTab() {
       h("label", "Email", tplPick), edited, h("form", h("label", "Subject", subject), h("label", "Message", body), h("div.actions", h("button", "Save wording", { type: "submit" }),
         h("button.quiet", "Back to the standard wording", { type: "button", onclick: async () => { try { await ctx.api("settings", { edits: { template: { key: tplPick.value, reset: true } } }); ctx.tell("Standard wording restored."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })),
         { onsubmit: save(() => ({ template: { key: tplPick.value, subject: subject.value, body: body.value } }), "Wording saved.") })),
-  ];
+    apiSection(),
+    ctx.state.docs.quotes.some((q) => q.title === "Loft conversion — Chestnut Lodge") ? null : h("section", h("h2", "One-off: Christina Beech"),
+      h("p.small", "Adds Christina Beech's loft conversion (Chestnut Lodge, Walkington) to her existing enquiry, marks it qualified at £98,000, and makes the draft quote. Nothing is emailed. Safe to press twice."),
+      h("button.quiet", "Add Christina's enquiry and draft quote", { type: "button", onclick: async () => { try { const r = await ctx.api("seed-christina"); ctx.tell(`Done: enquiry ${r.lead.id}${r.createdLead ? " (new)" : " (updated)"}, draft quote ${r.quote.number}.`); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })),
+  ].filter(Boolean);
+}
+
+// --- API keys for assistants -------------------------------------------------------
+function apiSection() {
+  const st = ctx.state;
+  const out = h("div");
+  const label = h("input", { name: "label", value: "Cocka", maxLength: 40, required: true });
+  const show = (key, entry) => out.replaceChildren(h("div.card.banner",
+    h("p", h("strong", `New key for ${entry.label}. Copy it now: it won't be shown again.`)),
+    h("p", h("input", { readOnly: true, value: key, onfocus: (e) => e.target.select(), "aria-label": "New API key", style: "width:100%;font-family:monospace" })),
+    h("div.actions", h("button.quiet", "Copy", { type: "button", onclick: async (e) => { await navigator.clipboard.writeText(key); e.target.textContent = "Copied"; } })),
+    h("p.small", "Pass it to the assistant through its secure settings or password store, not in a chat or email. It sends it with every request as:"),
+    h("pre", `Authorization: Bearer ${key.slice(0, 14)}…`)));
+  const keys = st.apiKeys || [];
+  if (st.via?.apiKey) return h("section", h("h2", "API access"), h("p.small", `You're using the API key “${st.via.apiKey}”. Keys can only be managed by signing in to the dashboard.`));
+  return h("section", h("h2", "API access for assistants"),
+    h("p.small", "An API key lets an assistant such as Cocka use this dashboard without the emailed sign-in link: read enquiries, quotes and invoices, and make the same changes you can, including sending quotes and invoices. Keys can't make or turn off keys. Treat a key like a password; turn it off here if it might have been seen."),
+    keys.length ? table(["Name", "Ends", "Made", "Last used", ""], keys.map((k) => [k.label, `…${k.hint}`, day(k.createdAt), k.lastUsedAt ? when(k.lastUsedAt) : "Not yet",
+      h("button.danger", "Turn off", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Turn off for good?"; return; } try { await ctx.api("admin-key-off", { keyId: k.id }); ctx.tell(`Key for ${k.label} turned off.`); ctx.load(); } catch (er) { ctx.tell(er.message, true); } } })])) : h("p.small", "No keys yet."),
+    h("form", h("div.row", h("label", "Who it's for", label)), h("button", "Make a new key", { type: "submit" }),
+      h("p.small", "Making a key with the same name as an existing one replaces it, and the old one stops working at once."),
+      { onsubmit: async (e) => { e.preventDefault(); try { const { key, entry } = await ctx.api("admin-key", { label: label.value }); await ctx.load(); show(key, entry); document.getElementById("api-new")?.replaceWith(out); out.scrollIntoView({ block: "center" }); } catch (er) { ctx.tell(er.message, true); } } }),
+    h("div", { id: "api-new" }, out),
+    h("h3", "What keys have done"),
+    (st.apiLog || []).length ? h("div.scroll", table(["When", "Key", "Action", "Record", "IP"], st.apiLog.map((x) => [when(x.at), x.key, x.action || x.method, x.id || "", x.ip || ""]))) : h("p.small", "Nothing yet."));
 }
 
 // --- Invoices ------------------------------------------------------------------
