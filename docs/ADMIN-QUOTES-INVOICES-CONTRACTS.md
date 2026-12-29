@@ -16,9 +16,19 @@ Follow-ups go 3, 7 and 14 days after sending unless the quote is accepted, decli
 
 Automated emails start in **dry run**: each morning the system works out what it would send, emails David a list, and shows the full emails under **Quotes > Automated emails**. Nothing goes to customers. Once a dry run has at least one email and David has read it, **Turn on live sending** switches it on. **Stop live sending** goes back to dry run at any time. Every email (and every dry-run email) is in the **Email log**.
 
+## Invoices
+
+1. **Make an invoice**: open an accepted quote and press **Invoice the full amount** or **Invoice: <stage>** (for example the 25% deposit), or use **New invoice** on the Invoices tab for anything else.
+2. **Check it and send it**: change the heading, lines and payment terms (default 14 days) while it's a draft, then **Save and email to customer**. It sends a PDF and a private link with your bank details and the invoice number as the payment reference. Sending needs bank details in Settings. Amounts are locked once sent: cancel it and make a new one if they're wrong.
+3. **Record payments**: open the invoice, enter the amount and date, and press **Record payment**. Part payments show as *Part paid*; the invoice becomes *Paid* when the balance reaches £0. Each payment is also added to the enquiry, so "Money received" on the Enquiries tab includes it.
+4. **Reminders**: unpaid invoices get reminders 3 days before the due date, on the due date, then 7, 14 and 30 days overdue, getting firmer each time. They stop when the invoice is paid, cancelled or paused, or the customer presses stop. Only the latest one due is sent, never a backlog.
+5. **Late payment interest**: for **business** customers (tick "This customer is a business"), the 14 and 30 day reminders mention statutory interest at 8% above the Bank of England base rate under the Late Payment of Commercial Debts (Interest) Act 1998. That Act doesn't apply to homeowners, so their reminders don't mention it. Charging a homeowner interest needs a term in your contract agreeing it.
+
+Invoice numbers run INV-0001 onwards. To continue your existing numbering, set **Next invoice number** in Settings; it can only go up, so no number is used twice. Cancelled invoices keep their number.
+
 ## Settings
 
-Business details, VAT number, sign-off name, where replies go, bank details (stored in the private store, never in the code), quote validity, and the wording of every email. Placeholders such as `{firstName}` and `{link}` are filled in; `{link}` must stay in every email.
+Business details, the legal name shown on invoices (a sole trader trading under a business name must show their own name), VAT number, sign-off name, where replies go, bank details (stored in the private store, never in the code), quote validity, and the wording of every email. Placeholders such as `{firstName}` and `{link}` are filled in; `{link}` must stay in every email.
 
 ## Customer links
 

@@ -1,14 +1,13 @@
 // Quote workflow: what the customer sees, the PDF, sending, follow-ups.
-import { getSettings, fill } from "./settings.js";
+import { fill } from "./settings.js";
 import { renderPdf } from "./pdf.js";
-import { totals, gbp, pence, validUntil, quoteStatus, makeLink, changeDoc, note, logSend, DocError, allDocs } from "./docs.js";
-import { sendEmail, mailOwner, SITE } from "./mail.js";
+import { totals, gbp, pence, validUntil, quoteStatus, makeLink, changeDoc, note, logSend, DocError } from "./docs.js";
+import { sendEmail, SITE } from "./mail.js";
 import { changeLead } from "./leads.js";
 import { londonDay, addDays } from "./leads.js";
 import { validEmail } from "./form.js";
-import { readJson, writeJson } from "./store.js";
 
-const nice = (d) => (d ? new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "");
+export const nice = (d) => (d ? new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "");
 const qtyText = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/0+$/, ""));
 export const firstName = (name) => (String(name || "").trim().split(/\s+/)[0] || "").replace(/[^\p{L}'-]/gu, "").slice(0, 30) || "there";
 export const docLink = (d) => `${SITE}/doc/#t=${d.link.token}`;
@@ -146,48 +145,3 @@ export function quoteFollowUpsDue(quotes, s, today = londonDay()) {
   }
   return out;
 }
-
-export const RUN = "automation/last-run.json";
-
-// Runs the day's automated emails. In dry-run mode nothing is sent to
-// customers: the emails that would have gone are saved for David to read in
-// the dashboard and summarised to him by email.
-export async function runAutomation({ now = new Date(), mode } = {}) {
-  const s = await getSettings();
-  mode = mode || s.automation.mode;
-  const today = londonDay(now);
-  const quotes = await allDocs("quote");
-  const plan = quoteFollowUpsDue(quotes, s, today);
-  const items = [];
-  for (const p of plan) {
-    const q = quotes.find((x) => x.id === p.id);
-    const mail = composeEmail(q, p.templateKey, s, { total: gbp(totals(q).total), validUntil: nice(validUntil(q)) }, { automated: true });
-    const item = { kind: p.kind, id: p.id, number: p.number, step: p.step, to: p.to, customer: p.customer, subject: mail.subject, text: mail.text };
-    if (mode !== "live") { items.push({ ...item, sent: false }); continue; }
-    try {
-      await sendEmail({ to: p.to, replyTo: replyTo(s), ...mail, headers: { "List-Unsubscribe": `<mailto:${s.business.email}?subject=STOP%20${q.number}>` } });
-      await changeDoc("quote", q.id, (d) => {
-        d.followUps.sent.push({ step: p.step, at: now.toISOString() });
-        for (const n of p.skipped) d.followUps.sent.push({ step: n, at: now.toISOString(), skipped: true });
-        note(d, `Follow-up ${p.step} emailed to ${p.to}`, now);
-        return d;
-      });
-      await logSend({ kind: "quote", id: q.id, number: q.number, type: `follow-up ${p.step}`, to: p.to, subject: mail.subject, mode: "live", ok: true });
-      items.push({ ...item, sent: true });
-    } catch (e) {
-      await logSend({ kind: "quote", id: q.id, number: q.number, type: `follow-up ${p.step}`, to: p.to, subject: mail.subject, mode: "live", ok: false, error: String(e.message).slice(0, 200) });
-      items.push({ ...item, sent: false, error: "Email failed" });
-    }
-  }
-  if (mode !== "live") for (const i of items) await logSend({ kind: i.kind, id: i.id, number: i.number, type: `follow-up ${i.step}`, to: i.to, subject: i.subject, mode: "dry-run", ok: true });
-  const run = { at: now.toISOString(), mode: mode === "live" ? "live" : "dry-run", items };
-  await writeJson(RUN, run);
-  if (items.length && mode !== "live") {
-    await mailOwner({
-      subject: `EYR: ${items.length} reminder email${items.length === 1 ? "" : "s"} ready (dry run, nothing sent)`,
-      text: [`Dry run: these would have been sent today. Nothing has gone to customers.`, "", ...items.map((i) => `- ${i.number} to ${i.customer} <${i.to}>: "${i.subject}"`), "", `Read them in full under Quotes > Automated emails: ${SITE}/admin/`, "When you're happy, turn on live sending there."].join("\n"),
-    }).catch((e) => console.error("dry-run summary not emailed", e.message));
-  }
-  return run;
-}
-export const lastRun = async () => (await readJson(RUN))?.data || null;

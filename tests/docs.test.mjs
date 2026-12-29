@@ -12,7 +12,8 @@ const { startServer } = await import("./server.mjs");
 const mail = await import("../api/_lib/mail.js");
 const { buildLead, saveLead, getLead, addDays, londonDay } = await import("../api/_lib/leads.js");
 const { getDoc, totals, quoteStatus } = await import("../api/_lib/docs.js");
-const { runAutomation, quoteFollowUpsDue } = await import("../api/_lib/quotes.js");
+const { quoteFollowUpsDue } = await import("../api/_lib/quotes.js");
+const { runAutomation } = await import("../api/_lib/automation.js");
 const { getSettings } = await import("../api/_lib/settings.js");
 const { safe } = await import("../api/_lib/pdf.js");
 

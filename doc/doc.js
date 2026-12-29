@@ -68,8 +68,19 @@ function quoteActions(d) {
   return [accept, decline];
 }
 
+function invoiceCards(d) {
+  const banner = d.status === "paid" ? h("section.card.banner.good", h("h2", "Paid in full. Thank you.")) :
+    d.status === "void" ? h("section.card.banner.bad", h("h2", "This invoice has been cancelled"), h("p", "There's nothing to pay on it.")) :
+    d.status === "overdue" ? h("section.card.banner.bad", h("h2", `Overdue: ${d.balance} was due by ${date(d.dueDate)}`), h("p", "If you've paid in the last few days, thank you. If there's a problem, please call us.")) : null;
+  const pay = d.bank && d.bank.accountNumber ? h("section.card", h("h2", "How to pay"),
+    h("p", `Amount due: `, h("strong", d.balance), d.dueDate ? ` by ${date(d.dueDate)}` : ""),
+    h("p", "By bank transfer to:"), h("ul", h("li", `Account name: ${d.bank.accountName}`), h("li", `Sort code: ${d.bank.sortCode}`), h("li", `Account number: ${d.bank.accountNumber}`), h("li", `Reference: ${d.bank.reference}`)),
+    h("p.small", "Please use the reference so we can match your payment.")) : null;
+  return [banner, d.paid !== "£0.00" && d.status !== "void" ? h("section.card", h("p", `Paid so far: ${d.paid}. Balance: `, h("strong", d.balance))) : null, pay];
+}
+
 function stopCard() {
-  return h("section.card.noprint", h("h2", "Reminder emails"), h("p", "We send a few polite reminders about this document. If you'd rather we didn't, you can stop them here."),
+  return h("section.card.noprint", h("h2", "Reminder emails"), h("p", "We send a few reminders about this document. If you'd rather we didn't, you can stop them here."),
     h("button.quiet", "Stop reminders", { type: "button", onclick: async (e) => {
       e.target.disabled = true;
       try { await call("stop"); tell("Done. We won't send any more reminder emails about this."); e.target.closest("section").remove(); }
@@ -83,7 +94,8 @@ function show(d) {
     h("h1", `${d.kind === "quote" ? "Quotation" : "Invoice"} ${d.number}`),
     d.title ? h("p", h("strong", d.title)) : null,
     h("p.meta", `For ${d.customer.name}${d.customer.postcode ? `, ${d.customer.postcode}` : ""}`),
-    h("p.meta", [d.issuedOn ? `Dated ${date(d.issuedOn)}` : "", d.validUntil ? `Valid until ${date(d.validUntil)}` : ""].filter(Boolean).join(" · ")),
+    h("p.meta", [d.issuedOn ? `Dated ${date(d.issuedOn)}` : "", d.validUntil ? `Valid until ${date(d.validUntil)}` : "", d.dueDate ? `Due by ${date(d.dueDate)}` : ""].filter(Boolean).join(" · ")),
+    d.business.legalName ? h("p.small", d.business.legalName) : null,
     d.business.vatNumber ? h("p.small", `VAT registration no. ${d.business.vatNumber}`) : null,
     h("div.actions.noprint", h("button.quiet", "Download PDF", { type: "button", onclick: async (e) => {
       e.target.disabled = true;
@@ -95,7 +107,7 @@ function show(d) {
     h("section.card", h("h2", "What's included"), itemsTable(d), totalsTable(d)),
     d.stages?.length ? h("section.card", h("h2", "Payment stages"), h("ul", d.stages.map((s) => h("li", `${s.label}: ${s.percent}% (${s.amount})`)))) : null,
     textCard("Notes", d.notes), textCard("Not included", d.exclusions),
-    d.kind === "quote" ? quoteActions(d) : null,
+    d.kind === "quote" ? quoteActions(d) : invoiceCards(d),
     wantsStop ? stopCard() : null,
     h("p.small", "Questions? Call or WhatsApp 07498 951487, or reply to our email."),
   ].flat().filter(Boolean));
@@ -104,3 +116,6 @@ function show(d) {
 history.replaceState(null, "", "/doc/" + (token ? `#t=${token}${wantsStop ? "&stop=1" : ""}` : ""));
 if (!token) app.replaceChildren(h("section.card", h("h1", "This link is incomplete"), h("p", "Please open the link from our email again, or call us on 07498 951487.")));
 else call("get").then(({ doc }) => show(doc)).catch((e) => app.replaceChildren(h("section.card.banner.bad", h("h1", "We couldn't open this document"), h("p", e.message))));
+// Opening another of our links in the same tab only changes the part after
+// the "#", which doesn't reload the page by itself.
+addEventListener("hashchange", () => location.reload());

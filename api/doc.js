@@ -8,11 +8,12 @@ import { storeReady } from "./_lib/store.js";
 import { resolveLink, logView, changeDoc, note, quoteStatus } from "./_lib/docs.js";
 import { getSettings } from "./_lib/settings.js";
 import { quoteView, quotePdf } from "./_lib/quotes.js";
+import { invoiceView, invoicePdf } from "./_lib/invoices.js";
 import { mailOwner, SITE } from "./_lib/mail.js";
 
 const GIF = Buffer.from("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7", "base64");
-const VIEW = { quote: quoteView };
-const PDF = { quote: quotePdf };
+const VIEW = { quote: quoteView, invoice: invoiceView };
+const PDF = { quote: quotePdf, invoice: invoicePdf };
 const ipOf = (req) => req.headers["x-real-ip"] || (req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
 
 export default async function handler(req, res) {

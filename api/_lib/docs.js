@@ -13,7 +13,7 @@ import { londonDay, addDays, cleanPostcode, isTest, LEAD_ID } from "./leads.js";
 
 export class DocError extends Error {}
 export const DOC_ID = /^[a-z]{1,3}_[A-Za-z0-9]{16}$/;
-const KIND = { quote: { dir: "quotes/", prefix: "q", label: "Q" } };
+const KIND = { quote: { dir: "quotes/", prefix: "q", label: "Q" }, invoice: { dir: "invoices/", prefix: "i", label: "INV" } };
 export const pathOf = (kind, id) => `${KIND[kind].dir}${id}.json`;
 const newId = (kind) => `${KIND[kind].prefix}_${randomBytes(12).toString("base64url").replace(/[-_]/g, "").padEnd(16, "0").slice(0, 16)}`;
 
@@ -61,6 +61,18 @@ export async function nextNumber(kind) {
   let n;
   await updateJson("counters.json", (c) => { n = (c[kind] || 0) + 1; c[kind] = n; return c; }, {});
   return `${KIND[kind].label}-${String(n).padStart(4, "0")}`;
+}
+
+// Lets David continue his existing invoice numbering. It never goes
+// backwards, so a number can't be issued twice.
+export async function setNextNumber(kind, next) {
+  if (!Number.isInteger(next) || next < 1 || next > 999999) throw new DocError("The next number must be a whole number.");
+  let current;
+  await updateJson("counters.json", (c) => { current = c[kind] || 0; if (next - 1 <= current) return undefined; c[kind] = next - 1; return c; }, {});
+  if (next - 1 < current) throw new DocError(`Number ${next} has already been used; the next one is ${current + 1}.`);
+}
+export async function peekNextNumber(kind) {
+  return ((await readJson("counters.json"))?.data?.[kind] || 0) + 1;
 }
 
 // --- Records ----------------------------------------------------------------

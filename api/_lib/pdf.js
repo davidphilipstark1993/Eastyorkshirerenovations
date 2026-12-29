@@ -71,7 +71,7 @@ export async function renderPdf(doc) {
   write(doc.business.name, { size: 18, f: bold, color: BRAND });
   write(doc.heading.toUpperCase(), { x: A4[0] - M, size: 16, f: bold, right: true });
   y -= 16;
-  for (const l of [doc.business.address, `${doc.business.phone}  ·  ${doc.business.email}`.replace("·", "-"), doc.business.website, doc.vatNumber ? `VAT registration no. ${doc.vatNumber}` : null].filter(Boolean)) { write(l, { size: 9, color: SOFT }); y -= 12; }
+  for (const l of [doc.business.legalName || null, doc.business.address, `${doc.business.phone}  ·  ${doc.business.email}`.replace("·", "-"), doc.business.website, doc.vatNumber ? `VAT registration no. ${doc.vatNumber}` : null].filter(Boolean)) { write(l, { size: 9, color: SOFT }); y -= 12; }
   let my = A4[1] - M - 16;
   for (const [k, v] of doc.meta) {
     const yy = y; y = my;

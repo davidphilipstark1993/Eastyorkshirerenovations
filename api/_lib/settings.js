@@ -13,9 +13,19 @@ export const TEMPLATE_KEYS = {
   quoteFollow1: "Quote: first follow-up",
   quoteFollow2: "Quote: second follow-up",
   quoteFollow3: "Quote: last follow-up",
+  invoiceSend: "Invoice: first email",
+  invoiceBefore: "Invoice: 3 days before due",
+  invoiceDue: "Invoice: on the due date",
+  invoiceOverdue7: "Invoice: 7 days overdue",
+  invoiceOverdue14: "Invoice: 14 days overdue",
+  invoiceOverdue30: "Invoice: 30 days overdue",
 };
 
-// {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}
+// Quotes: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}
+// Invoices also: {balance} {dueDate} {daysOverdue} {bankDetails} {interestLine}
+// {interestLine} is empty unless the customer is a business and the invoice is
+// at least 14 days overdue (the Late Payment of Commercial Debts (Interest)
+// Act 1998 only covers business-to-business debts, not homeowners).
 export const DEFAULT_TEMPLATES = {
   quoteSend: {
     subject: "Your quotation from East Yorkshire Renovation ({number})",
@@ -33,11 +43,38 @@ export const DEFAULT_TEMPLATES = {
     subject: "Quotation {number}: valid until {validUntil}",
     body: "Dear {firstName},\n\nThis is a last note about our quotation {number}, which is valid until {validUntil}. If you've decided not to go ahead, that's no problem at all, and a quick reply would help us plan. If you'd like to proceed, you can accept it here:\n\n{link}\n\nThis is the last reminder we'll send about this quotation.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
   },
+  invoiceSend: {
+    subject: "Invoice {number} from East Yorkshire Renovation",
+    body: "Dear {firstName},\n\nPlease find attached invoice {number} for {total}, due by {dueDate}. You can also view it online here:\n\n{link}\n\nPayment by bank transfer to:\n{bankDetails}\nPlease use {number} as the payment reference.\n\nThank you for choosing us.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  invoiceBefore: {
+    subject: "Invoice {number} is due on {dueDate}",
+    body: "Dear {firstName},\n\nJust a friendly reminder that invoice {number} for {balance} is due on {dueDate}. You can view it here:\n\n{link}\n\nPayment by bank transfer to:\n{bankDetails}\nReference: {number}\n\nIf you've already paid, thank you, and please ignore this email.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  invoiceDue: {
+    subject: "Invoice {number} is due today",
+    body: "Dear {firstName},\n\nInvoice {number} for {balance} is due for payment today. You can view it here:\n\n{link}\n\nPayment by bank transfer to:\n{bankDetails}\nReference: {number}\n\nIf you've already paid, thank you, and please ignore this email.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  invoiceOverdue7: {
+    subject: "Invoice {number}: payment overdue",
+    body: "Dear {firstName},\n\nOur records show that invoice {number} was due on {dueDate} and {balance} is still outstanding. If you've paid in the last few days, thank you, and please ignore this. If there's a problem with the invoice or the work, please let me know so we can sort it out.\n\n{link}\n\nPayment by bank transfer to:\n{bankDetails}\nReference: {number}\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  invoiceOverdue14: {
+    subject: "Invoice {number}: now {daysOverdue} days overdue",
+    body: "Dear {firstName},\n\nInvoice {number} is now {daysOverdue} days overdue, with {balance} outstanding. Please arrange payment as soon as possible, or contact me if you'd like to agree a payment plan.\n\n{interestLine}{link}\n\nPayment by bank transfer to:\n{bankDetails}\nReference: {number}\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  invoiceOverdue30: {
+    subject: "Invoice {number}: final reminder",
+    body: "Dear {firstName},\n\nInvoice {number} is now {daysOverdue} days overdue, and {balance} remains unpaid despite our earlier reminders. Please pay within 7 days, or contact me before then to agree a payment plan. If we don't hear from you, we may need to take further steps to recover the amount owed.\n\n{interestLine}{link}\n\nPayment by bank transfer to:\n{bankDetails}\nReference: {number}\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
 };
 
 export const DEFAULTS = {
   business: {
     name: "East Yorkshire Renovation",
+    // A sole trader using a business name must show their own name on
+    // invoices, e.g. "David Stark trading as East Yorkshire Renovation".
+    legalName: "",
     phone: "07498 951487",
     email: "info@eastyorkshirerenovation.com",
     address: "Station Road, Hessle, HU13 0BG",
@@ -47,6 +84,7 @@ export const DEFAULTS = {
   },
   bank: { accountName: "", sortCode: "", accountNumber: "" },
   quotes: { validityDays: 30, followUpDays: [3, 7, 14], linkDaysAfterExpiry: 60 },
+  invoices: { dueDays: 14, linkDaysAfterDue: 180 },
   automation: { mode: "dry-run", liveSince: null },
   templates: {},
 };
@@ -86,6 +124,11 @@ export async function saveSettings(edits) {
       const v = Number(edits.quotes.validityDays);
       if (!Number.isInteger(v) || v < 1 || v > 365) throw new SettingsError("Validity must be between 1 and 365 days.");
       s.quotes = { ...(s.quotes || {}), validityDays: v };
+    }
+    if (edits.invoices) {
+      const v = Number(edits.invoices.dueDays);
+      if (!Number.isInteger(v) || v < 0 || v > 120) throw new SettingsError("Payment terms must be between 0 and 120 days.");
+      s.invoices = { ...(s.invoices || {}), dueDays: v };
     }
     if (edits.template) {
       const { key, subject, body, reset } = edits.template;

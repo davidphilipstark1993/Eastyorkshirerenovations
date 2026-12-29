@@ -59,9 +59,9 @@ function automationSection() {
   const canGoLive = run && run.mode === "dry-run" && run.items.length > 0;
   return h("section", h("h2", "Automated emails"),
     h("p", live ? h("strong", `Live: follow-ups go to customers every morning (since ${when(a.liveSince)}).`) : h("strong", "Dry run: nothing goes to customers. Each morning you get a list of what would have been sent.")),
-    h("p.small", "Quotes are followed up 3, 7 and 14 days after sending, unless accepted, declined, expired, paused, or marked as replied. Each email has a link that lets the customer stop reminders."),
+    h("p.small", "Quotes are followed up 3, 7 and 14 days after sending, unless accepted, declined, expired, paused, or marked as replied. Invoices get reminders around the due date until paid. Each email has a link that lets the customer stop reminders."),
     run ? [h("h3", `Last run: ${when(run.at)} (${run.mode === "live" ? "live" : "dry run"}), ${run.items.length} email${run.items.length === 1 ? "" : "s"}`),
-      run.items.map((i) => h("details", h("summary", `${i.number} to ${i.customer} <${i.to}>: ${i.subject}${i.sent ? " (sent)" : run.mode === "live" ? " (not sent)" : ""}`), h("p.said", i.text)))] : h("p.small", "No run yet."),
+      run.items.map((i) => h("details", h("summary", `${i.number} (${i.type || "follow-up"}) to ${i.customer} <${i.to}>: ${i.subject}${i.sent ? " (sent)" : run.mode === "live" ? " (not sent)" : ""}`), h("p.said", i.text)))] : h("p.small", "No run yet."),
     h("div.actions",
       h("button.quiet", "Run a dry run now", { type: "button", onclick: async () => { try { await ctx.api("automation-preview"); ctx.tell("Dry run done. Nothing was sent to customers."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } }),
       live ? h("button.danger", "Stop live sending", { type: "button", onclick: async () => { try { await ctx.api("automation-live", { on: false }); ctx.tell("Back to dry run."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })
@@ -164,6 +164,10 @@ export function openQuote(q) {
     h("div.actions", h("a.quiet", "View PDF", { href: `/api/admin?action=quote-pdf&id=${q.id}`, target: "_blank", rel: "noopener" }), q.linkUrl ? h("a.quiet", "Open the customer page", { href: q.linkUrl, target: "_blank", rel: "noopener" }) : null),
     q.acceptance ? h("p.said", `Accepted by "${q.acceptance.name}" on ${when(q.acceptance.at)} from ${q.acceptance.ip}. This is the customer's acceptance of the quote; it becomes a confirmed job when you confirm it.`) : null,
     q.status === "accepted" && !q.confirmedAt ? act("Confirm the job (marks the enquiry won)", "quote-confirm", {}, "button", "Job confirmed.") : null,
+    q.status === "accepted" ? h("div", h("h3", "Invoice this job"), h("div.actions",
+      h("button.quiet", "Invoice the full amount", { type: "button", onclick: () => makeInvoice({ quoteId: q.id }) }),
+      q.stages.map((st, i) => h("button.quiet", `Invoice: ${st.label} (${st.percent}%)`, { type: "button", onclick: () => makeInvoice({ quoteId: q.id, stage: i }) }))),
+      invoicesFor((x) => x.quoteId === q.id)) : null,
     q.declined ? h("p.said", `Declined on ${when(q.declined.at)}${q.declined.reason ? `: ${q.declined.reason}` : ""}`) : null,
     q.status !== "draft" ? h("div.actions",
       act(q.followUps.paused ? "Restart follow-ups" : "Pause follow-ups", "quote-edit", { edits: { paused: !q.followUps.paused } }),
@@ -189,17 +193,123 @@ export function settingsTab() {
   return [
     h("div.two",
       h("section", h("h2", "Business details on quotes"), h("form",
-        input("Business name", "name", s.business.name), input("Phone", "phone", s.business.phone), input("Email shown", "email", s.business.email), input("Address", "address", s.business.address),
+        input("Business name", "name", s.business.name), input("Legal name on invoices (sole trader: “Your Name trading as East Yorkshire Renovation”)", "legalName", s.business.legalName), input("Phone", "phone", s.business.phone), input("Email shown", "email", s.business.email), input("Address", "address", s.business.address),
         input("VAT number (leave empty if not VAT registered)", "vatNumber", s.business.vatNumber, { placeholder: "GB123456789" }), input("Signed off by", "signOff", s.business.signOff),
         input("Replies go to (empty = the sending address)", "replyTo", s.business.replyTo, { type: "email" }), h("p"), h("button", "Save", { type: "submit" }),
         { onsubmit: save((f) => ({ business: f })) })),
       h("section", h("h2", "Bank details for invoices"), h("p.small", "Kept in the private store, never in the website's code. Shown on invoices only."), h("form",
         input("Account name", "accountName", s.bank.accountName), input("Sort code", "sortCode", s.bank.sortCode, { inputmode: "numeric" }), input("Account number", "accountNumber", s.bank.accountNumber, { inputmode: "numeric" }), h("p"), h("button", "Save", { type: "submit" }),
         { onsubmit: save((f) => ({ bank: f })) }),
-        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }), h("p"), h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }))),
-    h("section", h("h2", "Email wording"), h("p.small", "Placeholders: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}. Keep {link} in every message."),
+        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }), h("p"), h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }),
+        h("h3", "Invoices"), h("form", input("Payment terms (days)", "dueDays", s.invoices.dueDays, { type: "number", min: 0, max: 120 }),
+          input(`Next invoice number (now INV-${String(ctx.state.docs.nextInvoice).padStart(4, "0")}; can only go up)`, "nextInvoiceNumber", "", { type: "number", min: ctx.state.docs.nextInvoice }), h("p"), h("button", "Save", { type: "submit" }),
+          { onsubmit: save((f) => ({ invoices: { dueDays: f.dueDays }, nextInvoiceNumber: f.nextInvoiceNumber })) }))),
+    h("section", h("h2", "Email wording"), h("p.small", "Placeholders: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}; for invoices also {balance} {dueDate} {daysOverdue} {bankDetails} {interestLine}. Keep {link} in every message. {interestLine} is only filled in for business customers from 14 days overdue."),
       h("label", "Email", tplPick), edited, h("form", h("label", "Subject", subject), h("label", "Message", body), h("div.actions", h("button", "Save wording", { type: "submit" }),
         h("button.quiet", "Back to the standard wording", { type: "button", onclick: async () => { try { await ctx.api("settings", { edits: { template: { key: tplPick.value, reset: true } } }); ctx.tell("Standard wording restored."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })),
         { onsubmit: save(() => ({ template: { key: tplPick.value, subject: subject.value, body: body.value } }), "Wording saved.") })),
   ];
+}
+
+// --- Invoices ------------------------------------------------------------------
+const INV = { draft: "Draft", sent: "Sent", opened: "Opened", "part-paid": "Part paid", paid: "Paid", overdue: "Overdue", void: "Cancelled" };
+export function invoiceTag(i) {
+  const st = i.statusNow;
+  const label = st === "opened" ? (i.opened.startsWith("opened (page)") ? "Opened (page)" : "Opened (email)") : st === "overdue" ? `Overdue ${i.daysOverdue} day${i.daysOverdue === 1 ? "" : "s"}` : INV[st];
+  const cls = { paid: "span.tag.good", overdue: "span.tag.bad", void: "span.tag.bad" }[st] || "span.tag";
+  return [h(cls, label), st === "overdue" && i.paid > 0 ? h("span.tag", "Part paid") : null, i.reminders.paused ? h("span.tag", "Reminders paused") : null, i.test ? h("span.tag", "Test") : null];
+}
+const invoicesFor = (f) => { const list = ctx.state.docs.invoices.filter(f); return list.length ? h("ul.plain", list.map((i) => h("li", h("button.link", `${i.number}, ${gbp(i.total)}`, { type: "button", onclick: () => openInvoice(i) }), " ", invoiceTag(i)))) : null; };
+async function makeInvoice(data) {
+  try { const { invoice } = await ctx.api("invoice-create", data); await ctx.load(); openInvoice(invoice); }
+  catch (e) { ctx.tell(e.message, true); }
+}
+export const invoicesForLead = (lead) => ctx.state.docs.invoices.filter((i) => i.leadId === lead.id);
+
+export function invoicesTab() {
+  const { docs } = ctx.state;
+  const r = docs.invoiceReport;
+  const rows = docs.invoices.slice(0, 300).map((i) => h("tr",
+    h("td", h("button.link", `${i.number} ${i.customer.name}`, { type: "button", onclick: () => openInvoice(i) }), h("div.small", i.title || "")),
+    h("td.n", gbp(i.total)), h("td.n", gbp(i.balance)), h("td", invoiceTag(i)), h("td", i.dueDate ? day(i.dueDate) : "Not sent"),
+    h("td", i.reminders.sent.filter((x) => !x.skipped).length || "–")));
+  return [
+    h("div.two",
+      h("section", h("h2", "Money owed"), h("div.big", gbp(r.outstanding)), h("p", `${r.outstandingCount} unpaid invoice${r.outstandingCount === 1 ? "" : "s"}, of which ${gbp(r.overdue)} is overdue.`),
+        table(["Overdue by", "Invoices", "Amount"], Object.entries(r.overdueBuckets).map(([k, v]) => [k, v.count, gbp(v.value)])),
+        h("p", `Received in the last 30 days: ${gbp(r.paid30)}. Drafts not sent: ${r.drafts}.`)),
+      h("section", h("h2", "Reminders"),
+        h("p", `Due today: ${r.remindersDueToday}. Sent in the last 7 days: ${r.remindersSent7}.`),
+        h("p.small", `Unpaid invoices get reminders ${docs.reminderSchedule.join(", ")}, getting firmer as they go. They stop when the invoice is paid, cancelled or paused, or the customer uses the stop link. For business customers, the 14 and 30 day reminders mention statutory late-payment interest (8% above the Bank of England base rate); that law doesn't cover homeowners, so their reminders don't.`),
+        h("p.small", "Payments are marked by hand: open the invoice and add each payment. It's added to the enquiry too, so “Money received” on the Enquiries tab includes it."))),
+    h("section", h("div.head", h("h2", "Invoices"), h("button", "New invoice", { type: "button", onclick: () => makeInvoice({ input: { customer: { name: "New customer" } } }) })),
+      docs.invoices.length ? h("div.scroll", h("table", h("thead", h("tr", ["Invoice", "Total", "Balance", "Status", "Due", "Reminders"].map((t, i) => h(i === 1 || i === 2 ? "th.n" : "th", t, { scope: "col" })))), h("tbody", rows)))
+        : h("p.small", "No invoices yet. Make one from an accepted quote (open the quote), or press New invoice.")),
+    automationSection(),
+    sendLog(),
+  ];
+}
+
+export function openInvoice(inv) {
+  const { panel } = ctx;
+  const draft = inv.status === "draft";
+  const err = h("p.error.tag.bad", { hidden: true, role: "alert" });
+  const fail = (m) => { err.textContent = m; err.hidden = false; err.scrollIntoView({ block: "center" }); };
+  const itemsBox = h("div");
+  const row = (it = { description: "", qty: 1, unit: "item", unitPrice: 0 }) => {
+    const r = h("div.row.item",
+      h("label", "Description", h("textarea", { rows: 2, value: it.description, "data-k": "description", disabled: !draft })),
+      h("label", "Qty", h("input", { type: "number", step: "any", min: 0, value: it.qty, "data-k": "qty", disabled: !draft })),
+      h("label", "Unit", h("input", { value: it.unit, "data-k": "unit", disabled: !draft })),
+      h("label", "Price each (£)", h("input", { type: "number", step: "any", value: it.unitPrice, "data-k": "unitPrice", disabled: !draft })),
+      draft ? h("button.link", "Remove line", { type: "button", onclick: () => r.remove() }) : h("span"));
+    return r;
+  };
+  itemsBox.append(...inv.items.map(row));
+  const read = () => [...itemsBox.children].map((r) => Object.fromEntries([...r.querySelectorAll("[data-k]")].map((i) => [i.dataset.k, i.value])));
+  const vat = h("select", { name: "vatRate", disabled: !draft }, [["20", "20% VAT"], ["5", "5% VAT"], ["0", "No VAT"]].map(([v, t]) => h("option", t, { value: v, selected: String(inv.vatRate) === v })));
+  const form = h("form",
+    h("h3", "Customer"),
+    h("div.row", input("Name", "name", inv.customer.name, { required: true }), input("Email", "email", inv.customer.email, { type: "email" }), input("Phone", "phone", inv.customer.phone), input("Postcode", "postcode", inv.customer.postcode)),
+    input("Address", "address", inv.customer.address, { rows: 2 }),
+    h("label.tick", h("input", { type: "checkbox", name: "business", checked: inv.customer.business }), " This customer is a business (statutory late-payment interest can be mentioned from 14 days overdue)"),
+    h("h3", "Invoice"), input("Heading", "title", inv.title), itemsBox,
+    draft ? h("button.quiet", "Add a line", { type: "button", onclick: () => itemsBox.append(row()) }) : h("p.small", "Amounts can't change once an invoice is sent. Cancel it and make a new one if they're wrong."),
+    h("div.row", h("label", "VAT", vat), draft ? input("Payment terms (days)", "dueDays", inv.dueDays, { type: "number", min: 0, max: 120 }) : input("Due date", "dueDate", inv.dueDate, { type: "date" })),
+    input("Notes (shown to the customer)", "notes", inv.notes, { rows: 3 }),
+    inv.status === "void" ? h("p.small", "This invoice is cancelled.") : h("div.actions", h("button", "Save", { type: "submit" }), draft ? h("button.quiet", "Save and email to customer", { type: "button", onclick: () => save(true) }) : null),
+    { onsubmit: (e) => { e.preventDefault(); save(false); } });
+  async function save(andSend) {
+    const f = Object.fromEntries(new FormData(form));
+    const edits = { customer: { name: f.name, email: f.email, phone: f.phone, postcode: f.postcode, address: f.address, business: Boolean(f.business) }, title: f.title, notes: f.notes, ...(draft ? { items: read(), vatRate: Number(vat.value), dueDays: Number(f.dueDays) } : f.dueDate && f.dueDate !== inv.dueDate ? { dueDate: f.dueDate } : {}) };
+    try {
+      let { invoice } = await ctx.api("invoice-edit", { id: inv.id, edits });
+      if (andSend) ({ invoice } = await ctx.api("invoice-send", { id: inv.id }));
+      ctx.tell(andSend ? `Invoice ${invoice.number} emailed to ${invoice.customer.email}.` : "Saved.");
+      await ctx.load(); openInvoice(invoice);
+    } catch (e) { fail(e.message); }
+  }
+  const act = (label, action, data, cls = "button.quiet", done = "Saved.") => h(cls, label, { type: "button", onclick: async () => { try { const { invoice } = await ctx.api(action, { id: inv.id, ...data }); ctx.tell(done); await ctx.load(); openInvoice(invoice); } catch (e) { fail(e.message); } } });
+  const payForm = h("form", h("div.row", input("Amount received (£)", "amount", "", { type: "number", step: "any", min: 0, required: true }), input("Date", "on", new Date().toISOString().slice(0, 10), { type: "date" }), input("How", "method", "Bank transfer")), h("button.quiet", "Record payment", { type: "submit" }),
+    { onsubmit: async (e) => { e.preventDefault(); try { const { invoice } = await ctx.api("invoice-payment", { id: inv.id, ...Object.fromEntries(new FormData(e.target)) }); ctx.tell("Payment recorded."); await ctx.load(); openInvoice(invoice); } catch (er) { fail(er.message); } } });
+  const quote = inv.quoteId && ctx.state.docs.quotes.find((q) => q.id === inv.quoteId);
+  panel.replaceChildren(...[
+    h("div.head", h("h2", `Invoice ${inv.number}: ${inv.customer.name}`, { id: "panel-title" }), h("button.quiet", "Close", { type: "button", onclick: () => panel.close() })),
+    err, h("p", invoiceTag(inv)),
+    h("p", `Total ${gbp(inv.total)}, paid ${gbp(inv.paid)}, balance `, h("strong", gbp(inv.balance)), inv.dueDate ? `, due ${day(inv.dueDate)}` : ""),
+    quote ? h("p", "From quote ", h("button.link", quote.number, { type: "button", onclick: () => openQuote(quote) }), inv.stage ? ` (${inv.stage.label}, ${inv.stage.percent}%)` : "") : null,
+    h("div.actions", h("a.quiet", "View PDF", { href: `/api/admin?action=invoice-pdf&id=${inv.id}`, target: "_blank", rel: "noopener" }), inv.linkUrl ? h("a.quiet", "Open the customer page", { href: inv.linkUrl, target: "_blank", rel: "noopener" }) : null),
+    inv.status === "sent" ? [h("h3", "Payments"),
+      inv.payments.length ? h("ul.plain", inv.payments.map((p) => h("li", `${gbp(p.amount / 100)} on ${day(p.on)} (${p.method}) `, h("button.link", "Remove", { type: "button", onclick: async () => { try { const { invoice } = await ctx.api("invoice-payment-remove", { id: inv.id, paymentId: p.id }); await ctx.load(); openInvoice(invoice); } catch (e) { fail(e.message); } } })))) : h("p.small", "No payments recorded yet."),
+      inv.balance > 0 ? payForm : null,
+      h("div.actions", act(inv.reminders.paused ? "Restart reminders" : "Pause reminders", "invoice-edit", { edits: { paused: !inv.reminders.paused } }),
+        inv.paid === 0 ? h("button.danger", "Cancel this invoice", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Cancel it for good? The number stays on record."; return; } try { const { invoice } = await ctx.api("invoice-edit", { id: inv.id, edits: { void: true } }); ctx.tell("Invoice cancelled."); await ctx.load(); openInvoice(invoice); } catch (er) { fail(er.message); } } }) : null),
+      inv.link ? [h("p", "Customer link: ", h("input", { readOnly: true, value: inv.linkUrl, onfocus: (e) => e.target.select(), "aria-label": "Customer link" })), h("p.small", `Works until ${day(inv.link.expiresOn)}.`), h("div.actions", act("Make a new link (old one stops)", "invoice-link", { renew: true }), act("Turn the link off", "invoice-link", { revoke: true }, "button.danger"))] : act("Make a new link", "invoice-link", { renew: true })] : null,
+    form,
+    h("h3", "Views"), inv.views.length ? h("ul.plain", inv.views.map((v) => h("li", `${when(v.at)}: ${v.via === "page" ? "opened the invoice page" : "email loaded (may be automatic)"}, ${v.device}`))) : h("p.small", "Not opened yet."),
+    h("h3", "History"), h("ul.plain.log", [...inv.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))),
+    draft ? h("button.danger", "Delete this draft", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Delete for good?"; return; } try { await ctx.api("invoice-delete", { id: inv.id }); panel.close(); ctx.tell("Draft deleted."); ctx.load(); } catch (er) { fail(er.message); } } }) : null,
+  ].flat(3).filter(Boolean));
+  if (!panel.open) panel.showModal();
+  panel.scrollTop = 0;
 }
