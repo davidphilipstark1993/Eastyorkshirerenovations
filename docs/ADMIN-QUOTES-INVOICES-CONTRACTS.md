@@ -26,6 +26,14 @@ Automated emails start in **dry run**: each morning the system works out what it
 
 Invoice numbers run INV-0001 onwards. To continue your existing numbering, set **Next invoice number** in Settings; it can only go up, so no number is used twice. Cancelled invoices keep their number.
 
+## JCT contracts
+
+1. **Library**: upload your own purchased JCT contract PDFs (Contracts tab), for example Minor Works, Intermediate or Home Owner/Occupier. They're stored privately and only you can download them. JCT wording is copyright, so the site never writes it.
+2. **Contract record**: open an accepted quote and press **Create a contract record**. The customer (employer), your legal name (contractor), the site, the works, the contract sum and the payment stages are filled in from the quote. Choose the form, and add start, completion and signed dates.
+3. **Particulars summary**: the **Contract particulars summary (PDF)** lists those details for you to copy into the JCT form. It says plainly that it isn't a contract and contains no JCT terms.
+4. **Signing**: get the JCT form signed as you normally would, then upload the signed copy and set the status to *Signed* (it needs the signed date). Online e-signing (DocuSign, Adobe Acrobat Sign and others) is paid and isn't connected; it can be added later if you want it.
+5. **Status**: Being prepared, Sent for signing, Signed, Work in progress, Complete, Cancelled. Records with a signed copy can't be deleted, only cancelled.
+
 ## Settings
 
 Business details, the legal name shown on invoices (a sole trader trading under a business name must show their own name), VAT number, sign-off name, where replies go, bank details (stored in the private store, never in the code), quote validity, and the wording of every email. Placeholders such as `{firstName}` and `{link}` are filled in; `{link}` must stay in every email.
@@ -36,7 +44,7 @@ Links look like `/doc/#t=<random>`. They contain no customer details, aren't sen
 
 ## Backups and undoing
 
-- **Download a full backup** (Quotes tab, Email log section) saves every enquiry, quote, setting and email log entry as one JSON file. Do this before any big change.
+- **Download a full backup** (Quotes tab, Email log section) saves every enquiry, quote, invoice, contract record, setting and email log entry as one JSON file. Uploaded contract PDFs aren't in it: download those from the Contracts tab. Do this before any big change.
 - Nothing here changes existing enquiries except adding the quote amount and outcome when you send or confirm a quote, exactly as typing them by hand would. New data lives in new folders (`quotes/`, `settings/`, `sendlog/`, `automation/`, `links/`), so reverting the code leaves enquiries untouched.
 
 ## Tests

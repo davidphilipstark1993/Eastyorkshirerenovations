@@ -6,6 +6,7 @@ import { getSettings, saveSettings, SettingsError, TEMPLATE_KEYS } from "./setti
 import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note, setNextNumber, peekNextNumber } from "./docs.js";
 import { sendQuote, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
 import { runAutomation, lastRun } from "./automation.js";
+import { library, addToLibrary, removeFromLibrary, createContract, editContract, attachSigned, particularsPdf, readPdf, FORMS, STATUSES } from "./contracts.js";
 import { createInvoice, editInvoice, sendInvoice, invoicePdf, invoiceStatus, addPayment, removePayment, paidPence, balancePence, daysOverdue, invoiceRemindersDue, REMINDERS } from "./invoices.js";
 import { listFiles, readJson, deleteFiles } from "./store.js";
 
@@ -71,11 +72,15 @@ export function docsReport(quotes, leads, sends, s, today = londonDay()) {
 }
 
 export async function docsData() {
-  const [quotes, invoices, s, run, sends, leads, nextInvoice] = await Promise.all([allDocs("quote"), allDocs("invoice"), getSettings(), lastRun(), recentSends(), allLeads(), peekNextNumber("invoice")]);
+  const [quotes, invoices, contracts, lib, s, run, sends, leads, nextInvoice] = await Promise.all([allDocs("quote"), allDocs("invoice"), allDocs("contract"), library(), getSettings(), lastRun(), recentSends(), allLeads(), peekNextNumber("invoice")]);
   const today = londonDay();
   return {
     quotes: quotes.map((q) => summary(q, today)),
     invoices: invoices.map((i) => invSummary(i, today)),
+    contracts,
+    library: lib,
+    contractForms: FORMS,
+    contractStatuses: STATUSES,
     invoiceReport: invoiceReport(invoices, sends, s, today),
     nextInvoice,
     reminderSchedule: REMINDERS.map((r) => r.label),
@@ -90,7 +95,8 @@ export async function docsData() {
 export async function backup() {
   // Sign-in records and link tokens are left out: they can be remade.
   const out = {};
-  for (const prefix of ["leads/", "quotes/", "invoices/", "contracts/", "settings/", "sendlog/", "automation/"])
+  // Uploaded PDFs (contract-files/) aren't included: download them from the Contracts tab.
+  for (const prefix of ["leads/", "quotes/", "invoices/", "contracts/", "contract-library/", "settings/", "sendlog/", "automation/"])
     for (const f of (await listFiles(prefix)).filter((x) => x.pathname.endsWith(".json"))) out[f.pathname] = (await readJson(f.pathname))?.data ?? null;
   out["counters.json"] = (await readJson("counters.json"))?.data ?? null;
   return { madeAt: new Date().toISOString(), files: out };
@@ -103,6 +109,22 @@ export async function pdfFor(kind, id) {
   return { pdf: await (kind === "invoice" ? invoicePdf : quotePdf)(d, s), number: d.number };
 }
 export const quotePdfFor = (id) => pdfFor("quote", id);
+export async function contractSummaryFor(id) {
+  const c = await getDoc("contract", id);
+  return c ? { pdf: await particularsPdf(c, await getSettings()), number: c.number } : null;
+}
+export { readPdf };
+
+// PDF uploads: a contract form for the library, or a signed copy.
+export async function uploadPdf(buf, headers) {
+  if (headers["x-upload"] === "library") return { item: await addToLibrary(buf, { title: decodeURIComponent(headers["x-title"] || ""), form: headers["x-form"] }) };
+  if (headers["x-upload"] === "signed") {
+    const c = await attachSigned(line(headers["x-contract"], 40), buf);
+    if (!c) throw new DocError("Contract record not found.");
+    return { contract: c };
+  }
+  throw new DocError("Unknown upload.");
+}
 
 export async function docAction(body) {
   const id = line(body.id, 40);
@@ -137,6 +159,26 @@ export async function docAction(body) {
       if (!q) throw new DocError("Not found.");
       return kind === "invoice" ? { invoice: invSummary(q, londonDay()) } : { quote: summary(q, londonDay()) };
     }
+    case "contract-create": {
+      const q = body.quoteId ? await getDoc("quote", line(body.quoteId, 40)) : null;
+      if (body.quoteId && !q) throw new DocError("Quote not found.");
+      return { contract: await createContract({ quote: q, input: body.input || {} }, await getSettings()) };
+    }
+    case "contract-edit": {
+      const c = await changeDoc("contract", id, (d) => editContract(d, body.edits && typeof body.edits === "object" ? body.edits : {}));
+      if (!c) throw new DocError("Contract record not found.");
+      return { contract: c };
+    }
+    case "contract-delete": {
+      const c = await getDoc("contract", id);
+      if (!c) throw new DocError("Contract record not found.");
+      if (c.status !== "draft" || c.signedFileId) throw new DocError("Only a record still being prepared, with no signed copy, can be deleted. Set it to Cancelled instead.");
+      await deleteFiles([pathOf("contract", id)]);
+      return { ok: true };
+    }
+    case "library-remove":
+      await removeFromLibrary(line(body.libraryId, 40));
+      return { ok: true };
     case "invoice-create": {
       const s = await getSettings();
       if (body.quoteId) {
