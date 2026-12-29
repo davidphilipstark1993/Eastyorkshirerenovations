@@ -149,13 +149,27 @@ export async function docAction(body, ctx = {}) {
       return { quote: summary(await sendQuote(q, await getSettings()), londonDay()) };
     }
     case "quote-status": {
-      const to = line(body.to, 10);
-      if (to === "open") {
-        const [invs, cons] = await Promise.all([allDocs("invoice"), allDocs("contract")]);
-        if (invs.some((i) => i.quoteId === id) || cons.some((c) => c.quoteId === id)) throw new DocError("This quote has invoices or a contract record made from it, so its acceptance can't be undone.");
-      }
-      const q = await setQuoteStatus(id, to, { on: line(body.on, 10) || undefined, how: line(body.how, 10), reason: line(body.reason, 1000), name: line(body.name, 100) }, ctx?.by || "David");
+      // One status picker: sent, accepted or declined, from wherever the quote
+      // is now. A draft is marked as sent first (no email); a quote already
+      // accepted or declined is put back to sent first.
+      let to = line(body.to, 10);
+      if (to === "open") to = "sent";
+      if (!["sent", "accepted", "declined"].includes(to)) throw new DocError("Choose sent, accepted or declined.");
+      const by = ctx?.by || "David";
+      const on = line(body.on, 10) || londonDay();
+      let q = await getDoc("quote", id);
       if (!q) throw new DocError("Quote not found.");
+      if (q.status === to) throw new DocError(`This quote is already ${to}.`);
+      if (["accepted", "declined"].includes(q.status)) {
+        if (q.status === "accepted") {
+          const [invs, cons] = await Promise.all([allDocs("invoice"), allDocs("contract")]);
+          if (invs.some((i) => i.quoteId === id) || cons.some((c) => c.quoteId === id)) throw new DocError("This quote has invoices or a contract record made from it, so its acceptance can't be undone.");
+        }
+        q = await setQuoteStatus(id, "open", {}, by);
+      } else if (q.status === "draft") {
+        q = await markQuoteSent(q, on, await getSettings(), by);
+      } else if (to === "sent") throw new DocError("This quote is already sent.");
+      if (to !== "sent") q = await setQuoteStatus(id, to, { on, how: line(body.how, 10), reason: line(body.reason, 1000), name: line(body.name, 100) }, by);
       return { quote: summary(q, londonDay()) };
     }
     case "quote-confirm":

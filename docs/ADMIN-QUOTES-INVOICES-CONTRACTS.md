@@ -35,7 +35,17 @@ Quotes and invoices are numbered by the day they're issued: **20261229** for the
 
 ### Changing a quote's status by hand
 
-When a customer says yes or no by phone, email or in person, open the quote and use **Change status: customer said yes or no another way**. Pick the date and how they told you, then **Mark as accepted** or **Mark as declined** (with a reason if they gave one). Follow-ups stop. An accepted quote then works as if they'd accepted online: confirm the job, invoice it, make the contract record. A mistake can be undone (**Undo: put it back to sent**) until the job is confirmed or invoiced. The quote must be sent, or marked as sent, first. API: `{"action":"quote-status","id":"q_…","to":"accepted"|"declined"|"open","on":"YYYY-MM-DD","how":"phone"|"email"|"person"|"other","reason":"…"}`.
+Every quote that isn't a confirmed job has a **Status** box near the top. Pick **Sent**, **Accepted** or **Declined**, the date, and for accepted or declined how they told you (phone, email, in person) and any reason, then press **Change status**. Nothing is emailed.
+
+- From a draft, Accepted or Declined marks it as sent on that date first (it gets that day's number).
+- Accepted and Declined stop follow-ups. Sent puts a quote that was accepted or declined back to open.
+- An accepted quote can't be changed once it's invoiced, has a contract record, or the job is confirmed.
+- Opened and Expired are worked out automatically.
+- API: `{"action":"quote-status","id":"q_…","to":"sent"|"accepted"|"declined","on":"YYYY-MM-DD","how":"phone"|"email"|"person"|"other","reason":"…"}`.
+
+### Converting a quote into an invoice
+
+Once a quote is **Accepted**, its panel shows **Convert to an invoice**: **Invoice the full amount**, or one button per payment stage (for example "Invoice: Deposit (10%)"). That makes a draft invoice with the customer, work and amounts filled in, linked to the quote, for you to check and send.
 
 ### Deleting
 
