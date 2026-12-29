@@ -15,6 +15,7 @@ import { readRaw } from "./_lib/form.js";
 import { MAX_PDF } from "./_lib/contracts.js";
 import { checkKey, makeKey, removeKey, listKeys, logApi, recentApi, KeyError } from "./_lib/apikeys.js";
 import { seedChristina } from "./_lib/seed.js";
+import { fileName } from "./_lib/docs.js";
 import { summary as quoteSummary } from "./_lib/admin-docs.js";
 import { londonDay } from "./_lib/leads.js";
 
@@ -87,14 +88,14 @@ export default async function handler(req, res) {
         const got = await pdfFor(action === "invoice-pdf" ? "invoice" : "quote", query.get("id") || "");
         if (!got) return res.status(404).end();
         res.setHeader("Content-Type", "application/pdf");
-        res.setHeader("Content-Disposition", `inline; filename="${got.number}.pdf"`);
+        res.setHeader("Content-Disposition", `inline; filename="${fileName(got.number)}.pdf"`);
         return res.status(200).send(got.pdf);
       }
       if (action === "contract-summary") {
         const got = await contractSummaryFor(query.get("id") || "");
         if (!got) return res.status(404).end();
         res.setHeader("Content-Type", "application/pdf");
-        res.setHeader("Content-Disposition", `inline; filename="${got.number}-particulars.pdf"`);
+        res.setHeader("Content-Disposition", `inline; filename="${fileName(got.number)}-particulars.pdf"`);
         return res.status(200).send(got.pdf);
       }
       if (action === "contract-file") {
@@ -201,7 +202,7 @@ export default async function handler(req, res) {
         return res.status(200).json({ ...r, quote: quoteSummary(r.quote, londonDay()) });
       }
       default: {
-        const out = await docAction(body);
+        const out = await docAction(body, { by });
         return out ? res.status(200).json(out) : res.status(400).json({ error: "Unknown action." });
       }
     }

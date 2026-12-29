@@ -4,8 +4,8 @@
 import { randomBytes } from "crypto";
 import { getSettings } from "./settings.js";
 import { renderPdf } from "./pdf.js";
-import { totals, gbp, pence, makeLink, changeDoc, note, logSend, DocError, getDoc, nextNumber, pathOf, cleanCustomer, cleanItems } from "./docs.js";
-import { composeEmail, firstName } from "./quotes.js";
+import { totals, gbp, pence, makeLink, changeDoc, note, logSend, DocError, getDoc, nextNumber, pathOf, cleanCustomer, cleanItems, fileName } from "./docs.js";
+import { composeEmail, firstName, renumber } from "./quotes.js";
 import { sendEmail } from "./mail.js";
 import { changeLead, londonDay, addDays } from "./leads.js";
 import { line, text, validEmail } from "./form.js";
@@ -204,19 +204,20 @@ export async function sendInvoice(inv, s, now = new Date()) {
   if (inv.vatRate > 0 && !s.business.vatNumber) throw new DocError("VAT can only be charged by a VAT-registered business. Add the VAT number in Settings, or set VAT to 0% on this invoice.");
   inv.issuedOn = londonDay(now);
   inv.dueDate = addDays(inv.issuedOn, inv.dueDays);
+  await renumber("invoice", inv, inv.issuedOn);
   if (!inv.link) await makeLink("invoice", inv, addDays(inv.dueDate, s.invoices.linkDaysAfterDue));
   const pdf = await invoicePdf(inv, s);
   const mail = composeEmail(inv, "invoiceSend", s, invoiceValues(inv, s, inv.issuedOn));
   const to = inv.customer.email;
   try {
-    await sendEmail({ to, replyTo: replyTo(s), ...mail, attachments: [{ content: pdf.toString("base64"), filename: `${inv.number}.pdf`, type: "application/pdf", disposition: "attachment" }] });
+    await sendEmail({ to, replyTo: replyTo(s), ...mail, attachments: [{ content: pdf.toString("base64"), filename: `${fileName(inv.number)}.pdf`, type: "application/pdf", disposition: "attachment" }] });
   } catch (e) {
     await logSend({ kind: "invoice", id: inv.id, number: inv.number, type: "invoice", to, subject: mail.subject, mode: "live", ok: false, error: String(e.message).slice(0, 200) });
     throw new DocError("The email didn't send. Nothing has been marked as sent; try again shortly.");
   }
   await logSend({ kind: "invoice", id: inv.id, number: inv.number, type: "invoice", to, subject: mail.subject, mode: "live", ok: true });
   return changeDoc("invoice", inv.id, (d) => {
-    Object.assign(d, { issuedOn: inv.issuedOn, dueDate: inv.dueDate, link: inv.link, status: "sent", sentAt: now.toISOString() });
+    Object.assign(d, { number: inv.number, issuedOn: inv.issuedOn, dueDate: inv.dueDate, link: inv.link, status: "sent", sentAt: now.toISOString() });
     note(d, `Invoice emailed to ${to} (${gbp(totals(d).total)}, due ${inv.dueDate})`, now);
     return d;
   });

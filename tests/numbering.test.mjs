@@ -1,0 +1,109 @@
+import test, { before, after, beforeEach } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtempSync, rmSync } from "fs";
+import { tmpdir } from "os";
+import path from "path";
+
+const dir = mkdtempSync(path.join(tmpdir(), "eyr-num-"));
+Object.assign(process.env, { EYR_STORE_DIR: dir, CRM_SECRET: "n".repeat(40), CRON_SECRET: "c", SENDGRID_API_KEY: "SG.x", TO_EMAIL: "owner@site.test", FROM_EMAIL: "david@site.test" });
+delete process.env.BLOB_READ_WRITE_TOKEN;
+
+const { startServer } = await import("./server.mjs");
+const mail = await import("../api/_lib/mail.js");
+const { buildLead, saveLead, getLead, londonDay, addDays } = await import("../api/_lib/leads.js");
+const { getDoc, nextNumber } = await import("../api/_lib/docs.js");
+const { quoteFollowUpsDue } = await import("../api/_lib/quotes.js");
+const { getSettings } = await import("../api/_lib/settings.js");
+
+let url, server, sent = [], cookie, key, ip = 1;
+before(async () => { ({ server, url } = await startServer()); });
+after(() => { server.close(); rmSync(dir, { recursive: true, force: true }); });
+beforeEach(() => { sent = []; ip++; mail.setSenderForTests(async (m) => { sent.push(m); }); });
+
+const post = (data, headers = {}) => fetch(url + "/api/admin", { method: "POST", headers: { "Content-Type": "application/json", "x-real-ip": `10.7.0.${ip}`, ...headers }, body: JSON.stringify(data) });
+async function login() {
+  if (cookie) return;
+  await post({ action: "link" }, { origin: url });
+  const token = sent.at(-1).text.match(/signin=(\S+)/)[1];
+  cookie = (await post({ action: "signin", token }, { origin: url })).headers.get("set-cookie").split(";")[0];
+  key = (await (await post({ action: "admin-key", label: "Cocka" }, { origin: url, cookie })).json()).key;
+}
+const call = async (data) => { await login(); const r = await post(data, { Authorization: `Bearer ${key}` }); return { status: r.status, ...(await r.json()) }; };
+const today = londonDay();
+const T = today.replace(/-/g, "");
+
+test("numbers: YYYYMMDD, then /2, /3; quotes and invoices count separately", async () => {
+  assert.equal(await nextNumber("quote", "2026-11-30"), "20261130");
+  assert.equal(await nextNumber("quote", "2026-11-30"), "20261130/2");
+  assert.equal(await nextNumber("invoice", "2026-11-30"), "20261130");
+  assert.equal(await nextNumber("quote", "2026-11-30"), "20261130/3");
+  assert.match(await nextNumber("contract"), /^C-\d{4}$/);
+});
+
+const quote = async (name, extra = {}) => {
+  const { lead } = await saveLead(buildLead({ form: "x", name, phone: `07700 9${String(ip).padStart(5, "0")}`, email: `${name.split(" ")[0].toLowerCase()}@customer.test`, postcode: "HU17 8SP", service: "kitchen", message: "Job" }));
+  const { quote: q } = await call({ action: "quote-create", leadId: lead.id, input: { title: name, vatRate: 0, items: [{ description: "Works", qty: 1, unitPrice: 1000 }], ...extra } });
+  return { lead, q };
+};
+
+test("mark as sent: dated number, status, sentAt, link, lead, follow-ups from that date, no email", async () => {
+  const { lead, q } = await quote("Kirk Test");
+  assert.equal(numberDayOf(q.number), T); // drafts start with the day they're made
+  sent = [];
+  assert.equal((await call({ action: "quote-mark-sent", id: q.id, sentOn: addDays(today, 1) })).status, 400);
+  assert.equal((await call({ action: "quote-mark-sent", id: q.id, sentOn: "30/11/2026" })).status, 400);
+  const r = await call({ action: "quote-mark-sent", id: q.id, sentOn: "2026-11-30" });
+  assert.equal(r.status, 200);
+  const m = r.quote;
+  assert.ok(["20261130", "20261130/2", "20261130/3", "20261130/4"].includes(m.number));
+  assert.equal(m.status, "sent");
+  assert.equal(m.issuedOn, "2026-11-30");
+  assert.equal(m.sentAt, "2026-11-30T12:00:00.000Z");
+  assert.ok(m.linkUrl);
+  assert.equal(m.markedSent.by, "Cocka (API key)");
+  assert.ok(m.history.some((h) => /Marked as sent on 2026-11-30.*no email sent/.test(h.text)));
+  assert.equal(sent.length, 0);
+  const l = await getLead(lead.id);
+  assert.deepEqual(l.quote, { amount: 1000, issuedAt: "2026-11-30" });
+  // Can't mark twice.
+  assert.equal((await call({ action: "quote-mark-sent", id: q.id, sentOn: "2026-11-30" })).status, 400);
+  // Follow-ups run from 30 Nov: on 7 Dec it's the day-7 one; on 14 Dec the day-14 one.
+  const s = await getSettings();
+  const doc = await getDoc("quote", q.id);
+  assert.deepEqual(quoteFollowUpsDue([doc], s, "2026-12-07").map((x) => x.step), [2]);
+  assert.deepEqual(quoteFollowUpsDue([doc], s, "2026-12-14").map((x) => x.step), [3]);
+  // Customer page and PDF show the new number.
+  const t = m.linkUrl.match(/#t=([\w-]+)/)[1];
+  const page = await (await fetch(url + "/api/doc", { method: "POST", headers: { "Content-Type": "application/json", origin: url }, body: JSON.stringify({ action: "get", token: t }) })).json();
+  assert.equal(page.doc.number, m.number);
+  const pdf = await fetch(`${url}/api/admin?action=quote-pdf&id=${q.id}`, { headers: { Authorization: `Bearer ${key}` } });
+  assert.equal(pdf.headers.get("content-disposition"), `inline; filename="${m.number.replace("/", "-")}.pdf"`);
+  const { PDFDocument } = await import("pdf-lib");
+  const text = Buffer.from(await pdf.arrayBuffer()).toString("latin1");
+  assert.ok(text.includes("%PDF"));
+  void PDFDocument;
+});
+
+test("same-day collisions get /2 and /3; renumbering uses that day's sequence", async () => {
+  const a = await quote("Ann One"), b = await quote("Bob Two");
+  const r1 = (await call({ action: "quote-mark-sent", id: a.q.id, sentOn: "2026-12-13" })).quote;
+  const r2 = (await call({ action: "quote-mark-sent", id: b.q.id, sentOn: "2026-12-13" })).quote;
+  assert.equal(r1.number, "20261213");
+  assert.equal(r2.number, "20261213/2");
+});
+
+test("emailing a draft on another day renumbers it to the day it's sent; resending keeps the number", async () => {
+  const { q } = await quote("Cat Three");
+  // Pretend the draft was made two days ago.
+  const { changeDoc } = await import("../api/_lib/docs.js");
+  await changeDoc("quote", q.id, (d) => { d.number = "20200101"; return d; });
+  const r = await call({ action: "quote-send", id: q.id });
+  assert.equal(r.status, 200);
+  assert.equal(numberDayOf(r.quote.number), T);
+  assert.ok(sent.at(-1).subject.includes(r.quote.number));
+  assert.equal(sent.at(-1).attachments[0].filename, `${r.quote.number.replace("/", "-")}.pdf`);
+  const again = await call({ action: "quote-send", id: q.id });
+  assert.equal(again.quote.number, r.quote.number);
+});
+
+function numberDayOf(n) { return n.split("/")[0]; }

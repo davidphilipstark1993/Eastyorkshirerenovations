@@ -61,7 +61,7 @@ test("quote from an enquiry: totals, VAT rule, send, lead updated", async () => 
   let r = await call({ action: "quote-create", leadId: l.id, input: { title: "Family bathroom", items, stages: [{ label: "Deposit", percent: 25 }, { label: "On completion", percent: 75 }] } });
   assert.equal(r.status, 200);
   const q = r.quote;
-  assert.match(q.number, /^Q-\d{4}$/);
+  assert.match(q.number, /^\d{8}(\/\d+)?$/);
   assert.equal(q.customer.email, l.email);
   assert.equal(q.net, 5500);
   assert.equal(q.vat, 1100);

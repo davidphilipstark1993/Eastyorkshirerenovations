@@ -45,9 +45,6 @@ async function acceptedQuote(business = false) {
 
 test("setup: VAT number and next invoice number", async () => {
   assert.equal((await call({ action: "settings", edits: { business: { vatNumber: "GB 123 4567 89" } } })).status, 200);
-  assert.equal((await call({ action: "settings", edits: { nextInvoiceNumber: 120 } })).status, 200);
-  const r = await call({ action: "settings", edits: { nextInvoiceNumber: 5 } });
-  assert.equal(r.status, 400);
 });
 
 test("invoice from an accepted quote: stage, bank details required, send, page", async () => {
@@ -55,9 +52,11 @@ test("invoice from an accepted quote: stage, bank details required, send, page",
   assert.equal((await call({ action: "invoice-create", quoteId: quote.id, stage: 5 })).status, 400);
   let r = await call({ action: "invoice-create", quoteId: quote.id, stage: 0 });
   const inv = r.invoice;
-  assert.equal(inv.number, "INV-0120");
+  const day = londonDay().replace(/-/g, "");
+  assert.match(inv.number, new RegExp(`^${day}(/\\d+)?$`));
+  const num = inv.number;
   assert.equal(inv.total, 2400); // 25% of £8,000 + VAT
-  assert.match(inv.items[0].description, /Deposit: 25% of quotation Q-/);
+  assert.match(inv.items[0].description, /Deposit: 25% of quotation \d{8}/);
   // No bank details yet: can't send.
   r = await call({ action: "invoice-send", id: inv.id });
   assert.equal(r.status, 400);
@@ -67,10 +66,10 @@ test("invoice from an accepted quote: stage, bank details required, send, page",
   assert.equal(r.status, 200);
   assert.equal(r.invoice.dueDate, addDays(londonDay(), 14));
   const m = sent.findLast((x) => x.to === `pat${ip}@customer.test`);
-  assert.match(m.subject, /Invoice INV-0120/);
+  assert.ok(m.subject.includes(`Invoice ${num}`));
   assert.match(m.text, /Sort code: 12-34-56/);
-  assert.match(m.text, /Please use INV-0120 as the payment reference/);
-  assert.equal(m.attachments[0].filename, "INV-0120.pdf");
+  assert.ok(m.text.includes(`Please use ${num} as the payment reference`));
+  assert.equal(m.attachments[0].filename, `${num.replace("/", "-")}.pdf`);
   // Amounts are locked once sent.
   assert.equal((await call({ action: "invoice-edit", id: inv.id, edits: { items: [{ description: "x", qty: 1, unitPrice: 1 }] } })).status, 400);
   // Customer page shows bank details and balance.

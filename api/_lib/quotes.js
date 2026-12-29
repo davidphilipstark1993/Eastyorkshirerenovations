@@ -1,7 +1,7 @@
 // Quote workflow: what the customer sees, the PDF, sending, follow-ups.
 import { fill } from "./settings.js";
 import { renderPdf } from "./pdf.js";
-import { totals, gbp, pence, validUntil, quoteStatus, makeLink, changeDoc, note, logSend, DocError } from "./docs.js";
+import { totals, gbp, pence, validUntil, quoteStatus, makeLink, changeDoc, note, logSend, DocError, numberForDay, fileName } from "./docs.js";
 import { sendEmail, SITE } from "./mail.js";
 import { changeLead } from "./leads.js";
 import { londonDay, addDays } from "./leads.js";
@@ -82,13 +82,14 @@ export async function sendQuote(q, s, now = new Date()) {
   if (t.total <= 0) throw new DocError("The quote total is £0. Add prices first.");
   if (q.vatRate > 0 && !s.business.vatNumber) throw new DocError("VAT can only be charged by a VAT-registered business. Add the VAT number in Settings, or set VAT to 0% on this quote.");
   const issuedOn = londonDay(now);
+  if (q.status === "draft") await renumber("quote", q, issuedOn);
   q.issuedOn = issuedOn;
   if (!q.link) await makeLink("quote", q, addDays(issuedOn, q.validityDays + s.quotes.linkDaysAfterExpiry));
   const pdf = await quotePdf(q, s);
   const mail = composeEmail(q, "quoteSend", s, { total: gbp(t.total), validUntil: nice(validUntil(q)) });
   const to = q.customer.email;
   try {
-    await sendEmail({ to, replyTo: replyTo(s), ...mail, attachments: [{ content: pdf.toString("base64"), filename: `${q.number}.pdf`, type: "application/pdf", disposition: "attachment" }] });
+    await sendEmail({ to, replyTo: replyTo(s), ...mail, attachments: [{ content: pdf.toString("base64"), filename: `${fileName(q.number)}.pdf`, type: "application/pdf", disposition: "attachment" }] });
   } catch (e) {
     await logSend({ kind: "quote", id: q.id, number: q.number, type: "quote", to, subject: mail.subject, mode: "live", ok: false, error: String(e.message).slice(0, 200) });
     throw new DocError("The email didn't send. Nothing has been marked as sent; try again shortly.");
@@ -103,6 +104,45 @@ export async function sendQuote(q, s, now = new Date()) {
     await changeLead(q.leadId, (l) => {
       l.quote = { amount: t.total / 100, issuedAt: issuedOn };
       l.history.push({ at: now.toISOString(), type: "quote", text: `Quote ${q.number} sent: ${gbp(t.total)}` });
+      return l;
+    }).catch((e) => console.error("lead not updated", e.message));
+  }
+  return saved;
+}
+
+// Gives a draft the number for the day it's issued, and saves it before
+// anything is sent, so a failed email can't use up a second number.
+export async function renumber(kind, d, day) {
+  const number = await numberForDay(kind, d, day);
+  if (number === d.number) return;
+  const old = d.number;
+  d.number = number;
+  await changeDoc(kind, d.id, (x) => { x.number = number; note(x, `Numbered ${number} for its date of issue (was ${old})`); return x; });
+}
+
+// For a quote already sent to the customer some other way (by hand, from
+// another system): records it as sent on that date, gives it that date's
+// number and a customer link, and starts follow-ups from that date. Nothing
+// is emailed.
+export async function markQuoteSent(q, sentOn, s, by = "David", now = new Date()) {
+  if (q.status !== "draft") throw new DocError("Only a draft can be marked as sent.");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(sentOn || "") || Number.isNaN(Date.parse(sentOn))) throw new DocError("Give the date it was sent, as YYYY-MM-DD.");
+  if (sentOn > londonDay(now)) throw new DocError("The date it was sent can't be in the future.");
+  if (sentOn < addDays(londonDay(now), -365)) throw new DocError("That date is more than a year ago.");
+  const t = totals(q);
+  if (t.total <= 0) throw new DocError("The quote total is £0. Add prices first.");
+  q.issuedOn = sentOn;
+  await renumber("quote", q, sentOn);
+  if (!q.link) await makeLink("quote", q, addDays(sentOn, q.validityDays + s.quotes.linkDaysAfterExpiry));
+  const saved = await changeDoc("quote", q.id, (d) => {
+    Object.assign(d, { issuedOn: sentOn, link: q.link, status: "sent", sentAt: `${sentOn}T12:00:00.000Z`, markedSent: { by, at: now.toISOString() } });
+    note(d, `Marked as sent on ${sentOn} by ${by} (sent outside this system; no email sent)`, now);
+    return d;
+  });
+  if (q.leadId) {
+    await changeLead(q.leadId, (l) => {
+      l.quote = { amount: t.total / 100, issuedAt: sentOn };
+      l.history.push({ at: now.toISOString(), type: "quote", text: `Quote ${saved.number} sent on ${sentOn}: ${gbp(t.total)}`, ...(by !== "David" ? { by } : {}) });
       return l;
     }).catch((e) => console.error("lead not updated", e.message));
   }

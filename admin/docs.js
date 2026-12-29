@@ -119,6 +119,7 @@ export function openQuote(q) {
   vat.addEventListener("change", sum);
   sum();
 
+  const sentOn = h("input", { type: "date", value: new Date().toISOString().slice(0, 10), max: new Date().toISOString().slice(0, 10) });
   const form = h("form",
     h("h3", "Customer"),
     h("div.row", input("Name", "name", q.customer.name, { required: true }), input("Email", "email", q.customer.email, { type: "email" }), input("Phone", "phone", q.customer.phone), input("Postcode", "postcode", q.customer.postcode)),
@@ -132,9 +133,12 @@ export function openQuote(q) {
     h("h3", "Payment stages (optional, must add up to 100%)"), stagesBox, h("button.quiet", "Add a stage", { type: "button", onclick: () => stagesBox.append(stageRow()) }),
     h("p"),
     editable ? h("div.actions", h("button", "Save", { type: "submit" }), h("button.quiet", q.status === "draft" ? "Save and email to customer" : "Save and email again", { type: "button", onclick: () => save(true) })) : h("p.small", "This quote has been answered, so it can't be changed. Make a new one if needed."),
+    q.status === "draft" ? h("details", h("summary", "Already sent it another way? Mark as sent without emailing"),
+      h("p.small", "For a quote you've already given the customer (by hand or from another system). It's saved, numbered for that date, given a customer link, and follow-ups count from that date. Nothing is emailed now."),
+      h("div.row", h("label", "Date it was sent", sentOn), h("button.quiet", "Save and mark as sent", { type: "button", onclick: () => save(false, true) }))) : null,
     { onsubmit: (e) => { e.preventDefault(); save(false); } });
 
-  async function save(andSend) {
+  async function save(andSend, markSent) {
     const fd = Object.fromEntries(new FormData(form));
     const edits = {
       customer: { name: fd.name, email: fd.email, phone: fd.phone, postcode: fd.postcode, address: fd.address, business: Boolean(fd.business) },
@@ -144,7 +148,8 @@ export function openQuote(q) {
     try {
       let { quote } = await ctx.api("quote-edit", { id: q.id, edits });
       if (andSend) ({ quote } = await ctx.api("quote-send", { id: q.id }));
-      ctx.tell(andSend ? `Quote ${quote.number} emailed to ${quote.customer.email}.` : "Saved.");
+      if (markSent) ({ quote } = await ctx.api("quote-mark-sent", { id: q.id, sentOn: sentOn.value }));
+      ctx.tell(andSend ? `Quote ${quote.number} emailed to ${quote.customer.email}.` : markSent ? `Quote ${quote.number} marked as sent on ${day(quote.issuedOn)}. Nothing was emailed.` : "Saved.");
       await ctx.load();
       openQuote(quote);
     } catch (e) { fail(e.message); }
@@ -204,8 +209,7 @@ export function settingsTab() {
         { onsubmit: save((f) => ({ bank: f })) }),
         h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }), h("p"), h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }),
         h("h3", "Invoices"), h("form", input("Payment terms (days)", "dueDays", s.invoices.dueDays, { type: "number", min: 0, max: 120 }),
-          input(`Next invoice number (now INV-${String(ctx.state.docs.nextInvoice).padStart(4, "0")}; can only go up)`, "nextInvoiceNumber", "", { type: "number", min: ctx.state.docs.nextInvoice }), h("p"), h("button", "Save", { type: "submit" }),
-          { onsubmit: save((f) => ({ invoices: { dueDays: f.dueDays }, nextInvoiceNumber: f.nextInvoiceNumber })) }))),
+          { onsubmit: save((f) => ({ invoices: { dueDays: f.dueDays }})) }))),
     h("section", h("h2", "Email wording"), h("p.small", "Placeholders: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}; for invoices also {balance} {dueDate} {daysOverdue} {bankDetails} {interestLine}. Keep {link} in every message. {interestLine} is only filled in for business customers from 14 days overdue."),
       h("label", "Email", tplPick), edited, h("form", h("label", "Subject", subject), h("label", "Message", body), h("div.actions", h("button", "Save wording", { type: "submit" }),
         h("button.quiet", "Back to the standard wording", { type: "button", onclick: async () => { try { await ctx.api("settings", { edits: { template: { key: tplPick.value, reset: true } } }); ctx.tell("Standard wording restored."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })),
