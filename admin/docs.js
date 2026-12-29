@@ -131,6 +131,7 @@ export function openQuote(q) {
     h("p.small", "VAT can only be charged if you're VAT registered and your VAT number is in Settings."), totalOut,
     input("Notes (shown to the customer)", "notes", q.notes, { rows: 3 }), input("Not included", "exclusions", q.exclusions, { rows: 3 }),
     h("h3", "Payment stages (optional, must add up to 100%)"), stagesBox, h("button.quiet", "Add a stage", { type: "button", onclick: () => stagesBox.append(stageRow()) }),
+    input("Payment terms (shown to the customer; your standard terms from Settings are filled in, change them for this quote if needed)", "paymentTerms", q.paymentTerms || "", { rows: 4 }),
     h("p"),
     editable ? h("div.actions", h("button", "Save", { type: "submit" }), h("button.quiet", q.status === "draft" ? "Save and email to customer" : "Save and email again", { type: "button", onclick: () => save(true) })) : h("p.small", "This quote has been answered, so it can't be changed. Make a new one if needed."),
     q.status === "draft" ? h("details", h("summary", "Already sent it another way? Mark as sent without emailing"),
@@ -142,7 +143,7 @@ export function openQuote(q) {
     const fd = Object.fromEntries(new FormData(form));
     const edits = {
       customer: { name: fd.name, email: fd.email, phone: fd.phone, postcode: fd.postcode, address: fd.address, business: Boolean(fd.business) },
-      title: fd.title, items: read(itemsBox), vatRate: Number(vat.value), validityDays: Number(fd.validityDays), notes: fd.notes, exclusions: fd.exclusions,
+      title: fd.title, items: read(itemsBox), vatRate: Number(vat.value), validityDays: Number(fd.validityDays), notes: fd.notes, exclusions: fd.exclusions, paymentTerms: fd.paymentTerms,
       stages: read(stagesBox).filter((s) => s.label || s.percent),
     };
     try {
@@ -207,7 +208,11 @@ export function settingsTab() {
       h("section", h("h2", "Bank details for invoices"), h("p.small", "Kept in the private store, never in the website's code. Shown on invoices only."), h("form",
         input("Account name", "accountName", s.bank.accountName), input("Sort code", "sortCode", s.bank.sortCode, { inputmode: "numeric" }), input("Account number", "accountNumber", s.bank.accountNumber, { inputmode: "numeric" }), h("p"), h("button", "Save", { type: "submit" }),
         { onsubmit: save((f) => ({ bank: f })) }),
-        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }), h("p"), h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }),
+        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }),
+          input("Standard payment terms (filled in on every new quote; you can change them on each quote)", "paymentTerms", s.quotes.paymentTerms, { rows: 5, placeholder: "e.g. Payment by bank transfer. Each stage payment is due within 7 days of our invoice. Materials ordered specially for your job are paid for in advance." }),
+          input("Standard payment stages (one per line, adding up to 100%; leave empty for none)", "defaultStages", s.quotes.defaultStages.map((st) => `${st.label} ${st.percent}%`).join("\n"), { rows: 5, placeholder: "Deposit 10%\nOn starting 40%\nOn completion 50%" }),
+          h("p.small", "These only fill in new quotes. Quotes you've already made keep their own terms."),
+          h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }),
         h("h3", "Invoices"), h("form", input("Payment terms (days)", "dueDays", s.invoices.dueDays, { type: "number", min: 0, max: 120 }),
           { onsubmit: save((f) => ({ invoices: { dueDays: f.dueDays }})) }))),
     h("section", h("h2", "Email wording"), h("p.small", "Placeholders: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}; for invoices also {balance} {dueDate} {daysOverdue} {bankDetails} {interestLine}. Keep {link} in every message. {interestLine} is only filled in for business customers from 14 days overdue."),

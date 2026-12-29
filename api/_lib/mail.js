@@ -18,6 +18,14 @@ const base = () => ({
   trackingSettings: { clickTracking: { enable: false, enableText: false }, openTracking: { enable: false } },
 });
 
+// The logo at the top of every email to customers. It's loaded from the
+// website, so email apps that block images just show the business name.
+export const LOGO_URL = `${SITE}/assets/img/logo-eyr-296.jpg`;
+export const brandHtml = (inner) =>
+  `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#1f2328;max-width:620px"><img src="${LOGO_URL}" width="148" height="102" alt="East Yorkshire Renovation" style="display:block;border:0;margin:0 0 18px"><div>${inner}</div></div>`;
+const escHtml = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+export const textToHtml = (t) => escHtml(t).split("\n").map((l) => (l ? l : "&nbsp;")).join("<br>");
+
 // Quotes, invoices and their reminders. SendGrid's own tracking stays off;
 // the quote email carries our own image link instead (see quotes.js).
 export async function sendEmail({ to, replyTo, subject, text, html, attachments, headers }) {
@@ -66,6 +74,7 @@ const NEXT = {
 // Only the first name is repeated back, letters only, so the form can't be
 // used to send someone else's words to a stranger.
 export async function mailCustomer(lead, form) {
+  let body;
   if (!mailReady() || !lead.email || lead.suspect || /@example\.(com|org|net)$/i.test(lead.email)) return "skipped";
   const first = (lead.name.split(/\s+/)[0] || "").replace(/[^\p{L}'-]/gu, "").slice(0, 30);
   await send({
@@ -73,7 +82,7 @@ export async function mailCustomer(lead, form) {
     to: lead.email,
     replyTo: REPLY_TO,
     subject: `We've got your enquiry (${lead.id})`,
-    text: [
+    text: (body = [
       `Hello${first ? ` ${first}` : ""},`, "",
       `Thank you for contacting East Yorkshire Renovation about: ${SERVICES[lead.service].label}.`, "",
       NEXT[form] || NEXT.quote, "",
@@ -81,7 +90,8 @@ export async function mailCustomer(lead, form) {
       `If it's urgent, or you want to add something, reply to this email or call or WhatsApp ${PHONE}. Your reference is ${lead.id}.`, "",
       "David", "East Yorkshire Renovation", "Station Road, Hessle, HU13 0BG", "",
       `You're getting this because this address was entered on our website. If that wasn't you, ignore it or tell us and we'll delete the details. ${SITE}/privacy.html`,
-    ].join("\n"),
+    ].join("\n")),
+    html: brandHtml(textToHtml(body)),
   });
   return "sent";
 }

@@ -133,3 +133,33 @@ test("deleting quotes: sent ones too (link stops, enquiry updated), never accept
   assert.equal(no.status, 400);
   assert.match(no.error, /accepted quote can't be deleted/);
 });
+
+test("standard payment terms and stages fill new quotes, editable per quote; logo on PDF and emails", async () => {
+  await login();
+  const own = (data) => post(data, { origin: url, cookie });
+  let r = await own({ action: "settings", edits: { quotes: { paymentTerms: "Bank transfer within 7 days of each stage invoice.", defaultStages: "Deposit 10%\nOn starting: 40%\nOn completion 50%" } } });
+  assert.equal(r.status, 200);
+  assert.equal((await own({ action: "settings", edits: { quotes: { defaultStages: "Deposit 10%\nRest 80%" } } })).status, 400);
+  assert.equal((await own({ action: "settings", edits: { quotes: { defaultStages: "Deposit ten" } } })).status, 400);
+  const { q } = await quote("Terms Test", {});
+  // quote() passes explicit items only, so stages/terms come from Settings.
+  assert.equal(q.paymentTerms, "Bank transfer within 7 days of each stage invoice.");
+  assert.deepEqual(q.stages, [{ label: "Deposit", percent: 10 }, { label: "On starting", percent: 40 }, { label: "On completion", percent: 50 }]);
+  const e = (await call({ action: "quote-edit", id: q.id, edits: { paymentTerms: "50% up front for this one." } })).quote;
+  assert.equal(e.paymentTerms, "50% up front for this one.");
+  // Settings unchanged by the per-quote edit.
+  const data = await (await fetch(url + "/api/admin", { headers: { Authorization: `Bearer ${key}` } })).json();
+  assert.equal(data.docs.settings.quotes.paymentTerms, "Bank transfer within 7 days of each stage invoice.");
+  // Clearing the standard stages.
+  assert.equal((await own({ action: "settings", edits: { quotes: { defaultStages: "" } } })).status, 200);
+  // Sent email: logo at the top of the HTML; PDF has the logo image and the terms.
+  sent = [];
+  const s = await call({ action: "quote-send", id: q.id });
+  assert.equal(s.status, 200);
+  const m = sent.at(-1);
+  assert.match(m.html, /<img src="https:\/\/www\.eastyorkshirerenovation\.com\/assets\/img\/logo-eyr-296\.jpg"[^>]*alt="East Yorkshire Renovation"/);
+  const pdf = Buffer.from(m.attachments[0].content, "base64");
+  assert.ok(pdf.includes(Buffer.from("/DCTDecode")), "logo JPEG embedded");
+  const { PDFDocument } = await import("pdf-lib");
+  await PDFDocument.load(pdf);
+});

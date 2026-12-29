@@ -2,7 +2,7 @@
 import { fill } from "./settings.js";
 import { renderPdf } from "./pdf.js";
 import { totals, gbp, pence, validUntil, quoteStatus, makeLink, changeDoc, note, logSend, DocError, numberForDay, fileName } from "./docs.js";
-import { sendEmail, SITE } from "./mail.js";
+import { sendEmail, SITE, brandHtml } from "./mail.js";
 import { changeLead } from "./leads.js";
 import { londonDay, addDays } from "./leads.js";
 import { validEmail } from "./form.js";
@@ -29,6 +29,7 @@ export function quoteView(q, s) {
     stages: q.stages.map((st) => ({ label: st.label, percent: st.percent, amount: gbp(Math.round((t.total * st.percent) / 100)) })),
     notes: q.notes,
     exclusions: q.exclusions,
+    paymentTerms: q.paymentTerms || "",
     acceptance: q.acceptance ? { name: q.acceptance.name, at: q.acceptance.at } : null,
     declined: Boolean(q.declined),
   };
@@ -48,6 +49,7 @@ export function quotePdf(q, s) {
     totals: q.vatRate > 0 ? [["Subtotal", v.net], [`VAT at ${q.vatRate}%`, v.vat], ["Total including VAT", v.total, true]] : [["Total", v.total, true]],
     sections: [
       { heading: "Payment stages", text: v.stages.map((st) => `${st.label}: ${st.percent}% (${st.amount})`).join("\n") },
+      { heading: "Payment terms", text: v.paymentTerms },
       { heading: "Notes", text: v.notes },
       { heading: "Not included", text: v.exclusions },
       { heading: "Accepting this quotation", text: `This quotation is valid until ${nice(v.validUntil || addDays(londonDay(), q.validityDays))}. To accept it, use the link in our email or reply to it. We will then confirm the start date and the terms in writing before any work is booked.${q.vatRate > 0 ? "" : " VAT is not charged."}` },
@@ -69,7 +71,7 @@ export function composeEmail(d, templateKey, s, values = {}, { automated = false
   const body = fill(tpl.body, all);
   const stopLine = automated ? `\n\nDon't want reminders about this? Open ${link}&stop=1 and choose "Stop reminders", or reply STOP.` : "";
   const textOut = `${body}${stopLine}`;
-  const html = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#1f2328;max-width:620px">${esc(textOut).split("\n").map((l) => (l ? l : "&nbsp;")).join("<br>").replace(esc(link) + "&amp;stop=1", `<a href="${esc(link)}&amp;stop=1">this page</a>`).replace(esc(link), `<a href="${esc(link)}">${esc(link)}</a>`)}</div><img src="${SITE}/api/doc?o=${d.link.pixel}" width="1" height="1" alt="" style="display:block;border:0">`;
+  const html = `${brandHtml(esc(textOut).split("\n").map((l) => (l ? l : "&nbsp;")).join("<br>").replace(esc(link) + "&amp;stop=1", `<a href="${esc(link)}&amp;stop=1">this page</a>`).replace(esc(link), `<a href="${esc(link)}">${esc(link)}</a>`))}<img src="${SITE}/api/doc?o=${d.link.pixel}" width="1" height="1" alt="" style="display:block;border:0">`;
   return { subject, text: textOut, html };
 }
 
