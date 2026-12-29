@@ -8,7 +8,7 @@ import { fileURLToPath } from "url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".jpg": "image/jpeg", ".webp": "image/webp", ".png": "image/png", ".woff2": "font/woff2", ".xml": "application/xml", ".txt": "text/plain", ".ico": "image/x-icon", ".mp4": "video/mp4", ".webmanifest": "application/json" };
-const ROUTES = new Set(["contact", "damp-enquiry", "water-assessment", "estimate", "photo", "admin", "report", "daily"]);
+const ROUTES = new Set(["contact", "damp-enquiry", "water-assessment", "estimate", "photo", "admin", "report", "daily", "doc"]);
 
 export function startServer(port = 0) {
   const server = http.createServer(async (req, res) => {

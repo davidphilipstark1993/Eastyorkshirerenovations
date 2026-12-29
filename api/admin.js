@@ -8,6 +8,7 @@ import { allLeads, getLead, changeLead, removeLead, applyEdits, buildLead, saveL
 import { SERVICES } from "./_lib/services.js";
 import { buildReport } from "./_lib/metrics.js";
 import { mailOwner, mailReady, SITE } from "./_lib/mail.js";
+import { docsData, docAction, quotePdfFor, backup, DocError, SettingsError } from "./_lib/admin-docs.js";
 
 const LOGIN = "auth/login.json";
 export const REPORT_KEY = "auth/report-key.json";
@@ -68,6 +69,18 @@ export default async function handler(req, res) {
         res.setHeader("X-Content-Type-Options", "nosniff");
         return res.status(200).send(photo.body);
       }
+      if (action === "quote-pdf") {
+        const got = await quotePdfFor(query.get("id") || "");
+        if (!got) return res.status(404).end();
+        res.setHeader("Content-Type", "application/pdf");
+        res.setHeader("Content-Disposition", `inline; filename="${got.number}.pdf"`);
+        return res.status(200).send(got.pdf);
+      }
+      if (action === "backup") {
+        res.setHeader("Content-Type", "application/json; charset=utf-8");
+        res.setHeader("Content-Disposition", `attachment; filename="eyr-backup-${new Date().toISOString().slice(0, 10)}.json"`);
+        return res.status(200).send(JSON.stringify(await backup(), null, 1));
+      }
       const leads = await allLeads();
       if (action === "csv") {
         res.setHeader("Content-Type", "text/csv; charset=utf-8");
@@ -81,6 +94,7 @@ export default async function handler(req, res) {
         services: Object.fromEntries(Object.entries(SERVICES).map(([k, s]) => [k, s.label])),
         channels: CHANNELS,
         health: { store: true, email: mailReady(), dailyEmailAt: daily?.at || null, dailyEmailOn: Boolean(process.env.CRON_SECRET), reportKey: (await readJson(REPORT_KEY))?.data.createdAt || null },
+        docs: await docsData(),
       });
     }
 
@@ -123,11 +137,13 @@ export default async function handler(req, res) {
         await writeJson(REPORT_KEY, { hash: sha(key), createdAt: new Date().toISOString() });
         return res.status(200).json({ key });
       }
-      default:
-        return res.status(400).json({ error: "Unknown action." });
+      default: {
+        const out = await docAction(body);
+        return out ? res.status(200).json(out) : res.status(400).json({ error: "Unknown action." });
+      }
     }
   } catch (e) {
-    if (e instanceof InputError) return res.status(400).json({ error: e.message });
+    if (e instanceof InputError || e instanceof DocError || e instanceof SettingsError) return res.status(400).json({ error: e.message });
     console.error("admin failed", e.message);
     return res.status(500).json({ error: "Something went wrong. Please try again." });
   }

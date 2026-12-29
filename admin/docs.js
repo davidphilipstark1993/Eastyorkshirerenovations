@@ -1,0 +1,205 @@
+// Quotes, automated emails and settings in the dashboard. Uses the helpers
+// from admin.js (passed in by setup), and the same rule: customer text goes
+// on the page with textContent only.
+let ctx;
+export const setup = (c) => { ctx = c; };
+const h = (...a) => ctx.h(...a);
+const gbp = (n) => (n === null || n === undefined ? "–" : `£${Number(n).toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`);
+const day = (d) => (d ? new Date(`${d.slice(0, 10)}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "–");
+const when = (iso) => (iso ? new Date(iso).toLocaleString("en-GB", { timeZone: "Europe/London", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "–");
+const STATUS = { draft: "Draft", sent: "Sent", opened: "Opened", accepted: "Accepted", declined: "Declined", expired: "Expired" };
+const table = (heads, rows) => h("div.scroll", h("table", h("thead", h("tr", heads.map((t) => h("th", t, { scope: "col" })))), h("tbody", rows.map((r) => h("tr", r.map((c) => h("td", c)))))));
+
+export function quoteTag(q) {
+  const st = q.statusNow;
+  const label = st === "opened" ? (q.opened.startsWith("opened (page)") ? "Opened (page)" : "Opened (email)") : STATUS[st];
+  const cls = { accepted: "span.tag.good", declined: "span.tag.bad", expired: "span.tag.bad" }[st] || "span.tag";
+  return [h(cls, label), st === "accepted" && !q.confirmedAt ? h("span.tag.bad", "Needs your confirmation") : null, q.confirmedAt ? h("span.tag.good", "Job confirmed") : null, q.followUps.paused ? h("span.tag", "Reminders paused") : null, q.followUps.replied ? h("span.tag", "Replied") : null, q.test ? h("span.tag", "Test") : null];
+}
+
+// --- Quotes tab --------------------------------------------------------------
+export function quotesTab() {
+  const { docs, report } = ctx.state;
+  const d = docs.docsReport;
+  const p = d.pipeline;
+  const f = d.funnel;
+  const pct = (n) => (n === null ? "–" : `${n}%`);
+  return [
+    h("div.two",
+      h("section", h("h2", "Quote pipeline"),
+        table(["Status", "Quotes", "Value"], ["draft", "sent", "opened", "accepted", "declined", "expired"].map((k) => [STATUS[k], p[k]?.count || 0, gbp(p[k]?.value || 0)])),
+        h("p", `Out with customers now: ${gbp(d.openValue)}.`),
+        h("p.small", `Opened on the quote page: ${d.openedOnPage}. Email loaded but page not opened: ${d.openedEmailOnly}. Email loads are only a hint: Apple Mail and some others load images automatically.`)),
+      h("section", h("h2", "Enquiry to quote to job, last 90 days"),
+        table(["", ""], [["Enquiries (not spam or tests)", f.enquiries], ["Quoted", `${f.quoted} (${pct(f.quoteRate)})`], ["Won", `${f.won} (${pct(f.winRate)} of quoted)`]]),
+        h("p.small", `Sending a quote fills in the enquiry's quote, and confirming an accepted quote marks it won, so the weekly figures and the ${gbp(report.target.amount)} target on the Enquiries tab stay up to date.`),
+        h("p", `Follow-ups due today: ${d.followUpsDueToday}. Sent in the last 7 days: ${d.followUpsSent7}.`))),
+    d.awaitingConfirmation.length ? h("section", h("h2", "Accepted, waiting for you to confirm"), h("ul.plain", d.awaitingConfirmation.map((id) => { const q = docs.quotes.find((x) => x.id === id); return h("li", h("button.link", `${q.number} ${q.customer.name}, ${gbp(q.total)}`, { type: "button", onclick: () => openQuote(q) }), ` accepted ${when(q.acceptance.at)}`); }))) : null,
+    quoteList(),
+    automationSection(),
+    sendLog(),
+  ];
+}
+
+function quoteList() {
+  const { quotes } = ctx.state.docs;
+  const rows = quotes.slice(0, 300).map((q) => h("tr",
+    h("td", h("button.link", `${q.number} ${q.customer.name}`, { type: "button", onclick: () => openQuote(q) }), h("div.small", q.title || "")),
+    h("td.n", gbp(q.total)), h("td", quoteTag(q)), h("td", q.issuedOn ? day(q.issuedOn) : "Not sent", h("div.small", q.validUntil ? `valid to ${day(q.validUntil)}` : "")),
+    h("td", q.followUps.sent.filter((x) => !x.skipped).length ? `${q.followUps.sent.filter((x) => !x.skipped).length} sent` : "–")));
+  return h("section", h("div.head", h("h2", "Quotes"), h("button", "New quote", { type: "button", onclick: () => newQuote() })),
+    quotes.length ? h("div.scroll", h("table", h("thead", h("tr", ["Quote", "Total", "Status", "Sent", "Follow-ups"].map((t, i) => h(i === 1 ? "th.n" : "th", t, { scope: "col" })))), h("tbody", rows)))
+      : h("p.small", "No quotes yet. Make one here, or from an enquiry with “Create a quote”."));
+}
+
+function automationSection() {
+  const a = ctx.state.docs.automation;
+  const run = a.lastRun;
+  const live = a.mode === "live";
+  const canGoLive = run && run.mode === "dry-run" && run.items.length > 0;
+  return h("section", h("h2", "Automated emails"),
+    h("p", live ? h("strong", `Live: follow-ups go to customers every morning (since ${when(a.liveSince)}).`) : h("strong", "Dry run: nothing goes to customers. Each morning you get a list of what would have been sent.")),
+    h("p.small", "Quotes are followed up 3, 7 and 14 days after sending, unless accepted, declined, expired, paused, or marked as replied. Each email has a link that lets the customer stop reminders."),
+    run ? [h("h3", `Last run: ${when(run.at)} (${run.mode === "live" ? "live" : "dry run"}), ${run.items.length} email${run.items.length === 1 ? "" : "s"}`),
+      run.items.map((i) => h("details", h("summary", `${i.number} to ${i.customer} <${i.to}>: ${i.subject}${i.sent ? " (sent)" : run.mode === "live" ? " (not sent)" : ""}`), h("p.said", i.text)))] : h("p.small", "No run yet."),
+    h("div.actions",
+      h("button.quiet", "Run a dry run now", { type: "button", onclick: async () => { try { await ctx.api("automation-preview"); ctx.tell("Dry run done. Nothing was sent to customers."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } }),
+      live ? h("button.danger", "Stop live sending", { type: "button", onclick: async () => { try { await ctx.api("automation-live", { on: false }); ctx.tell("Back to dry run."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })
+        : h("button", "Turn on live sending", { type: "button", disabled: !canGoLive, title: canGoLive ? "" : "Needs a dry run with at least one email in it first", onclick: async (e) => {
+          if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "I've read the emails above: send them for real from tomorrow"; return; }
+          try { await ctx.api("automation-live", { on: true }); ctx.tell("Live sending is on from the next morning run."); ctx.load(); } catch (err) { ctx.tell(err.message, true); }
+        } })));
+}
+
+function sendLog() {
+  const sends = ctx.state.docs.sends;
+  return h("section", h("h2", "Email log"), h("p.small", "Every quote email and reminder, including dry runs (not sent). ", h("a", "Download a full backup", { href: "/api/admin?action=backup" }), " before big changes."),
+    sends.length ? table(["When", "Document", "Type", "To", "Mode", "Result"], sends.slice(0, 40).map((s) => [when(s.at), s.number, s.type, s.to, s.mode === "live" ? "Sent" : "Dry run", s.ok ? "OK" : `Failed: ${s.error || ""}`])) : h("p.small", "Nothing yet."));
+}
+
+// --- One quote -----------------------------------------------------------------
+async function newQuote(leadId) {
+  try { const { quote } = await ctx.api("quote-create", leadId ? { leadId } : { input: { customer: { name: "New customer" } } }); await ctx.load(); openQuote(quote); }
+  catch (e) { ctx.tell(e.message, true); }
+}
+export const createFromLead = (lead) => newQuote(lead.id);
+export const quotesForLead = (lead) => ctx.state.docs.quotes.filter((q) => q.leadId === lead.id);
+
+const input = (label, name, value, attrs = {}) => h("label", label, h(attrs.rows ? "textarea" : "input", { name, value: value ?? "", ...attrs }));
+
+export function openQuote(q) {
+  const { panel } = ctx;
+  const editable = !["accepted", "declined"].includes(q.status);
+  const err = h("p.error.tag.bad", { hidden: true, role: "alert" });
+  const fail = (m) => { err.textContent = m; err.hidden = false; err.scrollIntoView({ block: "center" }); };
+  const itemsBox = h("div"), stagesBox = h("div"), totalOut = h("p.big");
+  const vat = h("select", { name: "vatRate" }, [["20", "20% VAT"], ["0", "No VAT"]].map(([v, t]) => h("option", t, { value: v, selected: String(q.vatRate) === v })));
+  const itemRow = (it = { description: "", qty: 1, unit: "item", unitPrice: 0 }) => {
+    const row = h("div.row.item",
+      h("label", "Description", h("textarea", { rows: 2, value: it.description, "data-k": "description" })),
+      h("label", "Qty", h("input", { type: "number", step: "any", min: 0, value: it.qty, "data-k": "qty" })),
+      h("label", "Unit", h("input", { value: it.unit, "data-k": "unit" })),
+      h("label", "Price each (£)", h("input", { type: "number", step: "any", value: it.unitPrice, "data-k": "unitPrice" })),
+      h("button.link", "Remove line", { type: "button", onclick: () => { row.remove(); sum(); } }));
+    row.addEventListener("input", sum);
+    return row;
+  };
+  const stageRow = (st = { label: "", percent: "" }) => {
+    const row = h("div.row", h("label", "Stage", h("input", { value: st.label, "data-k": "label" })), h("label", "% of total", h("input", { type: "number", step: "any", min: 0, max: 100, value: st.percent, "data-k": "percent" })), h("button.link", "Remove", { type: "button", onclick: () => row.remove() }));
+    return row;
+  };
+  const read = (box) => [...box.children].map((r) => Object.fromEntries([...r.querySelectorAll("[data-k]")].map((i) => [i.dataset.k, i.value])));
+  function sum() {
+    const net = read(itemsBox).reduce((t, i) => t + Math.round(Number(i.qty || 0) * Math.round(Number(i.unitPrice || 0) * 100)), 0);
+    const v = Math.round((net * Number(vat.value)) / 100);
+    totalOut.textContent = `${gbp((net + v) / 100)}${Number(vat.value) ? ` including ${gbp(v / 100)} VAT` : ""}`;
+  }
+  itemsBox.append(...q.items.map(itemRow));
+  stagesBox.append(...q.stages.map(stageRow));
+  vat.addEventListener("change", sum);
+  sum();
+
+  const form = h("form",
+    h("h3", "Customer"),
+    h("div.row", input("Name", "name", q.customer.name, { required: true }), input("Email", "email", q.customer.email, { type: "email" }), input("Phone", "phone", q.customer.phone), input("Postcode", "postcode", q.customer.postcode)),
+    input("Address", "address", q.customer.address, { rows: 2 }),
+    h("label.tick", h("input", { type: "checkbox", name: "business", checked: q.customer.business }), " This customer is a business (affects late-payment wording on invoices)"),
+    h("h3", "The work"), input("Heading", "title", q.title, { placeholder: "e.g. Family bathroom refit" }),
+    itemsBox, h("button.quiet", "Add a line", { type: "button", onclick: () => { itemsBox.append(itemRow()); } }),
+    h("div.row", h("label", "VAT", vat), input("Valid for (days)", "validityDays", q.validityDays, { type: "number", min: 1, max: 365 })),
+    h("p.small", "VAT can only be charged if you're VAT registered and your VAT number is in Settings."), totalOut,
+    input("Notes (shown to the customer)", "notes", q.notes, { rows: 3 }), input("Not included", "exclusions", q.exclusions, { rows: 3 }),
+    h("h3", "Payment stages (optional, must add up to 100%)"), stagesBox, h("button.quiet", "Add a stage", { type: "button", onclick: () => stagesBox.append(stageRow()) }),
+    h("p"),
+    editable ? h("div.actions", h("button", "Save", { type: "submit" }), h("button.quiet", q.status === "draft" ? "Save and email to customer" : "Save and email again", { type: "button", onclick: () => save(true) })) : h("p.small", "This quote has been answered, so it can't be changed. Make a new one if needed."),
+    { onsubmit: (e) => { e.preventDefault(); save(false); } });
+
+  async function save(andSend) {
+    const fd = Object.fromEntries(new FormData(form));
+    const edits = {
+      customer: { name: fd.name, email: fd.email, phone: fd.phone, postcode: fd.postcode, address: fd.address, business: Boolean(fd.business) },
+      title: fd.title, items: read(itemsBox), vatRate: Number(vat.value), validityDays: Number(fd.validityDays), notes: fd.notes, exclusions: fd.exclusions,
+      stages: read(stagesBox).filter((s) => s.label || s.percent),
+    };
+    try {
+      let { quote } = await ctx.api("quote-edit", { id: q.id, edits });
+      if (andSend) ({ quote } = await ctx.api("quote-send", { id: q.id }));
+      ctx.tell(andSend ? `Quote ${quote.number} emailed to ${quote.customer.email}.` : "Saved.");
+      await ctx.load();
+      openQuote(quote);
+    } catch (e) { fail(e.message); }
+  }
+  const act = (label, action, data, cls = "button.quiet", done = "Saved.") => h(cls, label, { type: "button", onclick: async () => { try { const { quote } = await ctx.api(action, { id: q.id, ...data }); ctx.tell(done); await ctx.load(); openQuote(quote); } catch (e) { fail(e.message); } } });
+  const linkBits = q.link ? [
+    h("p", "Customer link: ", h("input", { readOnly: true, value: q.linkUrl, onfocus: (e) => e.target.select(), "aria-label": "Customer link" })),
+    h("p.small", `It works until ${day(q.link.expiresOn)}. It contains no customer details. Anyone with it can see this quote, so only send it to the customer.`),
+    h("div.actions", act("Make a new link (old one stops)", "quote-link", { renew: true }), act("Turn the link off", "quote-link", { revoke: true }, "button.danger"),
+      h("label", "Link expires on", h("input", { type: "date", value: q.link.expiresOn || "", onchange: async (e) => { try { await ctx.api("quote-link", { id: q.id, expiresOn: e.target.value }); ctx.tell("Link expiry changed."); ctx.load(); } catch (er) { fail(er.message); } } })))]
+    : q.status !== "draft" ? [h("p.small", "The customer link is turned off."), act("Make a new link", "quote-link", { renew: true })] : [];
+  const lead = q.leadId && ctx.state.leads.find((l) => l.id === q.leadId);
+  panel.replaceChildren(...[
+    h("div.head", h("h2", `Quote ${q.number}: ${q.customer.name}`, { id: "panel-title" }), h("button.quiet", "Close", { type: "button", onclick: () => panel.close() })),
+    err, h("p", quoteTag(q)),
+    lead ? h("p", "From enquiry ", h("button.link", lead.id, { type: "button", onclick: () => ctx.openLead(lead) })) : null,
+    h("div.actions", h("a.quiet", "View PDF", { href: `/api/admin?action=quote-pdf&id=${q.id}`, target: "_blank", rel: "noopener" }), q.linkUrl ? h("a.quiet", "Open the customer page", { href: q.linkUrl, target: "_blank", rel: "noopener" }) : null),
+    q.acceptance ? h("p.said", `Accepted by "${q.acceptance.name}" on ${when(q.acceptance.at)} from ${q.acceptance.ip}. This is the customer's acceptance of the quote; it becomes a confirmed job when you confirm it.`) : null,
+    q.status === "accepted" && !q.confirmedAt ? act("Confirm the job (marks the enquiry won)", "quote-confirm", {}, "button", "Job confirmed.") : null,
+    q.declined ? h("p.said", `Declined on ${when(q.declined.at)}${q.declined.reason ? `: ${q.declined.reason}` : ""}`) : null,
+    q.status !== "draft" ? h("div.actions",
+      act(q.followUps.paused ? "Restart follow-ups" : "Pause follow-ups", "quote-edit", { edits: { paused: !q.followUps.paused } }),
+      act(q.followUps.replied ? "Customer hasn't replied after all" : "Customer replied (stop follow-ups)", "quote-edit", { edits: { replied: !q.followUps.replied } })) : null,
+    linkBits, form,
+    h("h3", "Views"), q.views.length ? h("ul.plain", q.views.map((v) => h("li", `${when(v.at)}: ${v.via === "page" ? "opened the quote page" : "email loaded (may be automatic)"}, ${v.device}`))) : h("p.small", "Not opened yet."),
+    h("h3", "History"), h("ul.plain.log", [...q.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))),
+    q.status === "draft" ? h("button.danger", "Delete this draft", { type: "button", onclick: async (e) => { if (e.target.dataset.sure !== "yes") { e.target.dataset.sure = "yes"; e.target.textContent = "Delete for good?"; return; } try { await ctx.api("quote-delete", { id: q.id }); panel.close(); ctx.tell("Draft deleted."); ctx.load(); } catch (er) { fail(er.message); } } }) : null,
+  ].flat().filter(Boolean));
+  if (!panel.open) panel.showModal();
+  panel.scrollTop = 0;
+}
+
+// --- Settings tab ------------------------------------------------------------
+export function settingsTab() {
+  const s = ctx.state.docs.settings;
+  const save = (edits, msg = "Saved.") => async (e) => { e.preventDefault(); try { await ctx.api("settings", { edits: edits(Object.fromEntries(new FormData(e.target)), e.target) }); ctx.tell(msg); ctx.load(); } catch (er) { ctx.tell(er.message, true); } };
+  const tplPick = h("select", Object.entries(s.templateNames).map(([k, t]) => h("option", t, { value: k })));
+  const subject = h("input", { name: "subject" }), body = h("textarea", { name: "body", rows: 12 }), edited = h("p.small");
+  const fillTpl = () => { const t = s.templates[tplPick.value]; subject.value = t.subject; body.value = t.body; edited.textContent = t.edited ? "You've edited this one." : "Using the standard wording."; };
+  tplPick.addEventListener("change", fillTpl);
+  fillTpl();
+  return [
+    h("div.two",
+      h("section", h("h2", "Business details on quotes"), h("form",
+        input("Business name", "name", s.business.name), input("Phone", "phone", s.business.phone), input("Email shown", "email", s.business.email), input("Address", "address", s.business.address),
+        input("VAT number (leave empty if not VAT registered)", "vatNumber", s.business.vatNumber, { placeholder: "GB123456789" }), input("Signed off by", "signOff", s.business.signOff),
+        input("Replies go to (empty = the sending address)", "replyTo", s.business.replyTo, { type: "email" }), h("p"), h("button", "Save", { type: "submit" }),
+        { onsubmit: save((f) => ({ business: f })) })),
+      h("section", h("h2", "Bank details for invoices"), h("p.small", "Kept in the private store, never in the website's code. Shown on invoices only."), h("form",
+        input("Account name", "accountName", s.bank.accountName), input("Sort code", "sortCode", s.bank.sortCode, { inputmode: "numeric" }), input("Account number", "accountNumber", s.bank.accountNumber, { inputmode: "numeric" }), h("p"), h("button", "Save", { type: "submit" }),
+        { onsubmit: save((f) => ({ bank: f })) }),
+        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }), h("p"), h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }))),
+    h("section", h("h2", "Email wording"), h("p.small", "Placeholders: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}. Keep {link} in every message."),
+      h("label", "Email", tplPick), edited, h("form", h("label", "Subject", subject), h("label", "Message", body), h("div.actions", h("button", "Save wording", { type: "submit" }),
+        h("button.quiet", "Back to the standard wording", { type: "button", onclick: async () => { try { await ctx.api("settings", { edits: { template: { key: tplPick.value, reset: true } } }); ctx.tell("Standard wording restored."); ctx.load(); } catch (e) { ctx.tell(e.message, true); } } })),
+        { onsubmit: save(() => ({ template: { key: tplPick.value, subject: subject.value, body: body.value } }), "Wording saved.") })),
+  ];
+}

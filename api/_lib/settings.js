@@ -1,0 +1,107 @@
+// Business settings for quotes, invoices and automated emails, kept in the
+// private store (settings/business.json) and edited in the dashboard. Bank
+// details live only here, never in the repo. Anything not saved falls back to
+// the defaults below, so new template wording reaches David unless he has
+// edited that template himself.
+import { readJson, updateJson } from "./store.js";
+import { line, text } from "./form.js";
+
+const PATH = "settings/business.json";
+
+export const TEMPLATE_KEYS = {
+  quoteSend: "Quote: first email",
+  quoteFollow1: "Quote: first follow-up",
+  quoteFollow2: "Quote: second follow-up",
+  quoteFollow3: "Quote: last follow-up",
+};
+
+// {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}
+export const DEFAULT_TEMPLATES = {
+  quoteSend: {
+    subject: "Your quotation from East Yorkshire Renovation ({number})",
+    body: "Dear {firstName},\n\nThank you for asking us to quote. Your quotation {number} is attached and you can also view it online here:\n\n{link}\n\nThe total is {total}, and the quotation is valid until {validUntil}. If you'd like to go ahead, you can accept it on that page, or just reply to this email. If anything isn't clear, or you'd like something changed, let me know.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  quoteFollow1: {
+    subject: "Your quotation {number}",
+    body: "Dear {firstName},\n\nI hope you're well. I just wanted to check that our quotation {number} reached you safely. You can view it here:\n\n{link}\n\nIf you have any questions about it, I'm happy to talk them through.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  quoteFollow2: {
+    subject: "Any questions about quotation {number}?",
+    body: "Dear {firstName},\n\nI'm following up on our quotation {number} for {total}. If it would help to go through anything, or if you'd like us to look at a different option, just reply or give me a call.\n\n{link}\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+  quoteFollow3: {
+    subject: "Quotation {number}: valid until {validUntil}",
+    body: "Dear {firstName},\n\nThis is a last note about our quotation {number}, which is valid until {validUntil}. If you've decided not to go ahead, that's no problem at all, and a quick reply would help us plan. If you'd like to proceed, you can accept it here:\n\n{link}\n\nThis is the last reminder we'll send about this quotation.\n\nKind regards,\n\n{signOff}\n{business}\n{phone}",
+  },
+};
+
+export const DEFAULTS = {
+  business: {
+    name: "East Yorkshire Renovation",
+    phone: "07498 951487",
+    email: "info@eastyorkshirerenovation.com",
+    address: "Station Road, Hessle, HU13 0BG",
+    vatNumber: "",
+    signOff: "David Stark",
+    replyTo: "",
+  },
+  bank: { accountName: "", sortCode: "", accountNumber: "" },
+  quotes: { validityDays: 30, followUpDays: [3, 7, 14], linkDaysAfterExpiry: 60 },
+  automation: { mode: "dry-run", liveSince: null },
+  templates: {},
+};
+
+const merge = (base, over) => {
+  if (!over || typeof over !== "object" || Array.isArray(base)) return over ?? base;
+  const out = { ...base };
+  for (const [k, v] of Object.entries(over)) out[k] = base && typeof base[k] === "object" && !Array.isArray(base[k]) && base[k] !== null ? merge(base[k], v) : v;
+  return out;
+};
+
+export async function getSettings() {
+  const saved = (await readJson(PATH))?.data || {};
+  const s = merge(DEFAULTS, saved);
+  s.templates = Object.fromEntries(Object.keys(DEFAULT_TEMPLATES).map((k) => [k, { ...DEFAULT_TEMPLATES[k], ...(saved.templates?.[k] || {}), edited: Boolean(saved.templates?.[k]) }]));
+  return s;
+}
+
+export class SettingsError extends Error {}
+
+// Applies edits from the dashboard. Only known fields are kept.
+export async function saveSettings(edits) {
+  return updateJson(PATH, (s) => {
+    if (edits.business) {
+      s.business = { ...(s.business || {}) };
+      for (const k of Object.keys(DEFAULTS.business)) if (k in edits.business) s.business[k] = line(edits.business[k], 160);
+      if (s.business.vatNumber && !/^(GB)?\s?\d{3}\s?\d{4}\s?\d{2}(\s?\d{3})?$/i.test(s.business.vatNumber)) throw new SettingsError("That doesn't look like a UK VAT number (GB followed by 9 digits).");
+    }
+    if (edits.bank) {
+      const sort = line(edits.bank.sortCode, 12).replace(/[^\d]/g, "");
+      const acc = line(edits.bank.accountNumber, 12).replace(/[^\d]/g, "");
+      if (sort && sort.length !== 6) throw new SettingsError("A sort code has 6 digits.");
+      if (acc && acc.length !== 8) throw new SettingsError("An account number has 8 digits.");
+      s.bank = { accountName: line(edits.bank.accountName, 100), sortCode: sort ? `${sort.slice(0, 2)}-${sort.slice(2, 4)}-${sort.slice(4)}` : "", accountNumber: acc };
+    }
+    if (edits.quotes) {
+      const v = Number(edits.quotes.validityDays);
+      if (!Number.isInteger(v) || v < 1 || v > 365) throw new SettingsError("Validity must be between 1 and 365 days.");
+      s.quotes = { ...(s.quotes || {}), validityDays: v };
+    }
+    if (edits.template) {
+      const { key, subject, body, reset } = edits.template;
+      if (!TEMPLATE_KEYS[key]) throw new SettingsError("Unknown template.");
+      s.templates = { ...(s.templates || {}) };
+      if (reset) delete s.templates[key];
+      else {
+        if (!line(subject, 200) || !text(body, 5000)) throw new SettingsError("A template needs a subject and a message.");
+        if (!/\{link\}/.test(body)) throw new SettingsError("Keep {link} in the message, so the customer can open the document.");
+        s.templates[key] = { subject: line(subject, 200), body: text(body, 5000) };
+      }
+    }
+    if (edits.automation) s.automation = { ...(s.automation || {}), ...edits.automation };
+    return s;
+  }, {});
+}
+
+// Fills {placeholders}. Unknown ones are left as they are, so a typo shows.
+export const fill = (template, values) => template.replace(/\{(\w+)\}/g, (m, k) => (values[k] !== undefined && values[k] !== null ? String(values[k]) : m));

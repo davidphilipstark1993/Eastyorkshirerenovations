@@ -13,7 +13,7 @@ import path from "path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const ORIGIN = "https://www.eastyorkshirerenovation.com";
-const SKIP_DIRS = new Set(["node_modules", "docs", "scripts", ".git", ".vercel", "api", "admin", "tests"]);
+const SKIP_DIRS = new Set(["node_modules", "docs", "scripts", ".git", ".vercel", "api", "admin", "tests", "doc"]);
 const args = new Set(process.argv.slice(2));
 
 function walk(dir, out = []) {
