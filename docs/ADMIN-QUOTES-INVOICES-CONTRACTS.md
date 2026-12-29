@@ -24,7 +24,13 @@ Automated emails start in **dry run**: each morning the system works out what it
 4. **Reminders**: unpaid invoices get reminders 3 days before the due date, on the due date, then 7, 14 and 30 days overdue, getting firmer each time. They stop when the invoice is paid, cancelled or paused, or the customer presses stop. Only the latest one due is sent, never a backlog.
 5. **Late payment interest**: for **business** customers (tick "This customer is a business"), the 14 and 30 day reminders mention statutory interest at 8% above the Bank of England base rate under the Late Payment of Commercial Debts (Interest) Act 1998. That Act doesn't apply to homeowners, so their reminders don't mention it. Charging a homeowner interest needs a term in your contract agreeing it.
 
-Invoice numbers run INV-0001 onwards. To continue your existing numbering, set **Next invoice number** in Settings; it can only go up, so no number is used twice. Cancelled invoices keep their number.
+### Numbers
+
+Quotes and invoices are numbered by the day they're issued: **20261229** for the first that day, then **20261229/2**, **20261229/3** and so on. Quotes and invoices are counted separately, so a quote and an invoice can both be 20261229. A draft starts with the day it was made, and takes the day it's emailed (or marked as sent) if that's later. Numbers are never reused, and cancelled invoices keep theirs. PDF file names use a dash in place of the slash (20261229-2.pdf).
+
+### Quotes sent some other way
+
+Open the draft, then **Already sent it another way? Mark as sent without emailing**, enter the date it was sent, and press **Save and mark as sent**. The quote is numbered for that date, marked *Sent*, given a customer link, and the enquiry shows it as quoted on that date. Follow-ups run from that date as normal (only the latest one due is sent, and only once live sending is on). Nothing is emailed. Through the API: `{"action": "quote-mark-sent", "id": "q_...", "sentOn": "2026-12-17"}`.
 
 ## JCT contracts
 

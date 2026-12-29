@@ -5,7 +5,7 @@
 import { readBody, line, text } from "./_lib/form.js";
 import { isOwner, sameOrigin, tooMany, secretReady } from "./_lib/auth.js";
 import { storeReady } from "./_lib/store.js";
-import { resolveLink, logView, changeDoc, note, quoteStatus } from "./_lib/docs.js";
+import { resolveLink, logView, changeDoc, note, quoteStatus, fileName } from "./_lib/docs.js";
 import { getSettings } from "./_lib/settings.js";
 import { quoteView, quotePdf } from "./_lib/quotes.js";
 import { invoiceView, invoicePdf } from "./_lib/invoices.js";
@@ -51,7 +51,7 @@ export default async function handler(req, res) {
       }
       case "pdf": {
         res.setHeader("Content-Type", "application/pdf");
-        res.setHeader("Content-Disposition", `attachment; filename="${d.number}.pdf"`);
+        res.setHeader("Content-Disposition", `attachment; filename="${fileName(d.number)}.pdf"`);
         return res.status(200).send(await PDF[d.kind](d, s));
       }
       case "accept": {

@@ -3,8 +3,8 @@
 import { line } from "./form.js";
 import { getLead, allLeads, londonDay, addDays, isTest } from "./leads.js";
 import { getSettings, saveSettings, SettingsError, TEMPLATE_KEYS } from "./settings.js";
-import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note, setNextNumber, peekNextNumber } from "./docs.js";
-import { sendQuote, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
+import { allDocs, getDoc, changeDoc, createQuote, editQuote, totals, quoteStatus, openedHow, validUntil, makeLink, revokeLink, recentSends, DocError, pathOf, note } from "./docs.js";
+import { sendQuote, markQuoteSent, confirmQuote, quotePdf, quoteFollowUpsDue, docLink } from "./quotes.js";
 import { runAutomation, lastRun } from "./automation.js";
 import { library, addToLibrary, removeFromLibrary, createContract, editContract, attachSigned, particularsPdf, readPdf, FORMS, STATUSES } from "./contracts.js";
 import { createInvoice, editInvoice, sendInvoice, invoicePdf, invoiceStatus, addPayment, removePayment, paidPence, balancePence, daysOverdue, invoiceRemindersDue, REMINDERS } from "./invoices.js";
@@ -72,7 +72,7 @@ export function docsReport(quotes, leads, sends, s, today = londonDay()) {
 }
 
 export async function docsData() {
-  const [quotes, invoices, contracts, lib, s, run, sends, leads, nextInvoice] = await Promise.all([allDocs("quote"), allDocs("invoice"), allDocs("contract"), library(), getSettings(), lastRun(), recentSends(), allLeads(), peekNextNumber("invoice")]);
+  const [quotes, invoices, contracts, lib, s, run, sends, leads] = await Promise.all([allDocs("quote"), allDocs("invoice"), allDocs("contract"), library(), getSettings(), lastRun(), recentSends(), allLeads()]);
   const today = londonDay();
   return {
     quotes: quotes.map((q) => summary(q, today)),
@@ -82,7 +82,6 @@ export async function docsData() {
     contractForms: FORMS,
     contractStatuses: STATUSES,
     invoiceReport: invoiceReport(invoices, sends, s, today),
-    nextInvoice,
     reminderSchedule: REMINDERS.map((r) => r.label),
     settings: { ...s, templateNames: TEMPLATE_KEYS },
     automation: { mode: s.automation.mode, liveSince: s.automation.liveSince, lastRun: run },
@@ -126,7 +125,7 @@ export async function uploadPdf(buf, headers) {
   throw new DocError("Unknown upload.");
 }
 
-export async function docAction(body) {
+export async function docAction(body, ctx = {}) {
   const id = line(body.id, 40);
   switch (body.action) {
     case "quote-create": {
@@ -138,6 +137,11 @@ export async function docAction(body) {
       const q = await changeDoc("quote", id, (d) => editQuote(d, body.edits && typeof body.edits === "object" ? body.edits : {}));
       if (!q) throw new DocError("Quote not found.");
       return { quote: summary(q, londonDay()) };
+    }
+    case "quote-mark-sent": {
+      const q = await getDoc("quote", id);
+      if (!q) throw new DocError("Quote not found.");
+      return { quote: summary(await markQuoteSent(q, line(body.sentOn, 10), await getSettings(), ctx?.by || "David"), londonDay()) };
     }
     case "quote-send": {
       const q = await getDoc("quote", id);
@@ -223,7 +227,6 @@ export async function docAction(body) {
     case "settings": {
       // Live sending is only switched on through "automation-live", after a dry run.
       const { automation, nextInvoiceNumber, ...edits } = body.edits && typeof body.edits === "object" ? body.edits : {};
-      if (nextInvoiceNumber !== undefined && nextInvoiceNumber !== "") await setNextNumber("invoice", Number(nextInvoiceNumber));
       await saveSettings(edits);
       return { settings: await getSettings() };
     }

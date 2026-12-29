@@ -57,23 +57,31 @@ export function cleanStages(stages) {
 }
 
 // --- Numbers -----------------------------------------------------------------
-export async function nextNumber(kind) {
-  let n;
-  await updateJson("counters.json", (c) => { n = (c[kind] || 0) + 1; c[kind] = n; return c; }, {});
-  return `${KIND[kind].label}-${String(n).padStart(4, "0")}`;
-}
+// Quotes and invoices are numbered by their day of issue: 20261229, then
+// 20261229/2, 20261229/3 for more that day. Quotes and invoices count
+// separately. A draft gets the day it was made, and is renumbered to the day
+// it's sent (or marked as sent) if that's different. Numbers are never reused.
+// Contracts keep C-0001 style numbers.
+const DATED = new Set(["quote", "invoice"]);
+export const compactDay = (day) => day.replace(/-/g, "");
+export const numberDay = (n) => (/^(\d{8})(\/\d+)?$/.exec(n || "") || [])[1] || null;
+export const fileName = (n) => String(n).replace(/[^\w-]+/g, "-");
 
-// Lets David continue his existing invoice numbering. It never goes
-// backwards, so a number can't be issued twice.
-export async function setNextNumber(kind, next) {
-  if (!Number.isInteger(next) || next < 1 || next > 999999) throw new DocError("The next number must be a whole number.");
-  let current;
-  await updateJson("counters.json", (c) => { current = c[kind] || 0; if (next - 1 <= current) return undefined; c[kind] = next - 1; return c; }, {});
-  if (next - 1 < current) throw new DocError(`Number ${next} has already been used; the next one is ${current + 1}.`);
+export async function nextNumber(kind, day = londonDay()) {
+  if (!DATED.has(kind)) {
+    let n;
+    await updateJson("counters.json", (c) => { n = (c[kind] || 0) + 1; c[kind] = n; return c; }, {});
+    return `${KIND[kind].label}-${String(n).padStart(4, "0")}`;
+  }
+  const d = compactDay(day);
+  // Also look at what's already stored, in case a number for that day exists.
+  const used = (await allDocs(kind)).map((x) => x.number).filter((x) => numberDay(x) === d).map((x) => Number((x.split("/")[1]) || 1));
+  let n;
+  await updateJson("counters.json", (c) => { n = Math.max(c[`${kind}:${d}`] || 0, ...used, 0) + 1; c[`${kind}:${d}`] = n; return c; }, {});
+  return n === 1 ? d : `${d}/${n}`;
 }
-export async function peekNextNumber(kind) {
-  return ((await readJson("counters.json"))?.data?.[kind] || 0) + 1;
-}
+// The number for a document issued on `day`: its own if it already belongs to that day.
+export const numberForDay = async (kind, doc, day) => (numberDay(doc.number) === compactDay(day) ? doc.number : nextNumber(kind, day));
 
 // --- Records ----------------------------------------------------------------
 export async function getDoc(kind, id) {
