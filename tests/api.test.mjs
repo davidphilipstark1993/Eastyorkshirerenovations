@@ -129,7 +129,8 @@ test("repeat enquiries join the open one; a different job is separate but linked
   assert.equal(findMatch(base, all, Date.now() + 61 * 86400000).duplicate, undefined);
 });
 
-test("a repeat that can't be added to the first enquiry is still saved", async () => {
+// Making the file read-only simulates a failed write, which root ignores.
+test("a repeat that can't be added to the first enquiry is still saved", { skip: process.getuid?.() === 0 ? "running as root: read-only files can still be written" : false }, async () => {
   const one = await (await post("/api/contact", person({ phone: "07700 900011", email: "s@customer.test", pageService: "kitchen" }))).json();
   const file = path.join(dir, "leads", `${one.reference}.json`);
   chmodSync(file, 0o444);

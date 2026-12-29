@@ -1,9 +1,11 @@
 // The enquiry dashboard. All customer text is put on the page with
 // textContent (never as HTML), and nothing is kept in the browser.
+import { setup, quotesTab, settingsTab, openQuote, createFromLead, quotesForLead, quoteTag } from "./docs.js";
 const $ = (id) => document.getElementById(id);
 const app = $("app"), panel = $("panel");
 let state = null;
 let filters = { show: "open", service: "", text: "" };
+let tab = "enquiries";
 
 // h("p.small", "text", child, { onclick })
 function h(spec, ...kids) {
@@ -194,6 +196,9 @@ function keyTools(s) {
 
 function render() {
   const r = state.report;
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-current", b.dataset.tab === tab ? "page" : "false"));
+  if (tab === "quotes") return app.replaceChildren(...quotesTab().filter(Boolean));
+  if (tab === "settings") return app.replaceChildren(...settingsTab());
   app.replaceChildren(h("div.two", targetSection(r), weeksSection(r)), h("div.two", attentionSection(r), moneySection(r)), periodsSection(r), listSection(), ...breakdowns(r));
 }
 
@@ -243,6 +248,8 @@ function openLead(l) {
       editForm(l, "Money received", [field("Amount (£)", "amount", "", { type: "number", min: 0, step: "any", required: true }), field("Date", "on", "", { type: "date" }), choose("For", "kind", "Job payment", ["Job payment", "Deposit", "Survey fee"].map((x) => [x, x]))], (f) => ({ payment: f }), "Add payment"),
       l.payments.length > 0 && h("ul.plain", l.payments.map((p, i) => h("li", `${gbp(p.amount)} on ${date(p.on)}, ${p.kind} `, h("button.link", "Remove", { type: "button", onclick: async () => { try { const { lead } = await api("edit", { id: l.id, edits: { removePayment: i } }); await load(); openLead(lead); } catch (e) { panelError(e.message); } } })))),
     ],
+    h("h3", "Quotes"), quotesForLead(l).map((q) => h("p", h("button.link", `${q.number}, ${gbp(q.total)}`, { type: "button", onclick: () => openQuote(q) }), " ", quoteTag(q))),
+    l.anonymised ? null : h("button.quiet", "Create a quote", { type: "button", onclick: () => createFromLead(l) }),
     h("h3", "History"), h("ul.plain.log", [...l.history].reverse().map((x) => h("li", `${when(x.at)}: ${x.text}`))), remove,
   ].flat().filter(Boolean));
   if (!panel.open) panel.showModal();
@@ -257,6 +264,8 @@ function addForm() {
   panel.showModal();
 }
 
+setup({ h, api, tell, panel, load, openLead, get state() { return state; } });
+document.querySelectorAll("#tabs button").forEach((b) => b.addEventListener("click", () => { tab = b.dataset.tab; tell(""); if (state) render(); }));
 $("add").addEventListener("click", addForm);
 $("refresh").addEventListener("click", () => { tell(""); load(); });
 $("signout").addEventListener("click", async () => { try { await api("signout"); } finally { signInPage(); } });

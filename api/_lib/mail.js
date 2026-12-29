@@ -18,6 +18,13 @@ const base = () => ({
   trackingSettings: { clickTracking: { enable: false, enableText: false }, openTracking: { enable: false } },
 });
 
+// Quotes, invoices and their reminders. SendGrid's own tracking stays off;
+// the quote email carries our own image link instead (see quotes.js).
+export async function sendEmail({ to, replyTo, subject, text, html, attachments, headers }) {
+  if (!mailReady()) throw new Error("email not configured");
+  await send({ ...base(), to, subject, text, ...(html ? { html } : {}), ...(replyTo ? { replyTo } : {}), ...(attachments ? { attachments } : {}), ...(headers ? { headers } : {}) });
+}
+
 export async function mailOwner({ subject, text, replyTo }) {
   if (!mailReady()) throw new Error("email not configured");
   await send({ ...base(), to: process.env.TO_EMAIL, subject, text, ...(replyTo ? { replyTo } : {}) });

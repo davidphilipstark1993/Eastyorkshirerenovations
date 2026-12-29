@@ -26,7 +26,7 @@ const markerRe = (name) => new RegExp(`<!-- site:${name} -->[\\s\\S]*?<!-- /site
 export function htmlFiles(dir = ".") {
   const out = [];
   for (const name of readdirSync(dir)) {
-    if (name.startsWith(".") || ["node_modules", "scripts", "tests", "admin"].includes(name)) continue;
+    if (name.startsWith(".") || ["node_modules", "scripts", "tests", "admin", "doc"].includes(name)) continue;
     const path = join(dir, name);
     if (statSync(path).isDirectory()) out.push(...htmlFiles(path));
     else if (name.endsWith(".html")) out.push(path);
