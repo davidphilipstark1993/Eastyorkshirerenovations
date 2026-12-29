@@ -83,7 +83,8 @@ export const DEFAULTS = {
     replyTo: "",
   },
   bank: { accountName: "", sortCode: "", accountNumber: "" },
-  quotes: { validityDays: 30, followUpDays: [3, 7, 14], linkDaysAfterExpiry: 60 },
+  // paymentTerms and defaultStages fill in each new quote, which can then be changed.
+  quotes: { validityDays: 30, followUpDays: [3, 7, 14], linkDaysAfterExpiry: 60, paymentTerms: "", defaultStages: [] },
   invoices: { dueDays: 14, linkDaysAfterDue: 180 },
   automation: { mode: "dry-run", liveSince: null },
   templates: {},
@@ -105,6 +106,23 @@ export async function getSettings() {
 
 export class SettingsError extends Error {}
 
+// Standard payment stages, written one per line as "Deposit 10%" or
+// "Deposit: 10%". Empty means no standard stages.
+export function parseStages(v) {
+  const lines = (Array.isArray(v) ? v.map((s) => `${s.label} ${s.percent}%`) : String(v || "").split(/\r?\n/)).map((l) => l.trim()).filter(Boolean);
+  if (lines.length > 20) throw new SettingsError("That's too many stages (20 at most).");
+  const out = lines.map((l, i) => {
+    const m = /^(.*?)[\s:–-]*(\d+(?:\.\d+)?)\s*%$/.exec(l);
+    if (!m || !m[1].trim()) throw new SettingsError(`Stage ${i + 1} should look like "Deposit 10%".`);
+    const percent = Number(m[2]);
+    if (percent <= 0 || percent > 100) throw new SettingsError(`Stage ${i + 1} needs a percentage between 0 and 100.`);
+    return { label: line(m[1], 120), percent };
+  });
+  const sum = Math.round(out.reduce((t, s) => t + s.percent, 0) * 100) / 100;
+  if (out.length && sum !== 100) throw new SettingsError(`The stages add up to ${sum}%; they need to make 100%.`);
+  return out;
+}
+
 // Applies edits from the dashboard. Only known fields are kept.
 export async function saveSettings(edits) {
   return updateJson(PATH, (s) => {
@@ -121,9 +139,15 @@ export async function saveSettings(edits) {
       s.bank = { accountName: line(edits.bank.accountName, 100), sortCode: sort ? `${sort.slice(0, 2)}-${sort.slice(2, 4)}-${sort.slice(4)}` : "", accountNumber: acc };
     }
     if (edits.quotes) {
-      const v = Number(edits.quotes.validityDays);
-      if (!Number.isInteger(v) || v < 1 || v > 365) throw new SettingsError("Validity must be between 1 and 365 days.");
-      s.quotes = { ...(s.quotes || {}), validityDays: v };
+      const q = edits.quotes;
+      s.quotes = { ...(s.quotes || {}) };
+      if (q.validityDays !== undefined) {
+        const v = Number(q.validityDays);
+        if (!Number.isInteger(v) || v < 1 || v > 365) throw new SettingsError("Validity must be between 1 and 365 days.");
+        s.quotes.validityDays = v;
+      }
+      if (q.paymentTerms !== undefined) s.quotes.paymentTerms = text(q.paymentTerms, 2000);
+      if (q.defaultStages !== undefined) s.quotes.defaultStages = parseStages(q.defaultStages);
     }
     if (edits.invoices) {
       const v = Number(edits.invoices.dueDays);

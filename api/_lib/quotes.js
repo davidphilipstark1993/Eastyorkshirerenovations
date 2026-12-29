@@ -2,7 +2,7 @@
 import { fill } from "./settings.js";
 import { renderPdf } from "./pdf.js";
 import { totals, gbp, pence, validUntil, quoteStatus, makeLink, changeDoc, note, logSend, DocError, numberForDay, fileName } from "./docs.js";
-import { sendEmail, SITE } from "./mail.js";
+import { sendEmail, SITE, brandHtml } from "./mail.js";
 import { changeLead } from "./leads.js";
 import { londonDay, addDays } from "./leads.js";
 import { validEmail } from "./form.js";
@@ -29,6 +29,7 @@ export function quoteView(q, s) {
     stages: q.stages.map((st) => ({ label: st.label, percent: st.percent, amount: gbp(Math.round((t.total * st.percent) / 100)) })),
     notes: q.notes,
     exclusions: q.exclusions,
+    paymentTerms: q.paymentTerms || "",
     acceptance: q.acceptance ? { name: q.acceptance.name, at: q.acceptance.at } : null,
     declined: Boolean(q.declined),
   };
@@ -48,6 +49,7 @@ export function quotePdf(q, s) {
     totals: q.vatRate > 0 ? [["Subtotal", v.net], [`VAT at ${q.vatRate}%`, v.vat], ["Total including VAT", v.total, true]] : [["Total", v.total, true]],
     sections: [
       { heading: "Payment stages", text: v.stages.map((st) => `${st.label}: ${st.percent}% (${st.amount})`).join("\n") },
+      { heading: "Payment terms", text: v.paymentTerms },
       { heading: "Notes", text: v.notes },
       { heading: "Not included", text: v.exclusions },
       { heading: "Accepting this quotation", text: `This quotation is valid until ${nice(v.validUntil || addDays(londonDay(), q.validityDays))}. To accept it, use the link in our email or reply to it. We will then confirm the start date and the terms in writing before any work is booked.${q.vatRate > 0 ? "" : " VAT is not charged."}` },
@@ -69,7 +71,7 @@ export function composeEmail(d, templateKey, s, values = {}, { automated = false
   const body = fill(tpl.body, all);
   const stopLine = automated ? `\n\nDon't want reminders about this? Open ${link}&stop=1 and choose "Stop reminders", or reply STOP.` : "";
   const textOut = `${body}${stopLine}`;
-  const html = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#1f2328;max-width:620px">${esc(textOut).split("\n").map((l) => (l ? l : "&nbsp;")).join("<br>").replace(esc(link) + "&amp;stop=1", `<a href="${esc(link)}&amp;stop=1">this page</a>`).replace(esc(link), `<a href="${esc(link)}">${esc(link)}</a>`)}</div><img src="${SITE}/api/doc?o=${d.link.pixel}" width="1" height="1" alt="" style="display:block;border:0">`;
+  const html = `${brandHtml(esc(textOut).split("\n").map((l) => (l ? l : "&nbsp;")).join("<br>").replace(esc(link) + "&amp;stop=1", `<a href="${esc(link)}&amp;stop=1">this page</a>`).replace(esc(link), `<a href="${esc(link)}">${esc(link)}</a>`))}<img src="${SITE}/api/doc?o=${d.link.pixel}" width="1" height="1" alt="" style="display:block;border:0">`;
   return { subject, text: textOut, html };
 }
 
@@ -151,6 +153,46 @@ export async function markQuoteSent(q, sentOn, s, by = "David", now = new Date()
 
 // Acceptance on the page is the customer's acceptance of the quotation; the
 // job only counts as won once David confirms it here.
+// David records the customer's answer himself (they said yes or no by phone,
+// email or in person), or undoes one recorded by mistake.
+const HOW = { phone: "by phone", email: "by email", person: "in person", other: "another way" };
+export async function setQuoteStatus(id, to, { on, how, reason, name } = {}, by = "David", now = new Date()) {
+  const today = londonDay();
+  const day = on || today;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || day > today) throw new DocError("Please give a date that isn't in the future.");
+  return changeDoc("quote", id, (d) => {
+    const st = quoteStatus(d, today);
+    if (to === "accepted" || to === "declined") {
+      if (st === "draft") throw new DocError("Send this quote, or mark it as sent, before recording the customer's answer.");
+      if (!["sent", "opened", "expired"].includes(st)) throw new DocError(`This quote is already ${st}. Undo that first.`);
+      if (d.issuedOn && day < d.issuedOn) throw new DocError("That date is before the quote was sent.");
+      const at = day === today ? now.toISOString() : `${day}T12:00:00.000Z`;
+      const via = HOW[how] || HOW.other;
+      if (to === "accepted") {
+        d.status = "accepted";
+        d.acceptance = { name: name || d.customer.name, at, how: via, recordedBy: by };
+        note(d, `Marked as accepted ${via} by ${by}`, now);
+      } else {
+        d.status = "declined";
+        d.declined = { at, reason: reason || "", how: via, recordedBy: by };
+        note(d, `Marked as declined ${via} by ${by}${reason ? `: ${reason}` : ""}`, now);
+      }
+      return d;
+    }
+    if (to === "open") {
+      if (!["accepted", "declined"].includes(d.status)) throw new DocError("Only an accepted or declined quote can be undone.");
+      if (d.confirmedAt) throw new DocError("This job has been confirmed, so the acceptance can't be undone.");
+      const was = d.status;
+      d.status = "sent";
+      d.acceptance = null;
+      d.declined = null;
+      note(d, `${was === "accepted" ? "Acceptance" : "Decline"} undone by ${by}; the quote is open again`, now);
+      return d;
+    }
+    throw new DocError("Unknown status.");
+  });
+}
+
 export async function confirmQuote(id, now = new Date()) {
   const q = await changeDoc("quote", id, (d) => {
     if (d.status !== "accepted") throw new DocError("Only an accepted quote can be confirmed.");

@@ -131,6 +131,7 @@ export function openQuote(q) {
     h("p.small", "VAT can only be charged if you're VAT registered and your VAT number is in Settings."), totalOut,
     input("Notes (shown to the customer)", "notes", q.notes, { rows: 3 }), input("Not included", "exclusions", q.exclusions, { rows: 3 }),
     h("h3", "Payment stages (optional, must add up to 100%)"), stagesBox, h("button.quiet", "Add a stage", { type: "button", onclick: () => stagesBox.append(stageRow()) }),
+    input("Payment terms (shown to the customer; your standard terms from Settings are filled in, change them for this quote if needed)", "paymentTerms", q.paymentTerms || "", { rows: 4 }),
     h("p"),
     editable ? h("div.actions", h("button", "Save", { type: "submit" }), h("button.quiet", q.status === "draft" ? "Save and email to customer" : "Save and email again", { type: "button", onclick: () => save(true) })) : h("p.small", "This quote has been answered, so it can't be changed. Make a new one if needed."),
     q.status === "draft" ? h("details", h("summary", "Already sent it another way? Mark as sent without emailing"),
@@ -142,7 +143,7 @@ export function openQuote(q) {
     const fd = Object.fromEntries(new FormData(form));
     const edits = {
       customer: { name: fd.name, email: fd.email, phone: fd.phone, postcode: fd.postcode, address: fd.address, business: Boolean(fd.business) },
-      title: fd.title, items: read(itemsBox), vatRate: Number(vat.value), validityDays: Number(fd.validityDays), notes: fd.notes, exclusions: fd.exclusions,
+      title: fd.title, items: read(itemsBox), vatRate: Number(vat.value), validityDays: Number(fd.validityDays), notes: fd.notes, exclusions: fd.exclusions, paymentTerms: fd.paymentTerms,
       stages: read(stagesBox).filter((s) => s.label || s.percent),
     };
     try {
@@ -167,9 +168,11 @@ export function openQuote(q) {
     err, h("p", quoteTag(q)),
     lead ? h("p", "From enquiry ", h("button.link", lead.id, { type: "button", onclick: () => ctx.openLead(lead) })) : null,
     h("div.actions", h("a.quiet", "View PDF", { href: `/api/admin?action=quote-pdf&id=${q.id}`, target: "_blank", rel: "noopener" }), q.linkUrl ? h("a.quiet", "Open the customer page", { href: q.linkUrl, target: "_blank", rel: "noopener" }) : null),
-    q.acceptance ? h("p.said", `Accepted by "${q.acceptance.name}" on ${when(q.acceptance.at)} from ${q.acceptance.ip}. This is the customer's acceptance of the quote; it becomes a confirmed job when you confirm it.`) : null,
+    statusBox(q),
+    q.acceptance ? h("p.said", q.acceptance.ip ? `Accepted by "${q.acceptance.name}" on ${when(q.acceptance.at)} from ${q.acceptance.ip}. This is the customer's acceptance of the quote; it becomes a confirmed job when you confirm it.` : `Accepted ${q.acceptance.how || ""} on ${day(q.acceptance.at.slice(0, 10))}, recorded by ${q.acceptance.recordedBy || "David"}. It becomes a confirmed job when you confirm it.`) : null,
     q.status === "accepted" && !q.confirmedAt ? act("Confirm the job (marks the enquiry won)", "quote-confirm", {}, "button", "Job confirmed.") : null,
-    q.status === "accepted" ? h("div", h("h3", "Invoice this job"), h("div.actions",
+    ["sent", "opened", "expired"].includes(q.status) ? h("p.small", "To turn this quote into an invoice, set its status to Accepted above.") : null,
+    q.status === "accepted" ? h("div", h("h3", "Convert to an invoice"), h("p.small", "Makes an invoice with this quote's customer, work and prices filled in. You can check it before it's sent."), h("div.actions",
       h("button.quiet", "Invoice the full amount", { type: "button", onclick: () => makeInvoice({ quoteId: q.id }) }),
       q.stages.map((st, i) => h("button.quiet", `Invoice: ${st.label} (${st.percent}%)`, { type: "button", onclick: () => makeInvoice({ quoteId: q.id, stage: i }) }))),
       invoicesFor((x) => x.quoteId === q.id),
@@ -186,6 +189,33 @@ export function openQuote(q) {
   ].flat().filter(Boolean));
   if (!panel.open) panel.showModal();
   panel.scrollTop = 0;
+}
+
+// Status picker: set a quote to sent, accepted or declined by hand (the
+// customer answered by phone, email or in person, or it was sent another way).
+function statusBox(q) {
+  if (q.confirmedAt) return null;
+  const today = new Date().toISOString().slice(0, 10);
+  const pick = h("select", { name: "to" }, [["sent", "Sent"], ["accepted", "Accepted"], ["declined", "Declined"]].map(([v, t]) => h("option", t, { value: v, selected: (q.status === v || (v === "sent" && ["opened", "expired"].includes(q.status))) || undefined })));
+  const on = h("input", { type: "date", value: today, max: today });
+  const how = h("select", ["phone", "email", "person", "other"].map((k) => h("option", { phone: "By phone", email: "By email", person: "In person", other: "Another way" }[k], { value: k })));
+  const reason = h("input", { placeholder: "Optional" });
+  const howBox = h("label", "How they told you", how), reasonBox = h("label", "Reason they gave", reason);
+  const onBox = h("label", "Date", on);
+  const sync = () => { howBox.hidden = pick.value === "sent"; reasonBox.hidden = pick.value !== "declined"; onBox.firstChild.textContent = pick.value === "sent" ? "Date it was sent" : `Date they ${pick.value}`; };
+  pick.addEventListener("change", sync); sync();
+  const change = async () => {
+    try {
+      const { quote } = await ctx.api("quote-status", { id: q.id, to: pick.value, on: on.value, how: how.value, reason: reason.value });
+      ctx.tell(`Quote ${quote.number} is now ${STATUS[quote.status].toLowerCase()}. Nothing was emailed.${quote.status === "accepted" ? " You can now invoice it." : ""}`);
+      await ctx.load(); openQuote(quote);
+    } catch (e) { ctx.tell(e.message, true); }
+  };
+  return h("section.status-box",
+    h("h3", "Status"),
+    h("p.small", "Set this when the customer answers by phone, email or in person, or you sent the quote another way. Nothing is emailed. Opened and expired are worked out automatically."),
+    h("div.row", h("label", "Status", pick), onBox, howBox, reasonBox),
+    h("button", "Change status", { type: "button", onclick: change }));
 }
 
 // --- Settings tab ------------------------------------------------------------
@@ -207,7 +237,11 @@ export function settingsTab() {
       h("section", h("h2", "Bank details for invoices"), h("p.small", "Kept in the private store, never in the website's code. Shown on invoices only."), h("form",
         input("Account name", "accountName", s.bank.accountName), input("Sort code", "sortCode", s.bank.sortCode, { inputmode: "numeric" }), input("Account number", "accountNumber", s.bank.accountNumber, { inputmode: "numeric" }), h("p"), h("button", "Save", { type: "submit" }),
         { onsubmit: save((f) => ({ bank: f })) }),
-        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }), h("p"), h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }),
+        h("h3", "Quotes"), h("form", input("Quotes are valid for (days)", "validityDays", s.quotes.validityDays, { type: "number", min: 1, max: 365 }),
+          input("Standard payment terms (filled in on every new quote; you can change them on each quote)", "paymentTerms", s.quotes.paymentTerms, { rows: 5, placeholder: "e.g. Payment by bank transfer. Each stage payment is due within 7 days of our invoice. Materials ordered specially for your job are paid for in advance." }),
+          input("Standard payment stages (one per line, adding up to 100%; leave empty for none)", "defaultStages", s.quotes.defaultStages.map((st) => `${st.label} ${st.percent}%`).join("\n"), { rows: 5, placeholder: "Deposit 10%\nOn starting 40%\nOn completion 50%" }),
+          h("p.small", "These only fill in new quotes. Quotes you've already made keep their own terms."),
+          h("button", "Save", { type: "submit" }), { onsubmit: save((f) => ({ quotes: f })) }),
         h("h3", "Invoices"), h("form", input("Payment terms (days)", "dueDays", s.invoices.dueDays, { type: "number", min: 0, max: 120 }),
           { onsubmit: save((f) => ({ invoices: { dueDays: f.dueDays }})) }))),
     h("section", h("h2", "Email wording"), h("p.small", "Placeholders: {firstName} {number} {total} {validUntil} {link} {business} {signOff} {phone}; for invoices also {balance} {dueDate} {daysOverdue} {bankDetails} {interestLine}. Keep {link} in every message. {interestLine} is only filled in for business customers from 14 days overdue."),

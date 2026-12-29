@@ -106,7 +106,7 @@ function show(d) {
     head,
     h("section.card", h("h2", "What's included"), itemsTable(d), totalsTable(d)),
     d.stages?.length ? h("section.card", h("h2", "Payment stages"), h("ul", d.stages.map((s) => h("li", `${s.label}: ${s.percent}% (${s.amount})`)))) : null,
-    textCard("Notes", d.notes), textCard("Not included", d.exclusions),
+    textCard("Payment terms", d.paymentTerms), textCard("Notes", d.notes), textCard("Not included", d.exclusions),
     d.kind === "quote" ? quoteActions(d) : invoiceCards(d),
     wantsStop ? stopCard() : null,
     h("p.small", "Questions? Call or WhatsApp 07498 951487, or reply to our email."),

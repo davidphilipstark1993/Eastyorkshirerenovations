@@ -133,3 +133,74 @@ test("deleting quotes: sent ones too (link stops, enquiry updated), never accept
   assert.equal(no.status, 400);
   assert.match(no.error, /accepted quote can't be deleted/);
 });
+
+test("standard payment terms and stages fill new quotes, editable per quote; logo on PDF and emails", async () => {
+  await login();
+  const own = (data) => post(data, { origin: url, cookie });
+  let r = await own({ action: "settings", edits: { quotes: { paymentTerms: "Bank transfer within 7 days of each stage invoice.", defaultStages: "Deposit 10%\nOn starting: 40%\nOn completion 50%" } } });
+  assert.equal(r.status, 200);
+  assert.equal((await own({ action: "settings", edits: { quotes: { defaultStages: "Deposit 10%\nRest 80%" } } })).status, 400);
+  assert.equal((await own({ action: "settings", edits: { quotes: { defaultStages: "Deposit ten" } } })).status, 400);
+  const { q } = await quote("Terms Test", {});
+  // quote() passes explicit items only, so stages/terms come from Settings.
+  assert.equal(q.paymentTerms, "Bank transfer within 7 days of each stage invoice.");
+  assert.deepEqual(q.stages, [{ label: "Deposit", percent: 10 }, { label: "On starting", percent: 40 }, { label: "On completion", percent: 50 }]);
+  const e = (await call({ action: "quote-edit", id: q.id, edits: { paymentTerms: "50% up front for this one." } })).quote;
+  assert.equal(e.paymentTerms, "50% up front for this one.");
+  // Settings unchanged by the per-quote edit.
+  const data = await (await fetch(url + "/api/admin", { headers: { Authorization: `Bearer ${key}` } })).json();
+  assert.equal(data.docs.settings.quotes.paymentTerms, "Bank transfer within 7 days of each stage invoice.");
+  // Clearing the standard stages.
+  assert.equal((await own({ action: "settings", edits: { quotes: { defaultStages: "" } } })).status, 200);
+  // Sent email: logo at the top of the HTML; PDF has the logo image and the terms.
+  sent = [];
+  const s = await call({ action: "quote-send", id: q.id });
+  assert.equal(s.status, 200);
+  const m = sent.at(-1);
+  assert.match(m.html, /<img src="https:\/\/www\.eastyorkshirerenovation\.com\/assets\/img\/logo-eyr-296\.jpg"[^>]*alt="East Yorkshire Renovation"/);
+  const pdf = Buffer.from(m.attachments[0].content, "base64");
+  assert.ok(pdf.includes(Buffer.from("/DCTDecode")), "logo JPEG embedded");
+  const { PDFDocument } = await import("pdf-lib");
+  await PDFDocument.load(pdf);
+});
+
+test("status picker: sent, accepted, declined from anywhere; convert to invoice", async () => {
+  // Draft straight to accepted: marked sent on that date first, no email.
+  const a = await quote("Phone Yes");
+  sent = [];
+  let r = await call({ action: "quote-status", id: a.q.id, to: "accepted", on: "2026-12-22", how: "phone" });
+  assert.equal(r.status, 200);
+  assert.equal(r.quote.status, "accepted");
+  assert.equal(r.quote.number, "20261222");
+  let d = await getDoc("quote", a.q.id);
+  assert.equal(d.issuedOn, "2026-12-22");
+  assert.equal(d.acceptance.how, "by phone");
+  assert.match(d.history.at(-1).text, /Marked as accepted by phone by Cocka/);
+  assert.equal(sent.length, 0);
+  assert.equal((await call({ action: "quote-status", id: a.q.id, to: "accepted" })).status, 400);
+  assert.equal((await call({ action: "quote-status", id: a.q.id, to: "bogus" })).status, 400);
+  // Accepted -> declined (goes via sent), with a reason.
+  r = await call({ action: "quote-status", id: a.q.id, to: "declined", how: "email", reason: "Went elsewhere" });
+  assert.equal(r.quote.status, "declined");
+  d = await getDoc("quote", a.q.id);
+  assert.equal(d.declined.reason, "Went elsewhere");
+  assert.equal(d.acceptance, null);
+  // Declined -> sent.
+  r = await call({ action: "quote-status", id: a.q.id, to: "sent" });
+  assert.equal(r.quote.status, "sent");
+  assert.equal((await call({ action: "quote-status", id: a.q.id, to: "sent" })).status, 400);
+  // Draft -> sent; future date refused.
+  const b = await quote("Sent Only");
+  assert.equal((await call({ action: "quote-status", id: b.q.id, to: "sent", on: "2099-01-01" })).status, 400);
+  r = await call({ action: "quote-status", id: b.q.id, to: "sent", on: "2026-12-20" });
+  assert.equal(r.quote.status, "sent");
+  // Accepted -> convert to invoice; then the status is locked.
+  await call({ action: "quote-status", id: a.q.id, to: "accepted", how: "person" });
+  const inv = await call({ action: "invoice-create", quoteId: a.q.id });
+  assert.equal(inv.status, 200);
+  assert.equal(inv.invoice.quoteId, a.q.id);
+  r = await call({ action: "quote-status", id: a.q.id, to: "sent" });
+  assert.equal(r.status, 400);
+  assert.match(r.error, /invoices/);
+  assert.equal(sent.length, 0);
+});

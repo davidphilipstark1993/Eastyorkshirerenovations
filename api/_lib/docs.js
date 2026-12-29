@@ -128,7 +128,8 @@ export async function createQuote(input, settings, lead = null, now = new Date()
     validityDays: input.validityDays ? num(input.validityDays, "Validity", { min: 1, max: 365, int: true }) : settings.quotes.validityDays,
     notes: text(input.notes, 3000),
     exclusions: text(input.exclusions, 3000),
-    stages: cleanStages(input.stages),
+    stages: cleanStages(input.stages ?? settings.quotes.defaultStages),
+    paymentTerms: text(input.paymentTerms ?? settings.quotes.paymentTerms, 2000),
     status: "draft",
     sentAt: null,
     link: null,
@@ -154,6 +155,7 @@ export function editQuote(q, e) {
   if ("validityDays" in e) q.validityDays = num(e.validityDays, "Validity", { min: 1, max: 365, int: true });
   if ("notes" in e) q.notes = text(e.notes, 3000);
   if ("exclusions" in e) q.exclusions = text(e.exclusions, 3000);
+  if ("paymentTerms" in e) q.paymentTerms = text(e.paymentTerms, 2000);
   if ("stages" in e) q.stages = cleanStages(e.stages);
   if ("paused" in e) { q.followUps.paused = Boolean(e.paused); note(q, e.paused ? "Follow-up emails paused" : "Follow-up emails restarted"); }
   if ("replied" in e) { q.followUps.replied = Boolean(e.replied); note(q, e.replied ? "Customer replied: follow-ups stopped" : "Follow-ups restarted"); }

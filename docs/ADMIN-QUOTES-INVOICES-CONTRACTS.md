@@ -28,6 +28,25 @@ Automated emails start in **dry run**: each morning the system works out what it
 
 Quotes and invoices are numbered by the day they're issued: **20261229** for the first that day, then **20261229/2**, **20261229/3** and so on. Quotes and invoices are counted separately, so a quote and an invoice can both be 20261229. A draft starts with the day it was made, and takes the day it's emailed (or marked as sent) if that's later. Numbers are never reused, and cancelled invoices keep theirs. PDF file names use a dash in place of the slash (20261229-2.pdf).
 
+### Logo and standard payment terms
+
+- **Logo:** the logo (assets/img/logo-eyr.jpg) is at the top of every quote, invoice and contract PDF, on the customer's quote/invoice page, and at the top of every email to customers: quotes, invoices, automatic follow-ups and reminders, and the enquiry acknowledgement. Emails load it from the website, so email apps that block images show the text as normal.
+- **Standard payment terms:** in Settings, under Quotes, set **Standard payment terms** (text) and **Standard payment stages** (one per line, e.g. `Deposit 10%`, adding up to 100%). Every new quote starts with them; change them on any quote without affecting Settings or other quotes. Quotes already made keep their own terms. The terms show under "Payment terms" on the quote PDF and the customer's page.
+
+### Changing a quote's status by hand
+
+Every quote that isn't a confirmed job has a **Status** box near the top. Pick **Sent**, **Accepted** or **Declined**, the date, and for accepted or declined how they told you (phone, email, in person) and any reason, then press **Change status**. Nothing is emailed.
+
+- From a draft, Accepted or Declined marks it as sent on that date first (it gets that day's number).
+- Accepted and Declined stop follow-ups. Sent puts a quote that was accepted or declined back to open.
+- An accepted quote can't be changed once it's invoiced, has a contract record, or the job is confirmed.
+- Opened and Expired are worked out automatically.
+- API: `{"action":"quote-status","id":"q_…","to":"sent"|"accepted"|"declined","on":"YYYY-MM-DD","how":"phone"|"email"|"person"|"other","reason":"…"}`.
+
+### Converting a quote into an invoice
+
+Once a quote is **Accepted**, its panel shows **Convert to an invoice**: **Invoice the full amount**, or one button per payment stage (for example "Invoice: Deposit (10%)"). That makes a draft invoice with the customer, work and amounts filled in, linked to the quote, for you to check and send.
+
 ### Deleting
 
 - **Quotes:** drafts, and sent quotes that weren't accepted (sent, opened, expired or declined), can be deleted from the quote panel (**Delete this quote**, then confirm). The customer's link stops working, follow-ups stop, and the enquiry's quote figure is cleared with a note in its history. Accepted quotes, and any quote with an invoice or contract record made from it, can't be deleted. API: `{"action": "quote-delete", "id": "q_..."}`.
