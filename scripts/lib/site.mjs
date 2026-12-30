@@ -472,7 +472,7 @@ export function trust(ctx) {
     ctx.damp ? `Written guarantees <strong>up to 30 years</strong> on damp work. <a href="/damp-proofing/#guarantee">Terms</a>` : `<strong>Written quote</strong> before any work starts`,
     `<a href="${GOOGLE_PROFILE}" rel="noopener">Read our reviews on Google</a>`,
     // Homepage only (added in PR #65); kept here so a rebuild doesn't drop it.
-    ctx.path === "index.html" ? `As seen on <a href="https://hulltrades.co.uk" rel="noopener">HullTrades.co.uk</a>` : null,
+    ctx.path === "index.html" ? `As seen on <a href="https://www.hulltrades.co.uk/business/east-yorkshire-renovations-ltd-1287" rel="noopener">HullTrades.co.uk</a>` : null,
     `Replies <strong>within 3 hours</strong>, Mon&ndash;Fri 8am to 4:30pm`,
   ].filter(Boolean);
   return `    <aside class="trust-strip" aria-label="Insurance, reviews and reply times">
