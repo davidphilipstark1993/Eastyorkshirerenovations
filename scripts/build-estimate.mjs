@@ -126,6 +126,6 @@ writeFileSync("free-estimate/index.html", page({
   canonical: `${SITE}/free-estimate/`,
   body,
   breadcrumbs: [{ name: "Home", item: `${SITE}/` }, { name: "Free estimate" }],
-  faq: faqs.map((f) => ({ q: f.q, a: f.a.replace(/&rsquo;/g, "'") })),
+  faq: faqs, // ldFAQ turns entities into plain characters
 }).replace('<script src="/assets/js/main.js" defer></script>', '<script src="/assets/js/main.js" defer></script>\n  <script src="/assets/js/estimate.js" defer></script>'));
 console.log("wrote free-estimate/index.html");

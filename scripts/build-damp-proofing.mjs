@@ -133,18 +133,18 @@ const link = (slug, text) => `<a href="${url(slug)}">${text || PAGES[slug].label
 // Shared blocks
 // ---------------------------------------------------------------------------
 // Above-the-fold photo on the damp hub: a real survey photo once
-// assets/img/damp/survey-hero.jpg exists (4:3 or 3:4 JPG); until then the
-// labelled AI moisture-meter illustration.
+// assets/img/damp/survey-hero.jpg exists (4:3 or 3:4 JPG); until then a real
+// room we replastered in Hull after damp treatment (the owner swapped this in
+// for the AI illustration on 29 Dec 2026).
 function hubHeroImage() {
   if (existsSync("assets/img/damp/survey-hero.jpg")) {
     return `<figure class="hero-photo photo-slot">
             <img src="/assets/img/damp/survey-hero.jpg" width="1200" height="900" alt="Damp survey in progress" loading="eager" fetchpriority="high">
           </figure>`;
   }
-  return `<!-- TODO(owner): add a real damp survey photo as assets/img/damp/survey-hero.jpg and re-run this script; it replaces the AI illustration below. -->
+  return `<!-- TODO(owner): add a real damp survey photo as assets/img/damp/survey-hero.jpg and re-run this script to use it here. -->
           <figure class="hero-photo photo-slot">
-            <img src="/assets/img/damp/damp-surveys-before-ai.jpg" width="1200" height="900" alt="AI-generated illustration - moisture meter on a damp wall, not a photo of an EYR job" loading="eager" fetchpriority="high">
-            <span class="concept-badge">AI-generated illustration</span>
+            <img src="/assets/img/project/plastering-finished-hull.jpg" width="1600" height="2133" alt="Room we replastered in Hull after damp treatment" loading="eager" fetchpriority="high">
           </figure>`;
 }
 
@@ -569,7 +569,7 @@ servicePage({
   title: "Damp Surveys Hull | £119 Survey — East Yorkshire",
   description: "Damp surveys in Hull &amp; East Yorkshire — £119, deducted from treatment. Moisture readings, a clear diagnosis &amp; written report. Book a survey.",
   h1: "Damp surveys in Hull &amp; East Yorkshire.",
-  intro: "A proper damp survey tells you what&rsquo;s causing the damp, not just that it&rsquo;s there &mdash; for &pound;119, deducted from treatment if you go ahead. We take readings, look at the building inside and out, and put our findings in a written report.",
+  intro: "A damp survey in Hull and East Yorkshire costs &pound;119 with us, deducted from treatment if you go ahead. It tells you what&rsquo;s causing the damp, not just that it&rsquo;s there: we take readings, look at the building inside and out, and put our findings in a written report.",
   sections: [
     {
       kicker: "What the survey involves",

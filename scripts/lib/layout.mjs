@@ -113,6 +113,11 @@ export function ldBreadcrumb(items) {
 `;
 }
 
+// FAQ schema is plain text: tags are dropped and HTML entities turned into
+// the characters they stand for, so the JSON-LD reads like the visible page.
+const ENTITIES = { "&amp;": "&", "&pound;": "£", "&rsquo;": "’", "&lsquo;": "‘", "&ldquo;": "“", "&rdquo;": "”", "&mdash;": "—", "&ndash;": "–", "&nbsp;": " ", "&quot;": '"', "&#39;": "'", "&hellip;": "…", "&times;": "×" };
+const plainText = (s) => String(s).replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/gi, (e) => ENTITIES[e] ?? e).replace(/\s+/g, " ").trim();
+
 export function ldFAQ(qas) {
   return `
   <script type="application/ld+json">
@@ -122,8 +127,8 @@ export function ldFAQ(qas) {
       "@type": "FAQPage",
       mainEntity: qas.map((qa) => ({
         "@type": "Question",
-        name: qa.q,
-        acceptedAnswer: { "@type": "Answer", text: qa.a },
+        name: plainText(qa.q),
+        acceptedAnswer: { "@type": "Answer", text: plainText(qa.a) },
       })),
     },
     null,
